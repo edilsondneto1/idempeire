@@ -19,11 +19,16 @@ package org.adempiere.webui.panel;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
+import java.io.StringReader;
+import java.io.StringWriter;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.logging.Level;
+
+import javax.xml.parsers.DocumentBuilder;
+import javax.xml.parsers.DocumentBuilderFactory;
 
 import org.adempiere.util.Callback;
 import org.adempiere.webui.AdempiereWebUI;
@@ -48,6 +53,14 @@ import org.compiere.util.CLogger;
 import org.compiere.util.Env;
 import org.compiere.util.Msg;
 import org.compiere.util.Util;
+import org.sinnlabs.zk.ui.CodeMirror;
+import org.w3c.dom.DOMConfiguration;
+import org.w3c.dom.Document;
+import org.w3c.dom.bootstrap.DOMImplementationRegistry;
+import org.w3c.dom.ls.DOMImplementationLS;
+import org.w3c.dom.ls.LSOutput;
+import org.w3c.dom.ls.LSSerializer;
+import org.xml.sax.InputSource;
 import org.zkoss.util.media.AMedia;
 import org.zkoss.util.media.Media;
 import org.zkoss.zk.au.out.AuEcho;
@@ -127,6 +140,7 @@ public class WAttachment extends Window implements EventListener<Event>
 		autoPreviewList.add("text/plain");
 		autoPreviewList.add("application/pdf");
 		autoPreviewList.add("text/html");
+		autoPreviewList.add("text/xml");
 	}
 
 	/**
@@ -478,12 +492,68 @@ public class WAttachment extends Window implements EventListener<Event>
 
 			try
 			{
+				if (preview.getParent().getLastChild() instanceof CodeMirror)
+					preview.getParent().removeChild(preview.getParent().getLastChild());
+				
 				String contentType = entry.getContentType();
-				AMedia media = new AMedia(entry.getName(), null, contentType, entry.getData());
+				if ("text/xml".equals(contentType))
+				{
+					/**
+					 * 	Prettify the XML file
+					 * 
+					 * 	Thanks to Victor Jabur
+					 * 	https://victorjabur.com/2016/08/19/how-to-indent-xml-string-in-java-pretty/
+					 */
+					String xml = new String (entry.getData());
+					
+					try 
+					{
+						DocumentBuilder db = DocumentBuilderFactory.newInstance().newDocumentBuilder();
+						Document doc = db.parse(new InputSource(new StringReader(xml)));
+						
+						DOMImplementationLS impls =  (DOMImplementationLS) DOMImplementationRegistry.newInstance().getDOMImplementation("LS");
 
-				preview.setContent(media);
-				preview.setVisible(true);
-				preview.invalidate();
+				        //	Prepare the output
+				        LSOutput domOutput = impls.createLSOutput();
+				        domOutput.setCharacterStream(new StringWriter());
+				        domOutput.setEncoding("UTF-8");
+				        
+				        //	Prepare the serializer
+				        LSSerializer domWriter = impls.createLSSerializer();            
+				        DOMConfiguration domConfig = domWriter.getDomConfig();
+				        domConfig.setParameter("format-pretty-print", true);
+				        domConfig.setParameter("element-content-whitespace", true);
+				        domWriter.setNewLine("\r\n");     
+				        domConfig.setParameter("cdata-sections", Boolean.TRUE);
+				        
+				        //	And finaly, write
+				        domWriter.write(doc, domOutput);
+				        xml = domOutput.getCharacterStream().toString();
+					}
+					catch (Exception e)
+					{
+						log.finer ("Could not prettify the XML for preview");
+					}
+					
+					// Codemirror component
+					CodeMirror cm = new CodeMirror();
+					cm.setSyntax("xml");
+					cm.setValue(xml);
+					cm.setVflex("1");
+//					cm.setConfig("lineNumbers: false");
+					cm.setReadonly(true);
+					//
+					preview.setVisible(false);
+					preview.getParent().appendChild(cm);
+				}
+				else
+				{
+					AMedia media = new AMedia(entry.getName(), null, contentType, entry.getData());
+
+					preview.setContent(media);
+					preview.setVisible(true);
+					preview.invalidate();
+				}
 			}
 			catch (Exception e)
 			{

@@ -1853,11 +1853,11 @@ public class FindWindow extends Window implements EventListener<Event>, ValueCha
                     // Be more permissive for String columns
                     if (isSearchLike(field))
                     {
-                    	StringBuilder valueStr = new StringBuilder(value.toString());
+                    	StringBuilder valueStr = new StringBuilder(Util.deleteAccents(value.toString()).toUpperCase());
                         if (!valueStr.toString().endsWith("%"))
                             valueStr.append("%");
                         //
-                        ColumnSQL = new StringBuilder("UPPER(").append(ColumnSQL).append(")");
+                        ColumnSQL = new StringBuilder("UNACCENT_UPPER(").append(ColumnSQL).append(")");
                         value = valueStr.toString();
                     }
                     //

@@ -62,6 +62,11 @@
 									<artifactId>ckez</artifactId>
 									<version>4.7.0.0</version>
 								</artifactItem>
+								<artifactItem>
+									<groupId>org.sinnlabs</groupId>
+									<artifactId>zk-codemirror</artifactId>
+									<version>0.4</version>
+								</artifactItem>
 							</artifactItems>
 							<outputDirectory>WEB-INF/lib</outputDirectory>
 							<stripVersion>true</stripVersion>

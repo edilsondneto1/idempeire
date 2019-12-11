@@ -114,7 +114,8 @@ public class NumberBox extends Div
             funct.append("if (key == 108 || key == 110 || key == 188 || key == 190 || key == 194) {");
             funct.append("    var id = '$'.concat('").append(decimalBox.getId()).append("');");
             funct.append("    var calcText = jq(id)[0];");
-            funct.append("    calcText.value += '").append(separator).append("';");
+            funct.append("    if (!calcText.value.endsWith('").append(separator).append("'))");
+            funct.append("        calcText.value += '").append(separator).append("';");
             funct.append("    event.stop;");
             funct.append("};");
             decimalBox.setWidgetListener("onKeyDown", funct.toString());

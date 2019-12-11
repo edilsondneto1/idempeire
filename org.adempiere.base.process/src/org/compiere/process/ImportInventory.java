@@ -507,7 +507,7 @@ public class ImportInventory extends SvrProcess implements ImportProcess
 
 	protected int generateASI(MProduct product,X_I_Inventory imp){
 		int M_AttributeSetInstance_ID = 0;
-		if ((imp.getLot() != null && imp.getLot().length() > 0) || (imp.getSerNo() != null && imp.getSerNo().length() > 0))
+		if ((imp.getLot() != null && imp.getLot().length() > 0) || (imp.getSerNo() != null && imp.getSerNo().length() > 0) || (imp.getGuaranteeDate() != null))
 		{
 			
 			if (product.isInstanceAttribute())
@@ -518,6 +518,8 @@ public class ImportInventory extends SvrProcess implements ImportProcess
 					masi.setLot(imp.getLot(), imp.getM_Product_ID());
 				if (mas.isSerNo() && imp.getSerNo() != null)
 					masi.setSerNo(imp.getSerNo());
+				if (mas.isGuaranteeDate() && imp.getGuaranteeDate() != null)
+					masi.setGuaranteeDate(imp.getGuaranteeDate());
 				masi.setDescription();
 				masi.saveEx();
 				M_AttributeSetInstance_ID = masi.getM_AttributeSetInstance_ID();

@@ -376,8 +376,7 @@ public class MInventory extends X_M_Inventory implements DocAction
 			}	//	No ASI
 		}
 
-		//	TODO: Add up Amounts
-	//	setApprovalAmt();
+		setApprovalAmt();
 		
 		m_processMsg = ModelValidationEngine.get().fireDocValidate(this, ModelValidator.TIMING_AFTER_PREPARE);
 		if (m_processMsg != null)
@@ -388,6 +387,54 @@ public class MInventory extends X_M_Inventory implements DocAction
 			setDocAction(DOCACTION_Complete);
 		return DocAction.STATUS_InProgress;
 	}	//	prepareIt
+	
+	/**
+	 * Set Amout Cost of Lines
+	 */
+	private void setApprovalAmt()
+	{
+		try
+		{
+			//	Amout Cost
+			BigDecimal amt = BigDecimal.ZERO;
+			
+			//	Client Info
+			MClientInfo cl = MClientInfo.get(Env.getCtx(), getAD_Client_ID());
+			
+			//	Acct Schema
+			MAcctSchema as = new MAcctSchema(getCtx(), cl.getC_AcctSchema1_ID(), get_TrxName());
+			
+			//	For Each Line from Physical Inventory
+			for (MInventoryLine il : getLines(false))
+			{
+				//	Get Current Cost
+				BigDecimal cost = MCost.getCurrentCost(il.getProduct(), il.getM_AttributeSetInstance_ID(), 
+									as, il.getAD_Org_ID(), MAcctSchema.COSTINGMETHOD_StandardCosting, il.getQtyCount().abs(), 0, true, il.get_TrxName());
+				
+				//	When cost is equal or less then zero
+				if (BigDecimal.ZERO.compareTo(cost) >= 0)
+				{
+					//	Try to get from Org *
+					cost = MCost.getCurrentCost(il.getProduct(), il.getM_AttributeSetInstance_ID(), 
+										as, 0, MAcctSchema.COSTINGMETHOD_StandardCosting, il.getQtyCount().abs(), 0, true, il.get_TrxName());
+				}
+				
+				//	Add Current Cost to Amout
+				amt = amt.add(cost);
+			}
+			
+			//	Set Amount when bigger then zero
+			if (amt.compareTo(BigDecimal.ZERO) > 0)
+			{
+				setApprovalAmt(amt);
+				saveEx();
+			}
+		}
+		catch (Exception e)
+		{
+			log.fine(e.getMessage());
+		}
+	}
 	
 	/**
 	 * 	Approve Document

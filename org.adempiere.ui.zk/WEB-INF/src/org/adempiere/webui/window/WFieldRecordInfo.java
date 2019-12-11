@@ -21,6 +21,7 @@ import java.sql.Timestamp;
 import java.text.DecimalFormat;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
+import java.util.List;
 import java.util.Vector;
 import java.util.logging.Level;
 
@@ -35,25 +36,31 @@ import org.adempiere.webui.util.ZKUpdateUtil;
 import org.compiere.model.GridField;
 import org.compiere.model.MChangeLog;
 import org.compiere.model.MColumn;
+import org.compiere.model.MField;
 import org.compiere.model.MLookup;
 import org.compiere.model.MLookupFactory;
 import org.compiere.model.MRole;
 import org.compiere.model.MTable;
 import org.compiere.model.MUser;
+import org.compiere.model.Query;
 import org.compiere.util.CLogger;
 import org.compiere.util.DB;
 import org.compiere.util.DisplayType;
 import org.compiere.util.Env;
 import org.compiere.util.Msg;
 import org.compiere.util.NamePair;
+import org.zkoss.zhtml.Pre;
+import org.zkoss.zhtml.Text;
 import org.zkoss.zk.ui.event.Event;
 import org.zkoss.zk.ui.event.EventListener;
 import org.zkoss.zk.ui.event.Events;
 import org.zkoss.zul.Borderlayout;
 import org.zkoss.zul.Center;
+import org.zkoss.zul.Div;
 import org.zkoss.zul.Listhead;
 import org.zkoss.zul.Listheader;
 import org.zkoss.zul.Menuitem;
+import org.zkoss.zul.North;
 import org.zkoss.zul.South;
 
 /**
@@ -74,7 +81,7 @@ public class WFieldRecordInfo extends Window implements EventListener<Event>
 	 *  @param AD_Column_ID
 	 *  @param Record_ID
 	 */
-	public WFieldRecordInfo (String title, int AD_Table_ID, int AD_Column_ID, int Record_ID)
+	public WFieldRecordInfo (String title, String content, int AD_Table_ID, int AD_Column_ID, int Record_ID)
 	{
 		super ();
 		this.setTitle(title);
@@ -102,7 +109,7 @@ public class WFieldRecordInfo extends Window implements EventListener<Event>
 		
 		try
 		{
-			init ( dynInit(title) );
+			init ( dynInit(title, content) );
 		}
 		catch (Exception e)
 		{
@@ -119,6 +126,8 @@ public class WFieldRecordInfo extends Window implements EventListener<Event>
 	protected CLogger		log = CLogger.getCLogger(getClass());
 	/** The Data		*/
 	private Vector<Vector<String>>	m_data = new Vector<Vector<String>>();
+	/** Info			*/
+	private StringBuffer	m_info = new StringBuffer();
 
 	/** Date Time Format		*/
 	private SimpleDateFormat	m_dateTimeFormat = DisplayType.getDateFormat
@@ -142,7 +151,13 @@ public class WFieldRecordInfo extends Window implements EventListener<Event>
 	 */
 	private void init (boolean showTable) throws Exception
 	{
-
+		Div div = new Div();
+		div.setStyle("width: 100%; height: 100%");
+		Pre pre = new Pre();
+		Text text = new Text(m_info.toString());
+		text.setParent(pre);
+		pre.setParent(div);
+		//
 		Borderlayout layout = new Borderlayout();
 		layout.setParent(this);
 		ZKUpdateUtil.setWidth(layout, "100%");
@@ -152,10 +167,18 @@ public class WFieldRecordInfo extends Window implements EventListener<Event>
 		center.setParent(layout);
 		if (showTable)
 		{
+			North north = new North();
+			north.setParent(layout);
+			north.appendChild(div);
+			//
 			ZKUpdateUtil.setHflex(table, "true");
 			ZKUpdateUtil.setVflex(table, "true");
 			center.appendChild(table);
 			ZKUpdateUtil.setWidth(table, "100%");
+		}
+		else
+		{
+			center.appendChild(div);
 		}
 		//
 		South south = new South();
@@ -172,15 +195,18 @@ public class WFieldRecordInfo extends Window implements EventListener<Event>
 	 *	@param title title
 	 *	@return true if table initialized
 	 */
-	private boolean dynInit(String title)
+	private boolean dynInit(String title, String content)
 	{
 		//	Title
 		if (AD_Table_ID != 0)
 		{
 			MTable table1 = MTable.get (Env.getCtx(), AD_Table_ID);
 			setTitle(title + " - " + table1.getName());
+			m_info.append(table1.getTableName()).append(" - ");
 		}
 
+		m_info.append(getTextComment(title, content));
+		
 		//	Only Client Preference can view Change Log
 		if (!MRole.PREFERENCETYPE_Client.equals(MRole.getDefault().getPreferenceType()))
 			return false;
@@ -371,7 +397,15 @@ public class WFieldRecordInfo extends Window implements EventListener<Event>
 	 * @param gridField
 	 */
 	public static void start(GridField gridField) {
-		new WFieldRecordInfo(gridField.getColumnName(), 
+		String content = "";
+		if (gridField.getValue() instanceof Boolean)
+		{
+			content = (Boolean) gridField.getValue() ? "Y" : "N";
+		}
+		else
+			content = "" + gridField.getValue();
+		//
+		new WFieldRecordInfo(gridField.getColumnName(), content, 
 				gridField.getGridTab().getAD_Table_ID(), gridField.getAD_Column_ID(), 
 				gridField.getGridTab().getRecord_ID());
 	}
@@ -392,4 +426,49 @@ public class WFieldRecordInfo extends Window implements EventListener<Event>
         
         popupMenu.appendChild(changeLogItem);
 	}
+	
+	/**
+	 * 		Content from DB as Text
+	 * 
+	 * 	@param title
+	 * 	@param content
+	 * 	@return
+	 */
+	private String getTextComment (String title, String content)
+	{
+		MColumn column = new MColumn (Env.getCtx(), AD_Column_ID, null);
+		//
+		List<MField> list = new Query (Env.getCtx(), MField.Table_Name, "AD_Column_ID=?", null)
+ 			.setParameters(new Object[]{column.getAD_Column_ID ()}).list();
+		//
+		for (MField field : list)
+		{
+			if (field.isEncrypted())
+				return title + "='?'";
+		}
+		//
+		if (DisplayType.isNumeric (column.getAD_Reference_ID ())
+				|| column.getAD_Reference_ID() == DisplayType.Amount
+				|| column.getAD_Reference_ID() == DisplayType.Integer
+				|| DisplayType.isID (column.getAD_Reference_ID ()))
+		{
+			return title + "=" + content;
+		}
+		else if (column.getAD_Reference_ID() == DisplayType.Date)
+		{
+			return title + "=" + (DB.isPostgreSQL() ? "TO_TIMESTAMP(" : "TO_DATE(") + content + ", 'yyyyMMdd')";
+		}
+		else if (column.getAD_Reference_ID() == DisplayType.DateTime)
+		{
+			return title + "=" + (DB.isPostgreSQL() ? "TO_TIMESTAMP(" : "TO_DATE(") + content + ", 'yyyyMMdd hh:mm:ss')";
+		}
+		else if (DisplayType.isLOB (column.getAD_Reference_ID ()))
+		{
+			return title + "='BLOB'";
+		}
+		else
+		{
+			return title + "='" + content + "'";
+		}
+	}	//	getTextComment
 }	// WFieldRecordInfo

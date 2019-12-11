@@ -2747,6 +2747,19 @@ public abstract class AbstractADWindowContent extends AbstractUIPart implements 
 			return;
 		} // Zoom
 
+		//	Process selected if it is grid view and row selection
+		final int[] indices = adTabbox.getSelectedGridTab().getSelection();
+		int[] Record_IDs = new int[indices.length];
+		if(indices.length > 0) {
+			adTabbox.getSelectedGridTab().clearSelection();						
+			Arrays.sort(indices);
+			for (int i = 0; i < indices.length; i++)
+			{
+				adTabbox.getSelectedGridTab().navigate(indices[i]);
+				Record_IDs[i] = adTabbox.getSelectedGridTab().getRecord_ID();
+			}
+		}
+
 		//  save first	---------------
 
 		if (adTabbox.needSave(true, false))
@@ -2755,15 +2768,25 @@ public abstract class AbstractADWindowContent extends AbstractUIPart implements 
 				@Override
 				public void onCallback(Boolean result) {
 					if (result) {
-						actionButton0(col, wButton);
+						actionButton0(col, wButton, Record_IDs);
 					}
 				}
 			});
 		}
 		else
 		{
-			actionButton0(col, wButton);
+			actionButton0(col, wButton, Record_IDs);
 		}
+	}
+	
+	/**************************************************************************
+	 *	Start Button Process
+	 * @param col
+	 * @param wButton
+	 */
+	private void actionButton0 (String col, final IProcessButton wButton)
+	{
+		actionButton0(col, wButton, new int[0]);
 	}
 
 	/**************************************************************************
@@ -2771,7 +2794,7 @@ public abstract class AbstractADWindowContent extends AbstractUIPart implements 
 	 * @param col
 	 * @param wButton
 	 */
-	private void actionButton0 (String col, final IProcessButton wButton)
+	private void actionButton0 (String col, final IProcessButton wButton, int[] Record_IDs)
 	{
 		final IADTabpanel adtabPanel = findADTabpanel(wButton);
 		boolean startWOasking = false;
@@ -2944,7 +2967,7 @@ public abstract class AbstractADWindowContent extends AbstractUIPart implements 
 		}   //  Posted
 
 		executeButtonProcess(wButton, startWOasking, table_ID, record_ID,
-				isProcessMandatory);
+				isProcessMandatory, Record_IDs);
 	} // actionButton
 
 	private Div getMask() {
@@ -2974,10 +2997,16 @@ public abstract class AbstractADWindowContent extends AbstractUIPart implements 
 		}
 		Clients.response(new AuScript(script.toString()));
 	}
+	public void executeButtonProcess(final IProcessButton wButton,
+			final boolean startWOasking, final int table_ID, final int record_ID,
+			boolean isProcessMandatory)
+	{
+		executeButtonProcess(wButton, startWOasking, table_ID, record_ID, isProcessMandatory, new int[0]);
+	}
 
 	public void executeButtonProcess(final IProcessButton wButton,
 			final boolean startWOasking, final int table_ID, final int record_ID,
-			boolean isProcessMandatory) {
+			boolean isProcessMandatory, int[] Record_IDs) {
 		/**
 		 *  Start Process ----
 		 */
@@ -3002,19 +3031,26 @@ public abstract class AbstractADWindowContent extends AbstractUIPart implements 
 				@Override
 				public void onCallback(Boolean result) {
 					if (result) {
-						executeButtonProcess0(wButton, startWOasking, table_ID, record_ID);
+						executeButtonProcess0(wButton, startWOasking, table_ID, record_ID, Record_IDs);
 					}
 				}
 			});
 		}
 		else
 		{
-			executeButtonProcess0(wButton, startWOasking, table_ID, record_ID);
+			executeButtonProcess0(wButton, startWOasking, table_ID, record_ID, Record_IDs);
 		}
+	}
+	
+	@Deprecated
+	private void executeButtonProcess0(final IProcessButton wButton,
+			boolean startWOasking, int table_ID, int record_ID)
+	{
+		executeButtonProcess0(wButton, startWOasking, table_ID, record_ID, new int[0]);
 	}
 
 	private void executeButtonProcess0(final IProcessButton wButton,
-			boolean startWOasking, int table_ID, int record_ID) {
+			boolean startWOasking, int table_ID, int record_ID, int[] Record_IDs) {
 		// call form
 		MProcess pr = new MProcess(ctx, wButton.getProcess_ID(), null);
 		int adFormID = pr.getAD_Form_ID();
@@ -3055,6 +3091,10 @@ public abstract class AbstractADWindowContent extends AbstractUIPart implements 
 		else
 		{
 			ProcessModalDialog dialog = new ProcessModalDialog(this, curWindowNo, wButton.getProcess_ID(), table_ID, record_ID, startWOasking);
+
+			// Set Records ID
+			ProcessInfo pi = dialog.getProcessInfo();
+			pi.setRecord_IDs(Record_IDs);
 
 			if (dialog.isValid())
 			{

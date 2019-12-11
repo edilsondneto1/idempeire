@@ -311,7 +311,8 @@ public class MOrderLine extends X_C_OrderLine
 		//	Calculate Discount
 		setDiscount(m_productPrice.getDiscount());
 		//	Set UOM
-		setC_UOM_ID(m_productPrice.getC_UOM_ID());
+		if (Env.ZERO.compareTo(getPriceEntered()) != 0)
+			setC_UOM_ID(m_productPrice.getC_UOM_ID());
 	}	//	setPrice
 
 	/**
@@ -898,9 +899,9 @@ public class MOrderLine extends X_C_OrderLine
 			}	//	stocked
 		}	//	SO instance
 		
-		//	FreightAmt Not used
-		if (Env.ZERO.compareTo(getFreightAmt()) != 0)
-			setFreightAmt(Env.ZERO);
+//		//	FreightAmt Not used
+//		if (Env.ZERO.compareTo(getFreightAmt()) != 0)
+//			setFreightAmt(Env.ZERO);
 
 		//	Set Tax
 		if (getC_Tax_ID() == 0)

@@ -2474,12 +2474,19 @@ public class InfoWindow extends InfoPanel implements ValueChangeListener, EventL
 	
 	protected void initExport()
 	{
-    exportButton = ButtonFactory.createNamedButton("Export", false, true);        
-    exportButton.setId("Export");
-    exportButton.setEnabled(false);       
-    exportButton.addEventListener(Events.ON_CLICK, new XlsExportAction());
-
-    confirmPanel.addComponentsLeft(exportButton);
+	    exportButton = ButtonFactory.createNamedButton("Export", false, true);        
+	    exportButton.setId("Export");
+	    exportButton.setEnabled(false);       
+	    exportButton.addEventListener(Events.ON_CLICK, new XlsExportAction());
+	
+	    //	Mobile Button
+	    if (ClientInfo.isMobile()
+	    		&& (ClientInfo.maxWidth(ClientInfo.SMALL_WIDTH) || ClientInfo.maxHeight(ClientInfo.SMALL_HEIGHT)))
+        {
+	    	exportButton.setSclass("btn-small small-img-btn");
+        }
+	    
+	    confirmPanel.addComponentsLeft(exportButton);
 	}
 
 	protected void enableExportButton()

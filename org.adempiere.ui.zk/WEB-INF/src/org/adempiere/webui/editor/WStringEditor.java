@@ -168,7 +168,8 @@ public class WStringEditor extends WEditor implements ContextMenuListener
 	        	combo.setButtonVisible(false);
 	        	List<String> items = gridField.getEntries();
 	        	for(String s : items) {
-	        		combo.appendItem(s);
+	        		if (s != null)
+	        			combo.appendItem(s);
 	        	}
 	        }
 	        if ("email".equalsIgnoreCase(gridField.getColumnName()))

@@ -437,6 +437,15 @@ public abstract class SvrProcess implements ProcessCall
 	{
 		return m_pi.getRecord_ID();
 	}   //  getRecord_ID
+	
+	/**
+	 *  Get Record_IDs
+	 *  @return Record_IDs
+	 */
+	protected int[] getRecord_IDs()
+	{
+		return m_pi.getRecord_IDs();
+	}   //  getRecord_ID
 
 	/**
 	 *  Get AD_User_ID

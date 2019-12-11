@@ -201,6 +201,23 @@ public class X_I_Inventory extends PO implements I_I_Inventory, I_Persistent
 		return (String)get_Value(COLUMNNAME_DocTypeName);
 	}
 
+	/** Set Guarantee Date.
+		@param GuaranteeDate 
+		Date when guarantee expires
+	  */
+	public void setGuaranteeDate (Timestamp GuaranteeDate)
+	{
+		set_Value (COLUMNNAME_GuaranteeDate, GuaranteeDate);
+	}
+
+	/** Get Guarantee Date.
+		@return Date when guarantee expires
+	  */
+	public Timestamp getGuaranteeDate () 
+	{
+		return (Timestamp)get_Value(COLUMNNAME_GuaranteeDate);
+	}
+
 	/** Set Import Error Message.
 		@param I_ErrorMsg 
 		Messages generated from import process
