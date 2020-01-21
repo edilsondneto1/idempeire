@@ -56,7 +56,8 @@ DynamicImport-Package: action.images
 Bundle-ClassPath: .,
  WEB-INF/lib/ckez.jar,
  WEB-INF/lib/daisydiff.jar,
- WEB-INF/lib/zk-codemirror.jar
+ WEB-INF/lib/zk-codemirror.jar,
+ WEB-INF/lib/owasp-java-html-sanitizer.jar
 Export-Package: fi.jawsy.jawwa.zk.atmosphere,
  metainfo.zk,
  org.adempiere.webui,
