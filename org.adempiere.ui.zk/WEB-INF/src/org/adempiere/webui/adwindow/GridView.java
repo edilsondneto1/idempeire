@@ -482,13 +482,13 @@ public class GridView extends Vlayout implements EventListener<Event>, IdSpace, 
 		Columns columns = new Columns();
 		
 		//frozen not working well on tablet devices yet
-		if (!ClientInfo.isMobile())
+		/*if (!ClientInfo.isMobile())
 		{
 			Frozen frozen = new Frozen();
 			//freeze selection and indicator column
 			frozen.setColumns(2);
 			listbox.appendChild(frozen);
-		}
+		}*/
 		
 		org.zkoss.zul.Column selection = new Column();
 		ZKUpdateUtil.setWidth(selection, "22px");
