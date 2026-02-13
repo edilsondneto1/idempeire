@@ -1,0 +1,3015 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Release 6.2_2019-01-06 -Smart Suite ERP, CRM and SCM- (c) 1999-2019 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community--><!--<!DOCTYPE idempiereTrl PUBLIC "-//ComPiere, Inc.//DTD iDempiere Translation 1.0//EN" "http://www.idempiere.com/dtd/idempiereTrl.dtd">--><idempiereTrl language="pt_BR" table="C_ElementValue">
+ <row id="419" trl="Y">
+  <value column="Name" original="Tree Farm Payable">Árvore Agrícola (Farm) a pagar</value>
+  <value column="Description" original="Tree Farm Payable">Árvore Agrícola (Farm) a pagar</value>
+ </row>
+ <row id="421" trl="Y">
+  <value column="Name" original="Sideline Revenue">Receitas secundárias</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="422" trl="Y">
+  <value column="Name" original="Royalties Revenue">Receitas de Royalties</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="423" trl="Y">
+  <value column="Name" original="Unearned revenue">Receitas ainda não realizadas</value>
+  <value column="Description" original="We have invoiced, but not delivered yet">Nós já faturamos, mas ainda não entregamos</value>
+ </row>
+ <row id="424" trl="Y">
+  <value column="Name" original="Not invoiced revenue">Receitas não faturadas</value>
+  <value column="Description" original="We delivered but have not invoiced yet">Nós já entregamos mas ainda não faturamos</value>
+ </row>
+ <row id="425" trl="Y">
+  <value column="Name" original="Other Revenue">Outras Receitas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="426" trl="Y">
+  <value column="Name" original="Trade Discounts">Descontos comerciais</value>
+  <value column="Description" original="Granted Trade discounts (corrects Product Revenue)">Descontos Comerciais concedidos (corrige Receita de Produto)</value>
+ </row>
+ <row id="427" trl="Y">
+  <value column="Name" original="Payment discount revenue">Receita de descontos de pagamentos</value>
+  <value column="Description" original="Granted early payment discount to customers">Descontos concedidos a clientes por pagamento antecipado</value>
+ </row>
+ <row id="428" trl="Y">
+  <value column="Name" original="Promotion Discounts">Descontos promocionais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="429" trl="Y">
+  <value column="Name" original="Cost of Goods Sold">Custos dos Bens Vendidos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="430" trl="Y">
+  <value column="Name" original="Product CoGs">Custo dos produtos vendidos (CoGs)</value>
+  <value column="Description" original="Cost of Goods Sold">Custos dos Bens Vendidos</value>
+ </row>
+ <row id="431" trl="Y">
+  <value column="Name" original="Product Expense">Despesa de Produto</value>
+  <value column="Description" original="Default Product or Service costs (I.e. not on inventory)">Custos padrão de Produtos ou Serviços (i.e. não estocados)</value>
+ </row>
+ <row id="432" trl="Y">
+  <value column="Name" original="Services Purchases">Compra de serviços</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="433" trl="Y">
+  <value column="Name" original="Sideline Purchases">Compras secundárias</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="434" trl="Y">
+  <value column="Name" original="Freight in">Frete de entrada</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="435" trl="Y">
+  <value column="Name" original="Returns">Devoluções</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="436" trl="Y">
+  <value column="Name" original="Returns Expense">Despesas de devoluções</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="437" trl="Y">
+  <value column="Name" original="Returns to Vendors">Devoluções de mercadorias aos fornecedores</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="438" trl="Y">
+  <value column="Name" original="Inventory CoGs">Custos dos Bens em Estoque</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="439" trl="Y">
+  <value column="Name" original="Inventory Shrinkage">Variação de estoques</value>
+  <value column="Description" original="Physical Inventory Gain/Loss">Ganho/Perda de Estoque Físico</value>
+ </row>
+ <row id="440" trl="Y">
+  <value column="Name" original="Inventory Write Down Below Cost">Reavaliação de estoques abaixo do custo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="441" trl="Y">
+  <value column="Name" original="Inventory Adjustment">Ajuste de estoques</value>
+  <value column="Description" original="Inventory Actual Accounting Value Adjustment">Ajuste de Valor Contábil Real do Estoque</value>
+ </row>
+ <row id="442" trl="Y">
+  <value column="Name" original="Inventory Revaluation">Reavaliação de Estoques</value>
+  <value column="Description" original="Difference to (lower cost) or market">Diferença a (menor custo) ou mercado</value>
+ </row>
+ <row id="443" trl="Y">
+  <value column="Name" original="CoGS Variances">Variações de Custo das Mercadorias Vendidas (CoGs)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="444" trl="Y">
+  <value column="Name" original="Invoice price variance">Variação do preço da fatura</value>
+  <value column="Description" original="Difference between product cost and invoice price (IPV)">Diferença entre custo do produto e preço de venda (PV)</value>
+ </row>
+ <row id="445" trl="Y">
+  <value column="Name" original="Purchase price variance">Variação do preço de compra</value>
+  <value column="Description" original="Difference between purchase price and standard costs (PPV)">Diferença entre preço de aquisição e custo padrão</value>
+ </row>
+ <row id="446" trl="Y">
+  <value column="Name" original="CoGs/Sales Discounts">CPV/Descontos de Vendas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="447" trl="Y">
+  <value column="Name" original="Trade discounts received">Descontos comerciais recebidos</value>
+  <value column="Description" original="Received Trade Discounts (corrects Product expense)">Descontos Comerciais recebidos (corrige custo de Produto)</value>
+ </row>
+ <row id="448" trl="Y">
+  <value column="Name" original="Payment discount revenue">Receita de descontos de pagamentos</value>
+  <value column="Description" original="Granted early payment discount from vendors">Desconto concedido por fornecedores por pagamento antecipado</value>
+ </row>
+ <row id="449" trl="Y">
+  <value column="Name" original="Expenses">Despesas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="450" trl="Y">
+  <value column="Name" original="Payroll Expenses">Despesas de folha de pagamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="451" trl="Y">
+  <value column="Name" original="Salaries">Salários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="452" trl="Y">
+  <value column="Name" original="Vacation Pay">Pagamento de férias - Funcionários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="453" trl="Y">
+  <value column="Name" original="Vacation Pay Owners">Pagamento de férias - Proprietários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="454" trl="Y">
+  <value column="Name" original="Sick Pay Owners">Auxílio doença - Proprietários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="455" trl="Y">
+  <value column="Name" original="Retirement (Pension, Profit Sharing, 401k)">Retirement (Pension, Profit Sharing, 401k)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="456" trl="Y">
+  <value column="Name" original="FICA Tax Owners">Contribuições do INSS - Proprietários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="457" trl="Y">
+  <value column="Name" original="Federal/State Unemployment">Seguro desemprego Federal/Estadual</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="458" trl="Y">
+  <value column="Name" original="Federal/State Unemployment Owners">Seguro desemprego Federal/Estadual - Proprietários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="459" trl="Y">
+  <value column="Name" original="Health Insurance Premium Owners">Prêmio de seguro saúde - Proprietários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="460" trl="Y">
+  <value column="Name" original="Health Insurance Employee Contribution">Seguro saúde - Contribuição dos funcionários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="461" trl="Y">
+  <value column="Name" original="Health Insurance Cobra Payments">Seguro saúde complementar em grupo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="462" trl="Y">
+  <value column="Name" original="Workers Compensation Insurance">Seguro de acidentes do trabalho</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="463" trl="Y">
+  <value column="Name" original="Disability Insurance Premium">Prêmio de seguro de invalidez</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="464" trl="Y">
+  <value column="Name" original="Disability Insurance Premium Owners">Prêmio de seguro de invalidez - Proprietários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="465" trl="Y">
+  <value column="Name" original="Disability Insurance Employee Contribution">Seguro de invalidez - Contribuição dos funcionários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="466" trl="Y">
+  <value column="Name" original="Life Insurance Premium">Prêmio de seguro de vida</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="467" trl="Y">
+  <value column="Name" original="Life Insurance Premium Owners">Prêmio de seguro de vida - Proprietários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="468" trl="Y">
+  <value column="Name" original="Life Insurance Employee Contribution">Seguro de vida - Contribuição dos funcionários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="469" trl="Y">
+  <value column="Name" original="Other Benefit Expense">Despesas com outros benefícios</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="470" trl="Y">
+  <value column="Name" original="Staff Gifts &amp; Perks" xml:space="preserve"><![CDATA[Funcionários Presentes & Regalias]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="471" trl="Y">
+  <value column="Name" original="Staff Picnic (100% Deductible)">Refeições de funcionários (100% Dedutível)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="472" trl="Y">
+  <value column="Name" original="Payroll Processing Expense">Despesas de processamento da folha de pagamentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="473" trl="Y">
+  <value column="Name" original="Occupancy Cost">Custo de Ocupação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="474" trl="Y">
+  <value column="Name" original="Rent Expense">Despesas de aluguel</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="475" trl="Y">
+  <value column="Name" original="Utilities">Utilidades: Água, luz</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="476" trl="Y">
+  <value column="Name" original="Other Occupancy Costs">Outros custos de ocupação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="477" trl="Y">
+  <value column="Name" original="Advertising">Anúncios</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="478" trl="Y">
+  <value column="Name" original="Media Advertising">Anúncios nos meios de comunicação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="479" trl="Y">
+  <value column="Name" original="Catalog, Newsletter">Catálogos, boletins informativos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="480" trl="Y">
+  <value column="Name" original="Events">Eventos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="481" trl="Y">
+  <value column="Name" original="Web Hosting">Hospedagem Web</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="482" trl="Y">
+  <value column="Name" original="Other Advertising &amp; Promotion" xml:space="preserve"><![CDATA[Outro Anúncio & Promoção]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="483" trl="Y">
+  <value column="Name" original="Vendor Advertising Allowances">Bonificações de anúncios de fornecedores</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="484" trl="Y">
+  <value column="Name" original="Telephone">Telefone</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="485" trl="Y">
+  <value column="Name" original="Mobile Telephone">Telefonia Móvel</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="486" trl="Y">
+  <value column="Name" original="Network Charges">Tarifas de Redes</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="487" trl="Y">
+  <value column="Name" original="Legal Fees">Honorários legais (advogados)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="488" trl="Y">
+  <value column="Name" original="Accounting Fees">Honorários de contabilidade</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="489" trl="Y">
+  <value column="Name" original="Inventory Verification Fees">Honorários de verificação de estoques</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="490" trl="Y">
+  <value column="Name" original="Stationary &amp; Supplies" xml:space="preserve"><![CDATA[Papelaria & Suprimentos]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="491" trl="Y">
+  <value column="Name" original="Stationary &amp; Supplies - Office Use" xml:space="preserve"><![CDATA[Papelaria & Suprimentos - Uso de Escritório]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="492" trl="Y">
+  <value column="Name" original="Janitorial Supplies">Suprimentos de zeladoria</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="493" trl="Y">
+  <value column="Name" original="Data Processing Supplies">Suprimentos para processamento de dados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="494" trl="Y">
+  <value column="Name" original="Data Processing Rental">Aluguel de Processamento de dados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="495" trl="Y">
+  <value column="Name" original="Outside Computer Services">Serviços de computação externa</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="496" trl="Y">
+  <value column="Name" original="Depreciation Expense">Despesas de Depreciação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="497" trl="Y">
+  <value column="Name" original="Building Depreciation">Depreciação de edificações</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="498" trl="Y">
+  <value column="Name" original="Leasehold Improvement Depreciation">Depreciação de benfeitorias em propriedades arrendadas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="499" trl="Y">
+  <value column="Name" original="Furniture Depreciation">Depreciação de móveis</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="500" trl="Y">
+  <value column="Name" original="Fixtures Depreciation">Depreciação de utensílios</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="501" trl="Y">
+  <value column="Name" original="Equipment Depreciation">Depreciação de equipamentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="502" trl="Y">
+  <value column="Name" original="Data Processing Equipment Depreciation">Depreciação de equipamentos de processamentos de dados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="503" trl="Y">
+  <value column="Name" original="Software Depreciation">Depreciação de Software</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="504" trl="Y">
+  <value column="Name" original="Business Travel">Viagens a negócios</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="505" trl="Y">
+  <value column="Name" original="Business Travel - Auto Reimbursement">Despesas de Viagens - Reembolso de uso de automóvel</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="506" trl="Y">
+  <value column="Name" original="Assets">Ativos</value>
+  <value column="Description" original="1"/>
+ </row>
+ <row id="507" trl="Y">
+  <value column="Name" original="Cash">Dinheiro</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="508" trl="Y">
+  <value column="Name" original="Checking Account">Conta Corrente</value>
+  <value column="Description" original="Bank Asset">Ativo Bancário</value>
+ </row>
+ <row id="509" trl="Y">
+  <value column="Name" original="Checking In-Transfer">Transferência Bancária</value>
+  <value column="Description" original="Bank transactions in transit">Transações Bancárias em trânsito</value>
+ </row>
+ <row id="510" trl="Y">
+  <value column="Name" original="Checking Unidentified Receipts">Recebimentos não identificados</value>
+  <value column="Description" original="Receipts from unidentified customer">Recebimentos de clientes não identificados</value>
+ </row>
+ <row id="511" trl="Y">
+  <value column="Name" original="Checking Unallocated Receipts">Recebimentos não alocados</value>
+  <value column="Description" original="Received, unallocated payments">Recebido, pagamentos não alocados</value>
+ </row>
+ <row id="512" trl="Y">
+  <value column="Name" original="Checking Account 2">Conta Corrente 2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="513" trl="Y">
+  <value column="Name" original="Savings Account">Conta de poupança</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="514" trl="Y">
+  <value column="Name" original="Cash in Registers">Registros de Caixa</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="515" trl="Y">
+  <value column="Name" original="Petty Cash">Caixa Interno</value>
+  <value column="Description" original="Cash Book Asset">Disponibilidade Monetária</value>
+ </row>
+ <row id="516" trl="Y">
+  <value column="Name" original="Petty Cash In-Transfer">Transferência do Caixa Interno para pequenas despesas</value>
+  <value column="Description" original="Cash Book Transfer">Transferência do Livro Caixa</value>
+ </row>
+ <row id="517" trl="Y">
+  <value column="Name" original="Accounts Receivable">Contas a Receber</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="518" trl="Y">
+  <value column="Name" original="Accounts Receivable - Trade">Contas a Receber - Comercial</value>
+  <value column="Description" original="Accounts Receivables">Contas a Receber</value>
+ </row>
+ <row id="519" trl="Y">
+  <value column="Name" original="A/R Non Sufficient Funds Returned Checks">C/R Cheques Devolvidos por Falta de Fundos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="520" trl="Y">
+  <value column="Name" original="A/R Trade Allowance for Bad Debit">C/R Reserva de caixa para devedores duvidosos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="521" trl="Y">
+  <value column="Name" original="Not invoiced receivables">Recebíveis não faturados</value>
+  <value column="Description" original="We delivered but have not invoiced yet">Nós já entregamos mas ainda não faturamos</value>
+ </row>
+ <row id="522" trl="Y">
+  <value column="Name" original="Credit Card in Transit">Cartão de Crédito em trânsito</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="523" trl="Y">
+  <value column="Name" original="In Transit A/R Amex">C/R Amex em trânsito</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="524" trl="Y">
+  <value column="Name" original="In Transit A/R Master Card">C/R Master Card em trânsito</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="525" trl="Y">
+  <value column="Name" original="In Transit A/R Visa">C/R Visa em trânsito</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="526" trl="Y">
+  <value column="Name" original="A/R Credit Cards Allowance for Bad Debit">C/R Provisão de cartão de crédito para devedores duvidosos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="527" trl="Y">
+  <value column="Name" original="Vendor Allowances Receivable">Bonificações recebíveis de fornecedor</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="528" trl="Y">
+  <value column="Name" original="Loans Receivable">Empréstimos Recebíveis</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="529" trl="Y">
+  <value column="Name" original="Loans Receivable Employees">Empréstimos Recebíveis de Funcionários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="530" trl="Y">
+  <value column="Name" original="Loans Receivable Others">Outros Empréstimos Recebíveis</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="531" trl="Y">
+  <value column="Name" original="Prepayments">Pagamentos Antecipados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="532" trl="Y">
+  <value column="Name" original="Vendor prepayment">Pagamento Antecipado a Fornecedores</value>
+  <value column="Description" original="Prepayments for future expense">Pagamentos antecipados de despesas futuras</value>
+ </row>
+ <row id="533" trl="Y">
+  <value column="Name" original="Employee Expense Prepayment">Adiantamento de despesas com funcionários</value>
+  <value column="Description" original="Expense advances">Adiantamentos de Despesas</value>
+ </row>
+ <row id="534" trl="Y">
+  <value column="Name" original="Tax credit A/R">Tax credit A/R</value>
+  <value column="Description" original="Tax to be reimbursed - before tax declaration">Tax to be reimbursed - before tax declaration</value>
+ </row>
+ <row id="535" trl="Y">
+  <value column="Name" original="Tax receivables">Impostos Recebíveis</value>
+  <value column="Description" original="Tax to receive based on tax declaration">Impostos a receber baseados na declaração de impostos</value>
+ </row>
+ <row id="536" trl="Y">
+  <value column="Name" original="A/R Miscellaneous">C/R Miscelânea</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="537" trl="Y">
+  <value column="Name" original="Investments">Investimentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="538" trl="Y">
+  <value column="Name" original="US Government Obligations">Obrigações do governo BR</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="539" trl="Y">
+  <value column="Name" original="Tax-Exempt Securities">Valores isentos de taxas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="540" trl="Y">
+  <value column="Name" original="Other Investments">Outros Investimentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="541" trl="Y">
+  <value column="Name" original="Inventory">Inventário</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="542" trl="Y">
+  <value column="Name" original="Prepaid Expenses, Deposits &amp; Other Current Assets" xml:space="preserve"><![CDATA[Despesas Antecipadas, Depósitos & Outros Ativos Circulantes]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="543" trl="Y">
+  <value column="Name" original="Prepaid Expenses">Despesas Antecipadas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="544" trl="Y">
+  <value column="Name" original="Prepaid Insurance">Seguro Antecipado</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="545" trl="Y">
+  <value column="Name" original="Prepaid Rent">Aluguel Antecipado</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="546" trl="Y">
+  <value column="Name" original="Prepaid Interest">Juros Antecipados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="547" trl="Y">
+  <value column="Name" original="Prepaid Others">Outras Antecipações</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="548" trl="Y">
+  <value column="Name" original="Deposits">Depósitos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="549" trl="Y">
+  <value column="Name" original="Deposit Rent">Depósito de Aluguel</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="550" trl="Y">
+  <value column="Name" original="Deposit Utilities">Depósito de Utilidades</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="551" trl="Y">
+  <value column="Name" original="Deposit Others">Outros Depósitos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="552" trl="Y">
+  <value column="Name" original="Other Current Assets">Outros Ativos Correntes</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="553" trl="Y">
+  <value column="Name" original="Other Current Assets">Outros Ativos Correntes</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="554" trl="Y">
+  <value column="Name" original="Land and Building">Terrenos e Construções</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="555" trl="Y">
+  <value column="Name" original="Land">Terrenos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="556" trl="Y">
+  <value column="Name" original="Building">Construções</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="557" trl="Y">
+  <value column="Name" original="Land Improvements">Melhorias em Terrenos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="558" trl="Y">
+  <value column="Name" original="Building Improvements">Melhorias em Construções</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="559" trl="Y">
+  <value column="Name" original="Leasehold Improvements">Benfeitoria em propriedade arrendada</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="560" trl="Y">
+  <value column="Name" original="Furniture, Fixtures &amp; Equipment" xml:space="preserve"><![CDATA[Móveis, Utensílios & Equipamentos]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="561" trl="Y">
+  <value column="Name" original="Furniture">Móveis</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="562" trl="Y">
+  <value column="Name" original="Fixtures">Utensílios</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="563" trl="Y">
+  <value column="Name" original="Equipment">Equipamentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="564" trl="Y">
+  <value column="Name" original="Vehicles">Veículos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="565" trl="Y">
+  <value column="Name" original="Data Processing Equipment">Equipamentos de Processamentos de Dados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="566" trl="Y">
+  <value column="Name" original="Software">Software</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="567" trl="Y">
+  <value column="Name" original="Project asset">Ativo de Projeto</value>
+  <value column="Description" original="Created Asset">Ativo Criado</value>
+ </row>
+ <row id="568" trl="Y">
+  <value column="Name" original="Project WIP">Trabalho em Andamento de Projeto (WIP)</value>
+  <value column="Description" original="Asset Work in Progress">Trabalho em Progresso Ativo</value>
+ </row>
+ <row id="569" trl="Y">
+  <value column="Name" original="Building Accumulated Depreciation">Depreciação acumulada de edificações</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="570" trl="Y">
+  <value column="Name" original="Land Improvement Accumulated Depreciation">Depreciação acumulada de melhorias em terrenos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="571" trl="Y">
+  <value column="Name" original="Building Improvement Accumulated Depreciation">Depreciação acumulada de melhorias em edificações</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="572" trl="Y">
+  <value column="Name" original="Furniture Accumulated Depreciation">Depreciação acumulada de mobiliário</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="573" trl="Y">
+  <value column="Name" original="Fixtures Accumulated Depreciation">Depreciação acumulada de mobiliário</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="574" trl="Y">
+  <value column="Name" original="Equipment Accumulated Depreciation">Depreciação acumulada de equipamentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="575" trl="Y">
+  <value column="Name" original="Vehicles Accumulated Depreciation">Depreciação acumulada de veículos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="576" trl="Y">
+  <value column="Name" original="Data Processing Equipment Accumulated Depreciation">Depreciação acumulada de equip. de processamentos de dados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="577" trl="Y">
+  <value column="Name" original="Other Assets">Outros Ativos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="578" trl="Y">
+  <value column="Name" original="Intangible Assets">Ativos Intangíveis</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="579" trl="Y">
+  <value column="Name" original="Amortizable Assets">Ativos amortizáveis</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="580" trl="Y">
+  <value column="Name" original="Customer Lists">Lista de Clientes</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="581" trl="Y">
+  <value column="Name" original="Other Intangible Assets">Outros ativos intangíveis</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="582" trl="Y">
+  <value column="Name" original="Accumulated Amortization">Accumulated Amortization</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="583" trl="Y">
+  <value column="Name" original="Other Assets">Outros Ativos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="584" trl="Y">
+  <value column="Name" original="Liabilities">Passivos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="585" trl="Y">
+  <value column="Name" original="Accounts Payables">Contas a Pagar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="586" trl="Y">
+  <value column="Name" original="Accounts Payables Trade">Contas a pagar comercial</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="587" trl="Y">
+  <value column="Name" original="Not invoiced receipts">Recebidos mas não faturados</value>
+  <value column="Description" original="Received products/services from vendors, but not invoiced">Produtos/serviços recebidos de fornecedores, mas não faturados</value>
+ </row>
+ <row id="588" trl="Y">
+  <value column="Name" original="Accounts Payable Services">Contas a pagar de serviços</value>
+  <value column="Description" original="Accounts Payables for non-product revenue">Contas a pagar de receitas não originárias de produtos</value>
+ </row>
+ <row id="589" trl="Y">
+  <value column="Name" original="Payment selection">Seleção de pagamentos</value>
+  <value column="Description" original="Selected A/P invoices for payment">Faturas A/P (Contas a Pagar) selecionadas para pagamento</value>
+ </row>
+ <row id="590" trl="Y">
+  <value column="Name" original="Customer Payables">Pagamentos a Clientes</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="591" trl="Y">
+  <value column="Name" original="Merchandise Credits Unredeemed">Créditos de mercadorias não resgatadas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="592" trl="Y">
+  <value column="Name" original="Gift Certificated Unredeemed">Certificados de presentes não resgatados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="593" trl="Y">
+  <value column="Name" original="Special Order Deposits">Ordens de depósitos especiais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="594" trl="Y">
+  <value column="Name" original="Mail Order Deposits">Ordens de depósitos por correio</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="595" trl="Y">
+  <value column="Name" original="Tax Payables">Impostos a Pagar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="596" trl="Y">
+  <value column="Name" original="Tax due">Imposto devido</value>
+  <value column="Description" original="Tax to be paid - before tax declaration">Impostos a serem pagos - antes da declaração de impostos</value>
+ </row>
+ <row id="597" trl="Y">
+  <value column="Name" original="Tax liability">Obrigação fiscal</value>
+  <value column="Description" original="Tax to be paid based on tax declaration">Impostos a pagar baseados na declaração de impostos</value>
+ </row>
+ <row id="598" trl="Y">
+  <value column="Name" original="Withholding (Tax)">Retenções de Impostos</value>
+  <value column="Description" original="Withholding for 1099 or Quality Guarantee">Retenção para 1099 ou Garantia de Qualidade</value>
+ </row>
+ <row id="599" trl="Y">
+  <value column="Name" original="Withholding (Other)">Outras Retenções</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="600" trl="Y">
+  <value column="Name" original="Intercompany Due To">Devido a coligadas</value>
+  <value column="Description" original="Default Payables account for intercompany trx">Conta Padrão de Pagáveis para transferências intra-companhia</value>
+ </row>
+ <row id="601" trl="Y">
+  <value column="Name" original="Accrued Expenses">Reservas de Despesas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="602" trl="Y">
+  <value column="Name" original="Accrued Payroll">Salários a pagar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="603" trl="Y">
+  <value column="Name" original="Payroll Withholdings">Retenções de folha de pagamentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="604" trl="Y">
+  <value column="Name" original="Federal Tax Withholding">Retenções de impostos Federais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="605" trl="Y">
+  <value column="Name" original="FICA Withholding">Retenção do INSS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="606" trl="Y">
+  <value column="Name" original="Medicare Withholding">Retenções de planos de saúde</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="607" trl="Y">
+  <value column="Name" original="State Tax Withholding">Retenções de Impostos Estaduais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="608" trl="Y">
+  <value column="Name" original="Local Tax Withholding">Retenções de Impostos Municipais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="609" trl="Y">
+  <value column="Name" original="401k &amp; Pension Withholding" xml:space="preserve"><![CDATA[401k & Pension Withholding]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="610" trl="Y">
+  <value column="Name" original="Garnishment Withholding">Retenções de Pagamentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="611" trl="Y">
+  <value column="Name" original="Miscellaneous Withholding">Retenções diversas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="612" trl="Y">
+  <value column="Name" original="Accrued Payroll Taxes">Provisões de Impostos sobre salários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="613" trl="Y">
+  <value column="Name" original="Federal Unemployment Employers Contribution">Federal Unemployment Employers Contribution</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="614" trl="Y">
+  <value column="Name" original="State Unemployment Employers Contribution">Contribuição Estadual para fundo de desemprego (empresa)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="615" trl="Y">
+  <value column="Name" original="Sales Tax Collected">Impostos sobre Vendas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="616" trl="Y">
+  <value column="Name" original="Accrued Retirement Plan Expense">Provisão de despesas com planos de aposentadoria</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="617" trl="Y">
+  <value column="Name" original="Accrued Expenses Others">Outras provisões de despesas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="618" trl="Y">
+  <value column="Name" original="Short Term Obligation">Obrigações de curto prazo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="619" trl="Y">
+  <value column="Name" original="Current Portion of Long Term Debt">Parcela atual das dívidas de longo prazo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="620" trl="Y">
+  <value column="Name" original="Long Term Liabilities">Exigível a Longo Prazo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="621" trl="Y">
+  <value column="Name" original="Mortgage">Hipoteca</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="622" trl="Y">
+  <value column="Name" original="Loan from Owner/Stockholder">Empréstimos de proprietários/acionistas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="623" trl="Y">
+  <value column="Name" original="Other Long Term Obligation">Outras obrigações de longo prazo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="624" trl="Y">
+  <value column="Name" original="Owner's Equity/Net Worth">Patrimônio dos Proprietários/Patrimônio Líquido</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="625" trl="Y">
+  <value column="Name" original="Capital">Capital</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="626" trl="Y">
+  <value column="Name" original="Capital/Common Stock">Capital/Ações Ordinárias</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="627" trl="Y">
+  <value column="Name" original="Capital in excess of Par on Common Stock">Capital excesso do valor nominal das ações ordinárias</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="628" trl="Y">
+  <value column="Name" original="Capital in excess of Par on Preferred Stock">Capital excesso do valor nominal das ações preferenciais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="629" trl="Y">
+  <value column="Name" original="Earnings">Lucros e Ganhos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="630" trl="Y">
+  <value column="Name" original="Drawings">Retiradas em dinheiro ou mercadoria</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="631" trl="Y">
+  <value column="Name" original="Retained Earnings">Lucros acumulados</value>
+  <value column="Description" original="Year end processing to balance account (Income Summary)">Processamento de Final de Ano para balanço de contas (Resumo de Resultados)</value>
+ </row>
+ <row id="632" trl="Y">
+  <value column="Name" original="Sales">Vendas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="633" trl="Y">
+  <value column="Name" original="Services Revenue">Receita de serviços</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="634" trl="Y">
+  <value column="Name" original="Direct Labor">Mão-de-obra direta</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="635" trl="Y">
+  <value column="Name" original="Purchase price variance Offset">Ajuste da variação do preço de compra</value>
+  <value column="Description" original="Offset Account for Purchase price variance (PPV)">Conta de Ajuste para variação de preço de compra (VPC)</value>
+ </row>
+ <row id="636" trl="Y">
+  <value column="Name" original="Wages Owners">Salários - Proprietários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="637" trl="Y">
+  <value column="Name" original="Sick Pay">Auxílio doença - Funcionários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="638" trl="Y">
+  <value column="Name" original="FICA Tax">Contribuições do INSS - Funcionários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="639" trl="Y">
+  <value column="Name" original="Health Insurance Premium">Prêmio de seguro saúde</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="640" trl="Y">
+  <value column="Name" original="Joint Advertising">Anúncios em conjunto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="641" trl="Y">
+  <value column="Name" original="Telephone and Communications">Telefone e Comunicações</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="642" trl="Y">
+  <value column="Name" original="Professional Services">Serviços Profissionais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="643" trl="Y">
+  <value column="Name" original="Other Consulting Fees">Outros honorários de consultoria</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="644" trl="Y">
+  <value column="Name" original="Data Processing">Processamento de Dados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="645" trl="Y">
+  <value column="Name" original="Data Processing Other Expense">Data Processing Other Expense</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="646" trl="Y">
+  <value column="Name" original="Building Improvement Depreciation">Depreciação de benfeitorias em edificações</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="647" trl="Y">
+  <value column="Name" original="Vehicles Depreciation">Depreciação de veículos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="648" trl="Y">
+  <value column="Name" original="Business Travel - Plane/Train/Taxi">Despesas de Viagens - Avião/Trem/Taxi</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="649" trl="Y">
+  <value column="Name" original="Business Travel - Hotel">Despesas de Viagens - Hotel</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="650" trl="Y">
+  <value column="Name" original="Business Meals &amp; Entertainment (50%)" xml:space="preserve"><![CDATA[Refeições de Negócios & Entretenimento (50%)]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="651" trl="Y">
+  <value column="Name" original="Staff Meeting Food (100%)">Alimentação em encontros de funcionários (100%)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="652" trl="Y">
+  <value column="Name" original="Employee expense">Despesas de funcionários</value>
+  <value column="Description" original="Default employee expenses">Despesas Padrão de Funcionários</value>
+ </row>
+ <row id="653" trl="Y">
+  <value column="Name" original="Business Travel Other Expense">Outras despesas de viagens de negócios</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="654" trl="Y">
+  <value column="Name" original="Insurance">Seguro</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="655" trl="Y">
+  <value column="Name" original="Business Insurance">Seguro empresarial</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="656" trl="Y">
+  <value column="Name" original="Real Estate Insurance">Seguros de imóveis</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="657" trl="Y">
+  <value column="Name" original="Vehicle Insurance">Seguros de veículos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="658" trl="Y">
+  <value column="Name" original="Other Insurance">Outros seguros</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="659" trl="Y">
+  <value column="Name" original="Payment Processor Costs">Custos de Processamento de Pagamentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="660" trl="Y">
+  <value column="Name" original="Credit Card Service Charges">Tarifas de serviços de cartões de crédito</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="661" trl="Y">
+  <value column="Name" original="Bank Service Charges">Tarifas de serviços bancários</value>
+  <value column="Description" original="Bank expenses">Despesas Bancárias</value>
+ </row>
+ <row id="662" trl="Y">
+  <value column="Name" original="Other Payment Service Charges">Outras tarifas de serviços de pagamentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="663" trl="Y">
+  <value column="Name" original="Dues &amp; Subscription" xml:space="preserve"><![CDATA[Quotas & Subscrição]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="664" trl="Y">
+  <value column="Name" original="Association Membership Fees">Tarifas de associação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="665" trl="Y">
+  <value column="Name" original="Subscription Fees">Tarifas de subscrição</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="666" trl="Y">
+  <value column="Name" original="Office Expense">Despesas de Escritório</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="667" trl="Y">
+  <value column="Name" original="Office Expense">Despesas de Escritório</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="668" trl="Y">
+  <value column="Name" original="Posting &amp; Shipping" xml:space="preserve"><![CDATA[Postagem & Expedição]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="669" trl="Y">
+  <value column="Name" original="Postage Expense">Despesas de correios</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="670" trl="Y">
+  <value column="Name" original="Customer Postage Fees Received">Despesas de transportes de materiais recebidos de clientes</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="671" trl="Y">
+  <value column="Name" original="Shipping Expenses">Despesas de despacho</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="672" trl="Y">
+  <value column="Name" original="Taxes and Licenses">Taxas e Licenças</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="673" trl="Y">
+  <value column="Name" original="Inventory &amp; Use Taxes" xml:space="preserve"><![CDATA[Inventory & Use Taxes]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="674" trl="Y">
+  <value column="Name" original="Real Estate Taxes">Impostos sobre Imóveis</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="675" trl="Y">
+  <value column="Name" original="Business Licenses &amp; Fees" xml:space="preserve"><![CDATA[Licenças de Negócios & Taxas]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="676" trl="Y">
+  <value column="Name" original="Education">Educação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="677" trl="Y">
+  <value column="Name" original="Education Travel">Viagens de Treinamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="678" trl="Y">
+  <value column="Name" original="Education Meals &amp; Entertainment (50%)" xml:space="preserve"><![CDATA[Refeições de Educação & Entretenimento (50%)]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="679" trl="Y">
+  <value column="Name" original="Education Other">Outros Custos de Educação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="680" trl="Y">
+  <value column="Name" original="Office Equipment Rent">Aluguel de equipamento de escritório</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="681" trl="Y">
+  <value column="Name" original="Store Equipment Rent">Aluguel de equipamentos de armazenagem</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="682" trl="Y">
+  <value column="Name" original="Repairs &amp; Maintenance" xml:space="preserve"><![CDATA[Reparos & Manutenção]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="683" trl="Y">
+  <value column="Name" original="Building Repairs &amp; Maintenance" xml:space="preserve"><![CDATA[Building Repairs & Maintenance]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="684" trl="Y">
+  <value column="Name" original="Furniture, Equipment Repairs &amp; Maintenance" xml:space="preserve"><![CDATA[Furniture, Equipment Repairs & Maintenance]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="685" trl="Y">
+  <value column="Name" original="Software Maintenance">Software Maintenance</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="686" trl="Y">
+  <value column="Name" original="Vehicle Repairs &amp; Maintenance" xml:space="preserve"><![CDATA[Vehicle Repairs & Maintenance]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="687" trl="Y">
+  <value column="Name" original="Repairs &amp; Maintenance Other" xml:space="preserve"><![CDATA[Reparos & Outras Manutenções]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="688" trl="Y">
+  <value column="Name" original="Other Operating Expenses">Outras Despesas Operacionais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="689" trl="Y">
+  <value column="Name" original="Collection Expense">Despesas de cobranças</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="690" trl="Y">
+  <value column="Name" original="Petty Cash Over/Short">Sobras e faltas de caixa interno</value>
+  <value column="Description" original="Petty Cash Differences">Diferenças do Caixa Interno para pequenas despesas</value>
+ </row>
+ <row id="691" trl="Y">
+  <value column="Name" original="Recruitment Costs">Custos de Recrutamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="692" trl="Y">
+  <value column="Name" original="Vehicle Expense">Despesas com veículos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="693" trl="Y">
+  <value column="Name" original="Amortization Expense">Despesas de Amortização</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="694" trl="Y">
+  <value column="Name" original="Franchise Fee / Royalty Fees">Pagamentos de franquias e direitos de exploração</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="695" trl="Y">
+  <value column="Name" original="Miscellaneous Expense">Despesas diversas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="696" trl="Y">
+  <value column="Name" original="Default/Suspense Accounts">Contas suspensas / Contas padrão</value>
+  <value column="Description" original="Temporary accounts - balance should be zero">Contas Temporárias - balanço deve ser zero</value>
+ </row>
+ <row id="697" trl="Y">
+  <value column="Name" original="Default account">Conta padrão</value>
+  <value column="Description" original="Default Account (if no other account is defined) V1.1">Conta Padrão (se nenhuma outra conta for definida) V1.1</value>
+ </row>
+ <row id="698" trl="Y">
+  <value column="Name" original="Suspense balancing">Contrapartidas suspensas</value>
+  <value column="Description" original="Difference to make journal balance in source currency - needs to be solved">Diferença para fazer o balanço diário na moeda de origem - precisa ser resolvido</value>
+ </row>
+ <row id="699" trl="Y">
+  <value column="Name" original="Suspense error">Erros suspensos</value>
+  <value column="Description" original="Import did not find account - needs to be solved">Importação não encontrou a conta - precisa ser resolvido</value>
+ </row>
+ <row id="700" trl="Y">
+  <value column="Name" original="Cash book expense">Despesas do caixa interno</value>
+  <value column="Description" original="Default other expense for petty cash transactions">Padrão de outras despesas para transações do caixa interno</value>
+ </row>
+ <row id="701" trl="Y">
+  <value column="Name" original="Cash book receipts">Receitas do caixa interno</value>
+  <value column="Description" original="Default other revenue for petty cash transactions">Padrão de outras receitas para transações do caixa interno</value>
+ </row>
+ <row id="702" trl="Y">
+  <value column="Name" original="Charge expense">Despesas (Charge expense)</value>
+  <value column="Description" original="Default other expense">Padrão de outras despesas</value>
+ </row>
+ <row id="703" trl="Y">
+  <value column="Name" original="Charge revenue">Receitas (Charge revenue)</value>
+  <value column="Description" original="Default other revenue">Padrão de outras receitas</value>
+ </row>
+ <row id="704" trl="Y">
+  <value column="Name" original="Other Income">Outras Receitas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="705" trl="Y">
+  <value column="Name" original="Interest Income">Rendimentos de juros</value>
+  <value column="Description" original="Bank interest revenue">Receitas de Juros Bancários</value>
+ </row>
+ <row id="706" trl="Y">
+  <value column="Name" original="Dividend Income">Dividend Income</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="707" trl="Y">
+  <value column="Name" original="Rental Income">Rendimentos de aluguel</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="708" trl="Y">
+  <value column="Name" original="Sales Tax Commission">Comissão sobre impostos de vendas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="709" trl="Y">
+  <value column="Name" original="Currency Gain">Ganhos Cambiais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="710" trl="Y">
+  <value column="Name" original="Bank revaluation gain">Ganhos de reavaliação bancária</value>
+  <value column="Description" original="Foreign currency bank account gain">Ganho de conta bancária em moeda estrangeira</value>
+ </row>
+ <row id="711" trl="Y">
+  <value column="Name" original="Bank settlement gain">Ganhos de liquidação bancária</value>
+  <value column="Description" original="Difference between payment and bank account currency">Diferença entre a moeda do pagamento e a moeda da conta bancária</value>
+ </row>
+ <row id="712" trl="Y">
+  <value column="Name" original="Unrealized gain">Ganhos não realizados</value>
+  <value column="Description" original="Difference between foreign currency receivables/payables and current rate">Diferença entre contas a pagar/receber em moeda estrangeira e a taxa de conversão atual</value>
+ </row>
+ <row id="713" trl="Y">
+  <value column="Name" original="Capital Gains Income">Receita de ganhos de capital</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="714" trl="Y">
+  <value column="Name" original="Fixed Asset Sale Gain">Ganhos com venda de ativo fixo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="715" trl="Y">
+  <value column="Name" original="Other Income">Outras Receitas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="716" trl="Y">
+  <value column="Name" original="Other Expense">Outras Despesas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="717" trl="Y">
+  <value column="Name" original="Interest Expense">Despesas com juros</value>
+  <value column="Description" original="Bank interest expense">Despesas de Juros Bancários</value>
+ </row>
+ <row id="718" trl="Y">
+  <value column="Name" original="Mortgage Interest Expense">Mortgage Interest Expense</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="719" trl="Y">
+  <value column="Name" original="Charitable Contributions">Contribuições de caridade</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="720" trl="Y">
+  <value column="Name" original="Currency Loss">Perdas Cambiais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="721" trl="Y">
+  <value column="Name" original="Bank revaluation loss">Perdas de reavaliação bancária</value>
+  <value column="Description" original="Foreign currency bank account loss">Perda de conta bancária em moeda estrangeira</value>
+ </row>
+ <row id="722" trl="Y">
+  <value column="Name" original="Unrealized loss">Perdas não realizadas</value>
+  <value column="Description" original="Difference between foreign currency receivables/payables and current rate">Diferença entre contas a pagar/receber em moeda estrangeira e a taxa de conversão atual</value>
+ </row>
+ <row id="723" trl="Y">
+  <value column="Name" original="Realized loss">Perdas realizadas</value>
+  <value column="Description" original="Difference between invoice and payment currency">Diferença entre a moeda da fatura e a moeda do pagamento</value>
+ </row>
+ <row id="724" trl="Y">
+  <value column="Name" original="Currency balancing">Contrapartida cambial</value>
+  <value column="Description" original="Rounding difference to make journal balance in accounting currency">Arredondamento de diferenças para fazer o balanço diário na moeda contábil</value>
+ </row>
+ <row id="725" trl="Y">
+  <value column="Name" original="Capital Gains Loss">Ganho e Perdas de Capital</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="726" trl="Y">
+  <value column="Name" original="Fixed Asset Sale Loss">Perda de Venda de Ativos Imobilizados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="727" trl="Y">
+  <value column="Name" original="Other Expense">Outras Despesas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="728" trl="Y">
+  <value column="Name" original="Income Tax &amp; Summary" xml:space="preserve"><![CDATA[Imposto de Renda & Resumo]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="729" trl="Y">
+  <value column="Name" original="State Income Tax">Imposto de Renda Estadual</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="730" trl="Y">
+  <value column="Name" original="Local Income Tax">Imposto de Renda Municipal</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="731" trl="Y">
+  <value column="Name" original="Costing">Custeio</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="732" trl="Y">
+  <value column="Name" original="Profit Center Costing Distribution">Distribuição de Custos por Centro de Lucro</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="733" trl="Y">
+  <value column="Name" original="Project Costing Distribution">Distribuição de custos de projetos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="734" trl="Y">
+  <value column="Name" original="Commitment Accounting">Comprometimento Contábil</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="735" trl="Y">
+  <value column="Name" original="PO Encumbrance">Obrigações com Pedidos de Compras</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="736" trl="Y">
+  <value column="Name" original="PO Commitment">Comprometimento com Pedidos de Compras</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="737" trl="Y">
+  <value column="Name" original="SO Future Revenue">Receitas futuras com Pedido de Vendas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="738" trl="Y">
+  <value column="Name" original="In Transit A/R ATM Cards">C/R ATM Card em trânsito</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="739" trl="Y">
+  <value column="Name" original="Loans Receivable Owners/Shareholders">Empréstimos Recebíveis de Proprietários/Acionistas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="740" trl="Y">
+  <value column="Name" original="Tax receivables">Impostos Recebíveis</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="741" trl="Y">
+  <value column="Name" original="Intercompany Due From">Devido de coligadas</value>
+  <value column="Description" original="Default Receivables account for intercompany trx">Conta Padrão de Recebíveis para transferências intra-companhia</value>
+ </row>
+ <row id="742" trl="Y">
+  <value column="Name" original="Product asset">Produtos Ativos</value>
+  <value column="Description" original="Product Inventory Account">Conta de Estoque de Produto</value>
+ </row>
+ <row id="743" trl="Y">
+  <value column="Name" original="Project Assets">Ativos de Projetos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="744" trl="Y">
+  <value column="Name" original="Accumulated Depreciation">Depreciação Acumulada</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="745" trl="Y">
+  <value column="Name" original="Leasehold Improvement Accumulated Depreciation">Depreciação acumulada de melhoria em propriedades arrendadas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="746" trl="Y">
+  <value column="Name" original="Software Accumulated Depreciation">Depreciação acumulada de software</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="747" trl="Y">
+  <value column="Name" original="Goodwill">Marca comercial</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="748" trl="Y">
+  <value column="Name" original="Cash Surrender Value of Life Insurance">Valor de resgate de seguro de vida</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="749" trl="Y">
+  <value column="Name" original="Accounts Payable Trade">Contas a pagar comercial</value>
+  <value column="Description" original="Accounts Payables">Contas a Pagar</value>
+ </row>
+ <row id="750" trl="Y">
+  <value column="Name" original="Customer Prepayments">Adiantamentos de clientes</value>
+  <value column="Description" original="Prepayments for future revenue">Pagamentos antecipados para receitas futuras</value>
+ </row>
+ <row id="751" trl="Y">
+  <value column="Name" original="FICA Employers Contribution">Contribuição dos funcionários para o INSS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="752" trl="Y">
+  <value column="Name" original="Accrued Use Tax">Provisão de taxas de utilização</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="753" trl="Y">
+  <value column="Name" original="Current Note Payables">Títulos a pagar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="754" trl="Y">
+  <value column="Name" original="Long Term Obligation">Obrigações de longo prazo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="755" trl="Y">
+  <value column="Name" original="Current Portion of Long Term Debt">Parcela atual das dívidas de longo prazo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="756" trl="Y">
+  <value column="Name" original="Preferred Stock">Ações preferenciais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="757" trl="Y">
+  <value column="Name" original="Dividends">Dividends</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="758" trl="Y">
+  <value column="Name" original="Trade Revenue">Receita comercial</value>
+  <value column="Description" original="Default Product or Service revenue">Receita de Produtos ou Serviços padrão</value>
+ </row>
+ <row id="759" trl="Y">
+  <value column="Name" original="Customer Package Expense">Despesas de embalagens para clientes</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="760" trl="Y">
+  <value column="Name" original="Tax expense">Despesas de Impostos pagos a fornecedores</value>
+  <value column="Description" original="Sales Tax paid to Vendors">Imposto sobre Vendas pago a Fornecedores</value>
+ </row>
+ <row id="761" trl="Y">
+  <value column="Name" original="Education Course Fees">Pagamentos de cursos e treinamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="762" trl="Y">
+  <value column="Name" original="Equipment Rent">Aluguel de Equipamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="763" trl="Y">
+  <value column="Name" original="Equipment Rent Other">Outros aluguéis de equipamentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="764" trl="Y">
+  <value column="Name" original="Data Processing Repairs &amp; Maintenance" xml:space="preserve"><![CDATA[Data Processing Repairs & Maintenance]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="765" trl="Y">
+  <value column="Name" original="Bad Debts Write-off">Baixa de dívida incobrável</value>
+  <value column="Description" original="Receivables write-off - bad debt">Baixa de contas a receber - Credores duvidosos</value>
+ </row>
+ <row id="766" trl="Y">
+  <value column="Name" original="Penalties">Multas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="767" trl="Y">
+  <value column="Name" original="Realized gain">Ganhos realizados</value>
+  <value column="Description" original="Difference between invoice and payment currency">Diferença entre a moeda da fatura e a moeda do pagamento</value>
+ </row>
+ <row id="768" trl="Y">
+  <value column="Name" original="Uninsured Casualty Loss">Perdas acidentais não seguradas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="769" trl="Y">
+  <value column="Name" original="Bank settlement loss">Perdas de liquidação bancária</value>
+  <value column="Description" original="Difference between payment and bank account currency">Diferença entre a moeda do pagamento e a moeda da conta bancária</value>
+ </row>
+ <row id="770" trl="Y">
+  <value column="Name" original="Federal Income Tax">Imposto de Renda Federal</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="771" trl="Y">
+  <value column="Name" original="Income Summary">Resumo de Impostos</value>
+  <value column="Description" original="Year end processing to balance account (Retained Earnings)">Processamento de Final de Ano para balanço de contas (Ganhos Retidos)</value>
+ </row>
+ <row id="772" trl="Y">
+  <value column="Name" original="Wages">Ordenado de horistas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="773" trl="Y">
+  <value column="Name" original="Land Improvement Depreciation">Depreciação de benfeitorias em terrenos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="774" trl="Y">
+  <value column="Name" original="Accounts Receivable - Trade">Contas a Receber - Comercial</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="775" trl="Y">
+  <value column="Name" original="Licenses &amp; Fees - Other" xml:space="preserve"><![CDATA[Licenças & Taxas - Outros]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="776" trl="Y">
+  <value column="Name" original="General Trade Inventory">Inventário Geral de Comercialização</value>
+  <value column="Description" original="Inventory Account">Conta de Estoque</value>
+ </row>
+ <row id="777" trl="Y">
+  <value column="Name" original="Medicare Employers Contribution">Contribuições dos funcionários para planos de saúde</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="778" trl="Y">
+  <value column="Name" original="Commissions Paid">Comissões Pagas</value>
+  <value column="Description" original="Commissions Paid">Comissões Pagas</value>
+ </row>
+ <row id="780" trl="Y">
+  <value column="Name" original="Inventory Clearing">Limpeza de Estoque</value>
+  <value column="Description" original="Default Product costs (I.e. on inventory)">Custo de Produto padrão (i.é. no estoque)</value>
+ </row>
+ <row id="781" trl="Y">
+  <value column="Name" original="Cost Adjustments">Ajustes de Custos</value>
+  <value column="Description" original="Product Cost Adjustments">Ajustes de Custos de Produto</value>
+ </row>
+ <row id="782" trl="Y">
+  <value column="Name" original="Accounts Receivable Services - Trade">Contas a Receber de Serviços - Comercial</value>
+  <value column="Description" original="Accounts Receivables for Services">Pagamentos a Receber por Serviços</value>
+ </row>
+ <row id="783" trl="Y">
+  <value column="Name" original="7-Expenses">7-Despesas</value>
+  <value column="Description" original="7-Expenses">7-Despesas</value>
+ </row>
+ <row id="50000" trl="Y">
+  <value column="Name" original="SO Commitment">SO Commitment</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50001" trl="Y">
+  <value column="Name" original="Using Variance">Análise de Variância</value>
+  <value column="Description" original="Account for Using Variance">Conta para Análise de Variância</value>
+ </row>
+ <row id="50002" trl="Y">
+  <value column="Name" original="Method Change Variance">Método de Alteração de Variância</value>
+  <value column="Description" original="Account for Method Change Variance">Conta para Método de Alteração de Variância</value>
+ </row>
+ <row id="50003" trl="Y">
+  <value column="Name" original="Rate Variance">Relação de Variância</value>
+  <value column="Description" original="Account for Rate Variance">Conta para Relação de Variância</value>
+ </row>
+ <row id="50004" trl="Y">
+  <value column="Name" original="Mix Variance">Variância Mista</value>
+  <value column="Description" original="Account for Rate Variance">Conta para Relação de Variância</value>
+ </row>
+ <row id="50005" trl="Y">
+  <value column="Name" original="Work In Process">Trabalho em Processamento</value>
+  <value column="Description" original="Work In Process Account">Conta Trabalho em Processamento</value>
+ </row>
+ <row id="50006" trl="Y">
+  <value column="Name" original="Floor Stock">Estoque de Chão de Fábrica</value>
+  <value column="Description" original="Floor Stock Account">Conta Estoque de Chão de Fábrica</value>
+ </row>
+ <row id="50007" trl="Y">
+  <value column="Name" original="Labor (Absorbed)">Mão-de-Obra (Absorvida)</value>
+  <value column="Description" original="Labor Absorbed account">Conta Mão-de-Obra Absorvida</value>
+ </row>
+ <row id="50008" trl="Y">
+  <value column="Name" original="Expense (Absorbed)">Despesas (Absorvidas)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50009" trl="Y">
+  <value column="Name" original="Burden (Absorbed)">Encargos (Absorvidos)</value>
+  <value column="Description" original="Burden Absorbed account">Conta Encargos Absorvidos</value>
+ </row>
+ <row id="50010" trl="Y">
+  <value column="Name" original="Cost Of Production">Custo de Produção</value>
+  <value column="Description" original="Cost Of Production Account">Conta Custos de Produção</value>
+ </row>
+ <row id="50011" trl="Y">
+  <value column="Name" original="Outside Processing (Subcontract)">Processamento Terceirizado (Subcontratação)</value>
+  <value column="Description" original="Outside Processing Account">Conta Processamento Terceirizado</value>
+ </row>
+ <row id="50014" trl="Y">
+  <value column="Name" original="Overhead (Applied)">Despesas Gerais Indiretas (Aplicada)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50016" trl="Y">
+  <value column="Name" original="Scrap">Sucata</value>
+  <value column="Description" original="Scrap Account">Conta Sucata</value>
+ </row>
+ <row id="50017" trl="Y">
+  <value column="Name" original="Average Cost Variance">Variância de Custo Médio</value>
+  <value column="Description" original="Account for Average Cost Variance">Conta para Variância de Custo Médio</value>
+ </row>
+ <row id="200000" trl="N">
+  <value column="Name" original="Landed Cost Clearing">Landed Cost Clearing</value>
+  <value column="Description" original="Account for Landed Cost Clearing">Account for Landed Cost Clearing</value>
+ </row>
+ <row id="2000000" trl="N">
+  <value column="Name" original="Custo dos Serviços Prestados">Custo dos Serviços Prestados</value>
+  <value column="Description" original="28">28</value>
+ </row>
+ <row id="2000001" trl="N">
+  <value column="Name" original="Outras Receitas">Outras Receitas</value>
+  <value column="Description" original="15">15</value>
+ </row>
+ <row id="2000002" trl="N">
+  <value column="Name" original="Diferença da Variação do Custo na Entrada">Diferença da Variação do Custo na Entrada</value>
+  <value column="Description" original="41">41</value>
+ </row>
+ <row id="2000003" trl="N">
+  <value column="Name" original="Caixa">Caixa</value>
+  <value column="Description" original="1.01.01.01.00">1.01.01.01.00</value>
+ </row>
+ <row id="2000004" trl="N">
+  <value column="Name" original="Outras Receitas do Caixa">Outras Receitas do Caixa</value>
+  <value column="Description" original="24">24</value>
+ </row>
+ <row id="2000005" trl="N">
+  <value column="Name" original="Despesas de Colaboradores">Despesas de Colaboradores</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000006" trl="N">
+  <value column="Name" original="Outras Despesas">Outras Despesas</value>
+  <value column="Description" original="15">15</value>
+ </row>
+ <row id="2000007" trl="N">
+  <value column="Name" original="Variação do Custo Na Entrada">Variação do Custo Na Entrada</value>
+  <value column="Description" original="28">28</value>
+ </row>
+ <row id="2000008" trl="N">
+  <value column="Name" original="Descontos Financeiros Concedidos">Descontos Financeiros Concedidos</value>
+  <value column="Description" original="32">32</value>
+ </row>
+ <row id="2000009" trl="N">
+  <value column="Name" original="Duplicatas a Pagar - Serviços">Duplicatas a Pagar - Serviços</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000010" trl="N">
+  <value column="Name" original="Duplicatas a Pagar">Duplicatas a Pagar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000011" trl="N">
+  <value column="Name" original="Outras Despesas do Caixa">Outras Despesas do Caixa</value>
+  <value column="Description" original="24">24</value>
+ </row>
+ <row id="2000012" trl="N">
+  <value column="Name" original="Outros Lançamentos (Carga Automática)">Outros Lançamentos (Carga Automática)</value>
+  <value column="Description" original="37">37</value>
+ </row>
+ <row id="2000013" trl="N">
+  <value column="Name" original="Descontos Recebidos">Descontos Recebidos</value>
+  <value column="Description" original="19">19</value>
+ </row>
+ <row id="2000014" trl="N">
+  <value column="Name" original="Adiantamentos a Fornecedores">Adiantamentos a Fornecedores</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000015" trl="N">
+  <value column="Name" original="Diferença de Câmbio - Contas Em Moeda Estrangeira">Diferença de Câmbio - Contas Em Moeda Estrangeira</value>
+  <value column="Description" original="49">49</value>
+ </row>
+ <row id="2000016" trl="N">
+  <value column="Name" original="Reavaliação do Inventário">Reavaliação do Inventário</value>
+  <value column="Description" original="25">25</value>
+ </row>
+ <row id="2000017" trl="N">
+  <value column="Name" original="Conta Padrão">Conta Padrão</value>
+  <value column="Description" original="12">12</value>
+ </row>
+ <row id="2000018" trl="N">
+  <value column="Name" original="Receitas de Vendas">Receitas de Vendas</value>
+  <value column="Description" original="19">19</value>
+ </row>
+ <row id="2000019" trl="N">
+  <value column="Name" original="Diferença de Câmbio - Contas Em Moeda Estrangeira">Diferença de Câmbio - Contas Em Moeda Estrangeira</value>
+  <value column="Description" original="49">49</value>
+ </row>
+ <row id="2000020" trl="N">
+  <value column="Name" original="Projetos em Andamento">Projetos em Andamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000021" trl="N">
+  <value column="Name" original="Ajustes das Diferenças de Inventário">Ajustes das Diferenças de Inventário</value>
+  <value column="Description" original="36">36</value>
+ </row>
+ <row id="2000022" trl="N">
+  <value column="Name" original="Impostos a Recuperar">Impostos a Recuperar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000023" trl="N">
+  <value column="Name" original="Empresas do Grupo">Empresas do Grupo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000024" trl="N">
+  <value column="Name" original="Banco - Créditos Não Conciliados">Banco - Créditos Não Conciliados</value>
+  <value column="Description" original="1.01.01.02.00">1.01.01.02.00</value>
+ </row>
+ <row id="2000025" trl="N">
+  <value column="Name" original="Multas Fiscais - Juros - Correção Monetária">Multas Fiscais - Juros - Correção Monetária</value>
+  <value column="Description" original="43">43</value>
+ </row>
+ <row id="2000026" trl="N">
+  <value column="Name" original="Duplicatas a Receber - Vendas">Duplicatas a Receber - Vendas</value>
+  <value column="Description" original="1.01.05.02.00">1.01.05.02.00</value>
+ </row>
+ <row id="2000027" trl="N">
+  <value column="Name" original="Caixa em Compensação">Caixa em Compensação</value>
+  <value column="Description" original="1.01.01.01.00">1.01.01.01.00</value>
+ </row>
+ <row id="2000028" trl="N">
+  <value column="Name" original="Diferenças do Caixa">Diferenças do Caixa</value>
+  <value column="Description" original="19">19</value>
+ </row>
+ <row id="2000029" trl="N">
+  <value column="Name" original="Adiantamentos de Clientes">Adiantamentos de Clientes</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000030" trl="N">
+  <value column="Name" original="Baixa de Duplicatas a Receber">Baixa de Duplicatas a Receber</value>
+  <value column="Description" original="29">29</value>
+ </row>
+ <row id="2000031" trl="N">
+  <value column="Name" original="Duplicatas a Receber - Serviços">Duplicatas a Receber - Serviços</value>
+  <value column="Description" original="1.01.05.02.00">1.01.05.02.00</value>
+ </row>
+ <row id="2000032" trl="N">
+  <value column="Name" original="Banco - Transitória Compensação">Banco - Transitória Compensação</value>
+  <value column="Description" original="1.01.01.02.00">1.01.01.02.00</value>
+ </row>
+ <row id="2000033" trl="N">
+  <value column="Name" original="Diferença de Câmbio">Diferença de Câmbio</value>
+  <value column="Description" original="19">19</value>
+ </row>
+ <row id="2000034" trl="N">
+  <value column="Name" original="Variação do Custo Na Saída">Variação do Custo Na Saída</value>
+  <value column="Description" original="26">26</value>
+ </row>
+ <row id="2000035" trl="N">
+  <value column="Name" original="Diferença de Câmbio - Contas Em Moeda Estrangeira">Diferença de Câmbio - Contas Em Moeda Estrangeira</value>
+  <value column="Description" original="49">49</value>
+ </row>
+ <row id="2000036" trl="N">
+  <value column="Name" original="Retenções">Retenções</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000037" trl="N">
+  <value column="Name" original="Banco - Créditos Não Identificados">Banco - Créditos Não Identificados</value>
+  <value column="Description" original="1.01.01.02.00">1.01.01.02.00</value>
+ </row>
+ <row id="2000038" trl="N">
+  <value column="Name" original="Diferenças do Fim do Exercício - A Conciliar">Diferenças do Fim do Exercício - A Conciliar</value>
+  <value column="Description" original="44">44</value>
+ </row>
+ <row id="2000039" trl="N">
+  <value column="Name" original="Transitória EF - Clientes">Transitória EF - Clientes</value>
+  <value column="Description" original="25">25</value>
+ </row>
+ <row id="2000040" trl="N">
+  <value column="Name" original="Diferença de Câmbio">Diferença de Câmbio</value>
+  <value column="Description" original="19">19</value>
+ </row>
+ <row id="2000041" trl="N">
+  <value column="Name" original="Impostos e Taxas">Impostos e Taxas</value>
+  <value column="Description" original="16">16</value>
+ </row>
+ <row id="2000042" trl="N">
+  <value column="Name" original="Provisão de Duplicatas de Ordens de Venda">Provisão de Duplicatas de Ordens de Venda</value>
+  <value column="Description" original="41">41</value>
+ </row>
+ <row id="2000043" trl="N">
+  <value column="Name" original="Desconto para Pagamento Antecipado">Desconto para Pagamento Antecipado</value>
+  <value column="Description" original="34">34</value>
+ </row>
+ <row id="2000044" trl="N">
+  <value column="Name" original="Impostos A Recolher">Impostos A Recolher</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000045" trl="N">
+  <value column="Name" original="Transitória EF - Clientes">Transitória EF - Clientes</value>
+  <value column="Description" original="1.01.05.02.00">1.01.05.02.00</value>
+ </row>
+ <row id="2000046" trl="N">
+  <value column="Name" original="Impostos Sobre Receitas">Impostos Sobre Receitas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000047" trl="N">
+  <value column="Name" original="Estoque - Inventário Geral">Estoque - Inventário Geral</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000048" trl="N">
+  <value column="Name" original="Adiantamento Viagem">Adiantamento Viagem</value>
+  <value column="Description" original="1.01.05.07.00">1.01.05.07.00</value>
+ </row>
+ <row id="2000049" trl="N">
+  <value column="Name" original="Diferença de Câmbio - Não Realizada">Diferença de Câmbio - Não Realizada</value>
+  <value column="Description" original="35">35</value>
+ </row>
+ <row id="2000050" trl="N">
+  <value column="Name" original="Estoque de Produtos">Estoque de Produtos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000051" trl="N">
+  <value column="Name" original="Custo Produto Vendido">Custo Produto Vendido</value>
+  <value column="Description" original="21">21</value>
+ </row>
+ <row id="2000052" trl="N">
+  <value column="Name" original="Projetos">Projetos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000053" trl="N">
+  <value column="Name" original="Impostos a Receber">Impostos a Receber</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000054" trl="N">
+  <value column="Name" original="Custo Padrão do Produto">Custo Padrão do Produto</value>
+  <value column="Description" original="23">23</value>
+ </row>
+ <row id="2000055" trl="N">
+  <value column="Name" original="Ajustes do Custo do Produto">Ajustes do Custo do Produto</value>
+  <value column="Description" original="27">27</value>
+ </row>
+ <row id="2000056" trl="N">
+  <value column="Name" original="Diferença de Câmbio - Conciliação">Diferença de Câmbio - Conciliação</value>
+  <value column="Description" original="33">33</value>
+ </row>
+ <row id="2000057" trl="N">
+  <value column="Name" original="Provisão de Duplicatas de Ordens de Compra">Provisão de Duplicatas de Ordens de Compra</value>
+  <value column="Description" original="42">42</value>
+ </row>
+ <row id="2000058" trl="N">
+  <value column="Name" original="Diferenças não Conciliadas">Diferenças não Conciliadas</value>
+  <value column="Description" original="26">26</value>
+ </row>
+ <row id="2000059" trl="N">
+  <value column="Name" original="Diferença de Câmbio - Não Realizada">Diferença de Câmbio - Não Realizada</value>
+  <value column="Description" original="35">35</value>
+ </row>
+ <row id="2000060" trl="N">
+  <value column="Name" original="Juros Ativos">Juros Ativos</value>
+  <value column="Description" original="12">12</value>
+ </row>
+ <row id="2000061" trl="N">
+  <value column="Name" original="Descontos Obtidos">Descontos Obtidos</value>
+  <value column="Description" original="17">17</value>
+ </row>
+ <row id="2000062" trl="N">
+  <value column="Name" original="Transitória - Pagamentos Selecionados">Transitória - Pagamentos Selecionados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000063" trl="N">
+  <value column="Name" original="Diferença de Câmbio - Contas Em Moeda Estrangeira">Diferença de Câmbio - Contas Em Moeda Estrangeira</value>
+  <value column="Description" original="49">49</value>
+ </row>
+ <row id="2000064" trl="N">
+  <value column="Name" original="Lucros Exercícios Anteriores">Lucros Exercícios Anteriores</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000065" trl="N">
+  <value column="Name" original="Empresas do Grupo">Empresas do Grupo</value>
+  <value column="Description" original="1.01.05.02.00">1.01.05.02.00</value>
+ </row>
+ <row id="2000066" trl="N">
+  <value column="Name" original="Transitória EM - Fornecedores">Transitória EM - Fornecedores</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000067" trl="N">
+  <value column="Name" original="Transitória EM - Clientes">Transitória EM - Clientes</value>
+  <value column="Description" original="26">26</value>
+ </row>
+ <row id="2000068" trl="N">
+  <value column="Name" original="Outras Despesas Bancárias">Outras Despesas Bancárias</value>
+  <value column="Description" original="25">25</value>
+ </row>
+ <row id="2000069" trl="N">
+  <value column="Name" original="Banco">Banco</value>
+  <value column="Description" original="1.01.01.02.00">1.01.01.02.00</value>
+ </row>
+ <row id="2000070" trl="N">
+  <value column="Name" original="Ajustes do Inventário">Ajustes do Inventário</value>
+  <value column="Description" original="21">21</value>
+ </row>
+ <row id="2000071" trl="N">
+  <value column="Name" original="Ativo">Ativo</value>
+  <value column="Description" original="1">1</value>
+ </row>
+ <row id="2000072" trl="N">
+  <value column="Name" original="Circulante">Circulante</value>
+  <value column="Description" original="1.01">1.01</value>
+ </row>
+ <row id="2000073" trl="N">
+  <value column="Name" original="Disponivel">Disponivel</value>
+  <value column="Description" original="1.01.01">1.01.01</value>
+ </row>
+ <row id="2000074" trl="N">
+  <value column="Name" original="Fundo Fixo">Fundo Fixo</value>
+  <value column="Description" original="1.01.01">1.01.01</value>
+ </row>
+ <row id="2000075" trl="N">
+  <value column="Name" original="Fundo Fixo De Caixa">Fundo Fixo De Caixa</value>
+  <value column="Description" original="1.01.01.01.00">1.01.01.01.00</value>
+ </row>
+ <row id="2000076" trl="N">
+  <value column="Name" original="Bancos">Bancos</value>
+  <value column="Description" original="1.01.01">1.01.01</value>
+ </row>
+ <row id="2000077" trl="N">
+  <value column="Name" original="Aplicacoes Financeiras">Aplicacoes Financeiras</value>
+  <value column="Description" original="1.01.01">1.01.01</value>
+ </row>
+ <row id="2000078" trl="N">
+  <value column="Name" original="Banco - Aplicação">Banco - Aplicação</value>
+  <value column="Description" original="1.01.01.07.00">1.01.01.07.00</value>
+ </row>
+ <row id="2000079" trl="N">
+  <value column="Name" original="Valores Em Moeda Estrangeira">Valores Em Moeda Estrangeira</value>
+  <value column="Description" original="1.01.01">1.01.01</value>
+ </row>
+ <row id="2000080" trl="N">
+  <value column="Name" original="Valores em Moeda Estrangeira">Valores em Moeda Estrangeira</value>
+  <value column="Description" original="1.01.01.01.00">1.01.01.01.00</value>
+ </row>
+ <row id="2000081" trl="N">
+  <value column="Name" original="Clientes">Clientes</value>
+  <value column="Description" original="1.01.05">1.01.05</value>
+ </row>
+ <row id="2000082" trl="N">
+  <value column="Name" original="Duplicatas A Receber">Duplicatas A Receber</value>
+  <value column="Description" original="1.01.05">1.01.05</value>
+ </row>
+ <row id="2000083" trl="N">
+  <value column="Name" original="Duplicatas Descontadas">Duplicatas Descontadas</value>
+  <value column="Description" original="1.01.05">1.01.05</value>
+ </row>
+ <row id="2000084" trl="N">
+  <value column="Name" original="Duplicatas Descontadas">Duplicatas Descontadas</value>
+  <value column="Description" original="1.01.05.02.00">1.01.05.02.00</value>
+ </row>
+ <row id="2000085" trl="N">
+  <value column="Name" original="Direitos Realizaveis A Curto Prazo">Direitos Realizaveis A Curto Prazo</value>
+  <value column="Description" original="1.01.05">1.01.05</value>
+ </row>
+ <row id="2000086" trl="N">
+  <value column="Name" original="Conta Corrente De Funcionarios">Conta Corrente De Funcionarios</value>
+  <value column="Description" original="1.01.05">1.01.05</value>
+ </row>
+ <row id="2000087" trl="N">
+  <value column="Name" original="Adiantamento de Salário">Adiantamento de Salário</value>
+  <value column="Description" original="1.01.05.07.00">1.01.05.07.00</value>
+ </row>
+ <row id="2000088" trl="N">
+  <value column="Name" original="Adiantamento de 13 Salário">Adiantamento de 13 Salário</value>
+  <value column="Description" original="1.01.05.07.00">1.01.05.07.00</value>
+ </row>
+ <row id="2000089" trl="N">
+  <value column="Name" original="Vale Transporte">Vale Transporte</value>
+  <value column="Description" original="1.01.05.07.00">1.01.05.07.00</value>
+ </row>
+ <row id="2000090" trl="N">
+  <value column="Name" original="Fundo Social">Fundo Social</value>
+  <value column="Description" original="1.01.05.07.00">1.01.05.07.00</value>
+ </row>
+ <row id="2000091" trl="N">
+  <value column="Name" original="Impostos A Recuperar">Impostos A Recuperar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000092" trl="N">
+  <value column="Name" original="IPI">IPI</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000093" trl="N">
+  <value column="Name" original="ICMS">ICMS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000094" trl="N">
+  <value column="Name" original="IRRF sobre Fat. Adm. Púb. Federal">IRRF sobre Fat. Adm. Púb. Federal</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000095" trl="N">
+  <value column="Name" original="PIS/COFINS sobre Fat. Adm. Púb. Federal">PIS/COFINS sobre Fat. Adm. Púb. Federal</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000096" trl="N">
+  <value column="Name" original="CSLL sobre Fat. Adm. Púb. Federal">CSLL sobre Fat. Adm. Púb. Federal</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000097" trl="N">
+  <value column="Name" original="ICMS Lei Complementar 102/96">ICMS Lei Complementar 102/96</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000098" trl="N">
+  <value column="Name" original="Saldo Negativo IRPJ">Saldo Negativo IRPJ</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000099" trl="N">
+  <value column="Name" original="INSS - Retido na Fonte">INSS - Retido na Fonte</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000100" trl="N">
+  <value column="Name" original="IRRF a Recuperar">IRRF a Recuperar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000101" trl="N">
+  <value column="Name" original="IRPJ">IRPJ</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000102" trl="N">
+  <value column="Name" original="CSLL">CSLL</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000103" trl="N">
+  <value column="Name" original="PIS">PIS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000104" trl="N">
+  <value column="Name" original="COFINS">COFINS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000105" trl="N">
+  <value column="Name" original="CSRF - CSLL/COFINS/PIS - PASEP">CSRF - CSLL/COFINS/PIS - PASEP</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000106" trl="N">
+  <value column="Name" original="Despesas Antecipadas">Despesas Antecipadas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000107" trl="N">
+  <value column="Name" original="Prêmio de Seguro">Prêmio de Seguro</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000108" trl="N">
+  <value column="Name" original="Assinatura e Anuidade">Assinatura e Anuidade</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000109" trl="N">
+  <value column="Name" original="Devedores Diversos">Devedores Diversos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000110" trl="N">
+  <value column="Name" original="Devedores Diversos">Devedores Diversos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000111" trl="N">
+  <value column="Name" original="Adiantamentos A Fornecedores">Adiantamentos A Fornecedores</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000112" trl="N">
+  <value column="Name" original="Estoques">Estoques</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000113" trl="N">
+  <value column="Name" original="Estoques">Estoques</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000114" trl="N">
+  <value column="Name" original="Importação Em Andamento">Importação Em Andamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000115" trl="N">
+  <value column="Name" original="Importação Em Andamento">Importação Em Andamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000116" trl="N">
+  <value column="Name" original="Importação em Andamento">Importação em Andamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000117" trl="N">
+  <value column="Name" original="Realizavel A Longo Prazo">Realizavel A Longo Prazo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000118" trl="N">
+  <value column="Name" original="Direitos Realizaveis A Longo Prazo">Direitos Realizaveis A Longo Prazo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000119" trl="N">
+  <value column="Name" original="Contas A Receber">Contas A Receber</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000120" trl="N">
+  <value column="Name" original="Títulos a Receber">Títulos a Receber</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000121" trl="N">
+  <value column="Name" original="Conta Corrente do Grupo">Conta Corrente do Grupo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000122" trl="N">
+  <value column="Name" original="Adiantamentos a Fornecedores">Adiantamentos a Fornecedores</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000123" trl="N">
+  <value column="Name" original="Adiantamento Fornecedor">Adiantamento Fornecedor</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000124" trl="N">
+  <value column="Name" original="Ativo Permanente">Ativo Permanente</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000125" trl="N">
+  <value column="Name" original="Investimentos">Investimentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000126" trl="N">
+  <value column="Name" original="Investimentos">Investimentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000127" trl="N">
+  <value column="Name" original="Participações Aval. para Custo Corrigido">Participações Aval. para Custo Corrigido</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000128" trl="N">
+  <value column="Name" original="Participações Aval. para Equiv. Patrim.">Participações Aval. para Equiv. Patrim.</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000129" trl="N">
+  <value column="Name" original="Ágio/Deságio sobre Partic. Societárias">Ágio/Deságio sobre Partic. Societárias</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000130" trl="N">
+  <value column="Name" original="Incentivos Fiscais">Incentivos Fiscais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000131" trl="N">
+  <value column="Name" original="Imobilizado">Imobilizado</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000132" trl="N">
+  <value column="Name" original="Bens E Direitos Em Uso">Bens E Direitos Em Uso</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000133" trl="N">
+  <value column="Name" original="Máquinas e Equipamentos">Máquinas e Equipamentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000134" trl="N">
+  <value column="Name" original="Ferramentas">Ferramentas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000135" trl="N">
+  <value column="Name" original="Móveis e Utensílios">Móveis e Utensílios</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000136" trl="N">
+  <value column="Name" original="Computadores e Periféricos">Computadores e Periféricos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000137" trl="N">
+  <value column="Name" original="Imobilização em Curso">Imobilização em Curso</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000138" trl="N">
+  <value column="Name" original="Benfeitorias em Imóveis de Terceiros">Benfeitorias em Imóveis de Terceiros</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000139" trl="N">
+  <value column="Name" original="Correção Monetária de Balanço">Correção Monetária de Balanço</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000140" trl="N">
+  <value column="Name" original="(-)Depreciações Acumuladas">(-)Depreciações Acumuladas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000141" trl="N">
+  <value column="Name" original="Máquinas e Equipamentos">Máquinas e Equipamentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000142" trl="N">
+  <value column="Name" original="Ferramentas">Ferramentas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000143" trl="N">
+  <value column="Name" original="Móveis e Utensílios">Móveis e Utensílios</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000144" trl="N">
+  <value column="Name" original="Computadores e Periféricos">Computadores e Periféricos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000145" trl="N">
+  <value column="Name" original="Imobilizado em Curso">Imobilizado em Curso</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000146" trl="N">
+  <value column="Name" original="Ativo Diferido">Ativo Diferido</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000147" trl="N">
+  <value column="Name" original="Ativo Diferido">Ativo Diferido</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000148" trl="N">
+  <value column="Name" original="Ativo Diferido">Ativo Diferido</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000149" trl="N">
+  <value column="Name" original="Amortizações">Amortizações</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000150" trl="N">
+  <value column="Name" original="Amortizações">Amortizações</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000151" trl="N">
+  <value column="Name" original="Projetos">Projetos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000152" trl="N">
+  <value column="Name" original="Projetos">Projetos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000153" trl="N">
+  <value column="Name" original="Passivo">Passivo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000154" trl="N">
+  <value column="Name" original="Circulante">Circulante</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000155" trl="N">
+  <value column="Name" original="Exigível A Curto Prazo">Exigível A Curto Prazo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000156" trl="N">
+  <value column="Name" original="Fornecedores">Fornecedores</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000157" trl="N">
+  <value column="Name" original="Empréstimos e Financ. Bancários">Empréstimos e Financ. Bancários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000158" trl="N">
+  <value column="Name" original="Empréstimos e Financiamentos">Empréstimos e Financiamentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000159" trl="N">
+  <value column="Name" original="Clientes">Clientes</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000160" trl="N">
+  <value column="Name" original="Obrigações Trabalhistas / Encargos Sociais">Obrigações Trabalhistas / Encargos Sociais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000161" trl="N">
+  <value column="Name" original="Obrigações Trabalhistas">Obrigações Trabalhistas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000162" trl="N">
+  <value column="Name" original="Salários a Pagar">Salários a Pagar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000163" trl="N">
+  <value column="Name" original="Férias a Pagar">Férias a Pagar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000164" trl="N">
+  <value column="Name" original="Quitações a Pagar">Quitações a Pagar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000165" trl="N">
+  <value column="Name" original="13 Salário a Pagar">13 Salário a Pagar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000166" trl="N">
+  <value column="Name" original="Salário Variável">Salário Variável</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000167" trl="N">
+  <value column="Name" original="Encargos Sociais">Encargos Sociais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000168" trl="N">
+  <value column="Name" original="INSS - Folha">INSS - Folha</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000169" trl="N">
+  <value column="Name" original="FGTS">FGTS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000170" trl="N">
+  <value column="Name" original="Contribuição Sindical">Contribuição Sindical</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000171" trl="N">
+  <value column="Name" original="Contribuição Assistencial">Contribuição Assistencial</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000172" trl="N">
+  <value column="Name" original="Provisões Trabalhistas">Provisões Trabalhistas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000173" trl="N">
+  <value column="Name" original="Provisão de Férias">Provisão de Férias</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000174" trl="N">
+  <value column="Name" original="Provisão 13 Salário">Provisão 13 Salário</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000175" trl="N">
+  <value column="Name" original="Provisão de Comissão">Provisão de Comissão</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000176" trl="N">
+  <value column="Name" original="Retenções de INSS">Retenções de INSS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000177" trl="N">
+  <value column="Name" original="INSS Cessão de Mão De Obra">INSS Cessão de Mão De Obra</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000178" trl="N">
+  <value column="Name" original="Obrigações Tributárias">Obrigações Tributárias</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000179" trl="N">
+  <value column="Name" original="Impostos A Recolher">Impostos A Recolher</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000180" trl="N">
+  <value column="Name" original="IRRF Sobre Folha de Pagamento">IRRF Sobre Folha de Pagamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000181" trl="N">
+  <value column="Name" original="CSRF - COFINS/CSLL/PIS - PASEP">CSRF - COFINS/CSLL/PIS - PASEP</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000182" trl="N">
+  <value column="Name" original="IRRF sobre Serviços Prestados">IRRF sobre Serviços Prestados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000183" trl="N">
+  <value column="Name" original="ISS sobre Serviços Tomados">ISS sobre Serviços Tomados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000184" trl="N">
+  <value column="Name" original="ISS Fonte - Autônomos">ISS Fonte - Autônomos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000185" trl="N">
+  <value column="Name" original="Impostos/Contribuições Sobre Receitas">Impostos/Contribuições Sobre Receitas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000186" trl="N">
+  <value column="Name" original="PIS">PIS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000187" trl="N">
+  <value column="Name" original="COFINS">COFINS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000188" trl="N">
+  <value column="Name" original="IPI">IPI</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000189" trl="N">
+  <value column="Name" original="ICMS">ICMS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000190" trl="N">
+  <value column="Name" original="ISS sobre Serviços Prestados">ISS sobre Serviços Prestados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000191" trl="N">
+  <value column="Name" original="Impostos/Contribuições Sobre Lucro">Impostos/Contribuições Sobre Lucro</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000192" trl="N">
+  <value column="Name" original="IRPJ">IRPJ</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000193" trl="N">
+  <value column="Name" original="CSLL">CSLL</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000194" trl="N">
+  <value column="Name" original="Outras Contas A Pagar">Outras Contas A Pagar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000195" trl="N">
+  <value column="Name" original="Contas A Pagar">Contas A Pagar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000196" trl="N">
+  <value column="Name" original="Seguro de Vida Em Grupo">Seguro de Vida Em Grupo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000197" trl="N">
+  <value column="Name" original="Juros a Pagar">Juros a Pagar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000198" trl="N">
+  <value column="Name" original="Retenções">Retenções</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000199" trl="N">
+  <value column="Name" original="Exigível A Longo Prazo">Exigível A Longo Prazo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000200" trl="N">
+  <value column="Name" original="Empréstimos E Financiamentos">Empréstimos E Financiamentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000201" trl="N">
+  <value column="Name" original="Empréstimos E Financ. Bancários">Empréstimos E Financ. Bancários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000202" trl="N">
+  <value column="Name" original="Fornecedores">Fornecedores</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000203" trl="N">
+  <value column="Name" original="Empréstimos">Empréstimos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000204" trl="N">
+  <value column="Name" original="Empréstimos Bancários">Empréstimos Bancários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000205" trl="N">
+  <value column="Name" original="Bancos">Bancos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000206" trl="N">
+  <value column="Name" original="Outros">Outros</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000207" trl="N">
+  <value column="Name" original="Provisões">Provisões</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000208" trl="N">
+  <value column="Name" original="Provisões">Provisões</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000209" trl="N">
+  <value column="Name" original="Outras Provisoes">Outras Provisoes</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000210" trl="N">
+  <value column="Name" original="Outras Provisões">Outras Provisões</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000211" trl="N">
+  <value column="Name" original="Patrimônio Líquido">Patrimônio Líquido</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000212" trl="N">
+  <value column="Name" original="Capital">Capital</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000213" trl="N">
+  <value column="Name" original="Capital Social">Capital Social</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000214" trl="N">
+  <value column="Name" original="Capital Nacional">Capital Nacional</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000215" trl="N">
+  <value column="Name" original="Capital Estrangeiro">Capital Estrangeiro</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000216" trl="N">
+  <value column="Name" original="Reservas">Reservas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000217" trl="N">
+  <value column="Name" original="Reserva de Capital">Reserva de Capital</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000218" trl="N">
+  <value column="Name" original="Ágio na Subscrição de Capital">Ágio na Subscrição de Capital</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000219" trl="N">
+  <value column="Name" original="Reserva de Reavaliaçao">Reserva de Reavaliaçao</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000220" trl="N">
+  <value column="Name" original="Reserva Reavaliação">Reserva Reavaliação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000221" trl="N">
+  <value column="Name" original="Lucros Acumulados">Lucros Acumulados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000222" trl="N">
+  <value column="Name" original="Lucro Ou Prejuízo Exerc. Anterior">Lucro Ou Prejuízo Exerc. Anterior</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000223" trl="N">
+  <value column="Name" original="Prejuízos Exercícios Anteriores">Prejuízos Exercícios Anteriores</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000224" trl="N">
+  <value column="Name" original="Lucro Ou Prejuizo Do Exercício">Lucro Ou Prejuizo Do Exercício</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000225" trl="N">
+  <value column="Name" original="Lucro do Exercício">Lucro do Exercício</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000226" trl="N">
+  <value column="Name" original="Prejuizo do Exercício">Prejuizo do Exercício</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000227" trl="N">
+  <value column="Name" original="Afac">Afac</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000228" trl="N">
+  <value column="Name" original="Afac">Afac</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000229" trl="N">
+  <value column="Name" original="Afac">Afac</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000230" trl="N">
+  <value column="Name" original="Apuração do Resultado">Apuração do Resultado</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000231" trl="N">
+  <value column="Name" original="Apuração do Resultado">Apuração do Resultado</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000232" trl="N">
+  <value column="Name" original="Apuração do Resultado">Apuração do Resultado</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000233" trl="N">
+  <value column="Name" original="Despesas">Despesas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000234" trl="N">
+  <value column="Name" original="Operacional">Operacional</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000235" trl="N">
+  <value column="Name" original="Despesa Pessoal">Despesa Pessoal</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000236" trl="N">
+  <value column="Name" original="Pessoal Direto">Pessoal Direto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000237" trl="N">
+  <value column="Name" original="Salários">Salários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000238" trl="N">
+  <value column="Name" original="Horas Extras">Horas Extras</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000239" trl="N">
+  <value column="Name" original="Salário Variavel">Salário Variavel</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000240" trl="N">
+  <value column="Name" original="Participação Resultado/Lucro">Participação Resultado/Lucro</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000241" trl="N">
+  <value column="Name" original="Encargos Sociais">Encargos Sociais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000242" trl="N">
+  <value column="Name" original="INSS">INSS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000243" trl="N">
+  <value column="Name" original="FGTS">FGTS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000244" trl="N">
+  <value column="Name" original="Férias">Férias</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000245" trl="N">
+  <value column="Name" original="13 Salário">13 Salário</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000246" trl="N">
+  <value column="Name" original="Beneficios">Beneficios</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000247" trl="N">
+  <value column="Name" original="Seguro de Vida Em Grupo">Seguro de Vida Em Grupo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000248" trl="N">
+  <value column="Name" original="Cesta Básica">Cesta Básica</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000249" trl="N">
+  <value column="Name" original="Vale Refeição">Vale Refeição</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000250" trl="N">
+  <value column="Name" original="Assistência Medica">Assistência Medica</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000251" trl="N">
+  <value column="Name" original="Vale Transporte">Vale Transporte</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000252" trl="N">
+  <value column="Name" original="Despesa Pessoal">Despesa Pessoal</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000253" trl="N">
+  <value column="Name" original="Despesa Pessoal Indireto">Despesa Pessoal Indireto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000254" trl="N">
+  <value column="Name" original="Salários">Salários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000255" trl="N">
+  <value column="Name" original="Horas Extras">Horas Extras</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000256" trl="N">
+  <value column="Name" original="Salário Variavel">Salário Variavel</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000257" trl="N">
+  <value column="Name" original="Participação Resultado/Lucro">Participação Resultado/Lucro</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000258" trl="N">
+  <value column="Name" original="Encargos Sociais">Encargos Sociais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000259" trl="N">
+  <value column="Name" original="INSS">INSS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000260" trl="N">
+  <value column="Name" original="FGTS">FGTS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000261" trl="N">
+  <value column="Name" original="Férias">Férias</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000262" trl="N">
+  <value column="Name" original="13 Salário">13 Salário</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000263" trl="N">
+  <value column="Name" original="Benefícios">Benefícios</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000264" trl="N">
+  <value column="Name" original="Seguro de Vida Em Grupo">Seguro de Vida Em Grupo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000265" trl="N">
+  <value column="Name" original="Cesta Básica">Cesta Básica</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000266" trl="N">
+  <value column="Name" original="Vale Refeição">Vale Refeição</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000267" trl="N">
+  <value column="Name" original="Assistência Médica">Assistência Médica</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000268" trl="N">
+  <value column="Name" original="Vale Transporte">Vale Transporte</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000269" trl="N">
+  <value column="Name" original="Previdência Privada">Previdência Privada</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000270" trl="N">
+  <value column="Name" original="Treinamento">Treinamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000271" trl="N">
+  <value column="Name" original="Festas e Recreações">Festas e Recreações</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000272" trl="N">
+  <value column="Name" original="Despesas Gerais Administrativas">Despesas Gerais Administrativas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000273" trl="N">
+  <value column="Name" original="Despesas Gerais">Despesas Gerais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000274" trl="N">
+  <value column="Name" original="Passagens Aéreas">Passagens Aéreas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000275" trl="N">
+  <value column="Name" original="Hospedagem">Hospedagem</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000276" trl="N">
+  <value column="Name" original="Refeições">Refeições</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000277" trl="N">
+  <value column="Name" original="Serviços Profissionais Terceirizados">Serviços Profissionais Terceirizados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000278" trl="N">
+  <value column="Name" original="Serviços de Auditoria">Serviços de Auditoria</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000279" trl="N">
+  <value column="Name" original="Serviços de Consultoria">Serviços de Consultoria</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000280" trl="N">
+  <value column="Name" original="Processamento de Dados">Processamento de Dados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000281" trl="N">
+  <value column="Name" original="INSS - Terceiros">INSS - Terceiros</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000282" trl="N">
+  <value column="Name" original="Aluguel de Veículos">Aluguel de Veículos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000283" trl="N">
+  <value column="Name" original="Manutenção de Veículos">Manutenção de Veículos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000284" trl="N">
+  <value column="Name" original="Despesas Legais Aduaneiras">Despesas Legais Aduaneiras</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000285" trl="N">
+  <value column="Name" original="Material Consumo">Material Consumo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000286" trl="N">
+  <value column="Name" original="Manutenção e Conservação">Manutenção e Conservação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000287" trl="N">
+  <value column="Name" original="Telefone">Telefone</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000288" trl="N">
+  <value column="Name" original="Energia Elétrica">Energia Elétrica</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000289" trl="N">
+  <value column="Name" original="Água">Água</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000290" trl="N">
+  <value column="Name" original="Segurança">Segurança</value>
+  <value column="Description" original="9">9</value>
+ </row>
+ <row id="2000291" trl="N">
+  <value column="Name" original="Seguros">Seguros</value>
+  <value column="Description" original="7">7</value>
+ </row>
+ <row id="2000292" trl="N">
+  <value column="Name" original="Aluguel de Imóvel">Aluguel de Imóvel</value>
+  <value column="Description" original="17">17</value>
+ </row>
+ <row id="2000293" trl="N">
+  <value column="Name" original="Correio">Correio</value>
+  <value column="Description" original="7">7</value>
+ </row>
+ <row id="2000294" trl="N">
+  <value column="Name" original="Depreciações">Depreciações</value>
+  <value column="Description" original="12">12</value>
+ </row>
+ <row id="2000295" trl="N">
+  <value column="Name" original="Amortizações">Amortizações</value>
+  <value column="Description" original="12">12</value>
+ </row>
+ <row id="2000296" trl="N">
+  <value column="Name" original="Fretes e Carretos">Fretes e Carretos</value>
+  <value column="Description" original="17">17</value>
+ </row>
+ <row id="2000297" trl="N">
+  <value column="Name" original="Associação de Classe">Associação de Classe</value>
+  <value column="Description" original="20">20</value>
+ </row>
+ <row id="2000298" trl="N">
+  <value column="Name" original="Comissões">Comissões</value>
+  <value column="Description" original="78">78</value>
+ </row>
+ <row id="2000299" trl="N">
+  <value column="Name" original="Serviço Pós Venda">Serviço Pós Venda</value>
+  <value column="Description" original="17">17</value>
+ </row>
+ <row id="2000300" trl="N">
+  <value column="Name" original="Garantia">Garantia</value>
+  <value column="Description" original="8">8</value>
+ </row>
+ <row id="2000301" trl="N">
+  <value column="Name" original="M.O. Direta e Encargos">M.O. Direta e Encargos</value>
+  <value column="Description" original="22">22</value>
+ </row>
+ <row id="2000302" trl="N">
+  <value column="Name" original="Brindes">Brindes</value>
+  <value column="Description" original="78">78</value>
+ </row>
+ <row id="2000303" trl="N">
+  <value column="Name" original="Catálogos e Folhetos">Catálogos e Folhetos</value>
+  <value column="Description" original="20">20</value>
+ </row>
+ <row id="2000304" trl="N">
+  <value column="Name" original="Feiras e Exposições">Feiras e Exposições</value>
+  <value column="Description" original="19">19</value>
+ </row>
+ <row id="2000305" trl="N">
+  <value column="Name" original="Despesas Operacionais">Despesas Operacionais</value>
+  <value column="Description" original="21">21</value>
+ </row>
+ <row id="2000306" trl="N">
+  <value column="Name" original="Despesas Financeiras">Despesas Financeiras</value>
+  <value column="Description" original="20">20</value>
+ </row>
+ <row id="2000307" trl="N">
+  <value column="Name" original="Despesas Com Bancos">Despesas Com Bancos</value>
+  <value column="Description" original="19">19</value>
+ </row>
+ <row id="2000308" trl="N">
+  <value column="Name" original="Despesas Com Cobrança">Despesas Com Cobrança</value>
+  <value column="Description" original="21">21</value>
+ </row>
+ <row id="2000309" trl="N">
+  <value column="Name" original="Despesas Com Descontos">Despesas Com Descontos</value>
+  <value column="Description" original="22">22</value>
+ </row>
+ <row id="2000310" trl="N">
+  <value column="Name" original="Despesas Com Fianças">Despesas Com Fianças</value>
+  <value column="Description" original="20">20</value>
+ </row>
+ <row id="2000311" trl="N">
+  <value column="Name" original="Despesas Com Financiamentos">Despesas Com Financiamentos</value>
+  <value column="Description" original="27">27</value>
+ </row>
+ <row id="2000312" trl="N">
+  <value column="Name" original="Juros/Despesas Sobre Fornecimentos">Juros/Despesas Sobre Fornecimentos</value>
+  <value column="Description" original="34">34</value>
+ </row>
+ <row id="2000313" trl="N">
+  <value column="Name" original="Juros /Despesas Sobre Empréstimos">Juros /Despesas Sobre Empréstimos</value>
+  <value column="Description" original="33">33</value>
+ </row>
+ <row id="2000314" trl="N">
+  <value column="Name" original="Variações Monetárias Passivas">Variações Monetárias Passivas</value>
+  <value column="Description" original="29">29</value>
+ </row>
+ <row id="2000315" trl="N">
+  <value column="Name" original="Variações Monetárias - Outros">Variações Monetárias - Outros</value>
+  <value column="Description" original="29">29</value>
+ </row>
+ <row id="2000316" trl="N">
+  <value column="Name" original="Diferença de Câmbio">Diferença de Câmbio</value>
+  <value column="Description" original="19">19</value>
+ </row>
+ <row id="2000317" trl="N">
+  <value column="Name" original="Despesas Com Clientes">Despesas Com Clientes</value>
+  <value column="Description" original="21">21</value>
+ </row>
+ <row id="2000318" trl="N">
+  <value column="Name" original="Multas Contratuais">Multas Contratuais</value>
+  <value column="Description" original="18">18</value>
+ </row>
+ <row id="2000319" trl="N">
+  <value column="Name" original="Diversas Despesas Financeiras">Diversas Despesas Financeiras</value>
+  <value column="Description" original="29">29</value>
+ </row>
+ <row id="2000320" trl="N">
+  <value column="Name" original="CPMF">CPMF</value>
+  <value column="Description" original="4">4</value>
+ </row>
+ <row id="2000321" trl="N">
+  <value column="Name" original="Receitas">Receitas</value>
+  <value column="Description" original="8">8</value>
+ </row>
+ <row id="2000322" trl="N">
+  <value column="Name" original="Receitas De Vendas">Receitas De Vendas</value>
+  <value column="Description" original="18">18</value>
+ </row>
+ <row id="2000323" trl="N">
+  <value column="Name" original="Vendas Brutas">Vendas Brutas</value>
+  <value column="Description" original="13">13</value>
+ </row>
+ <row id="2000324" trl="N">
+  <value column="Name" original="Vendas Operacionais">Vendas Operacionais</value>
+  <value column="Description" original="19">19</value>
+ </row>
+ <row id="2000325" trl="N">
+  <value column="Name" original="Deduções De Vendas">Deduções De Vendas</value>
+  <value column="Description" original="18">18</value>
+ </row>
+ <row id="2000326" trl="N">
+  <value column="Name" original="IPI">IPI</value>
+  <value column="Description" original="3">3</value>
+ </row>
+ <row id="2000327" trl="N">
+  <value column="Name" original="ICMS">ICMS</value>
+  <value column="Description" original="4">4</value>
+ </row>
+ <row id="2000328" trl="N">
+  <value column="Name" original="ISS">ISS</value>
+  <value column="Description" original="3">3</value>
+ </row>
+ <row id="2000329" trl="N">
+  <value column="Name" original="PIS">PIS</value>
+  <value column="Description" original="3">3</value>
+ </row>
+ <row id="2000330" trl="N">
+  <value column="Name" original="COFINS">COFINS</value>
+  <value column="Description" original="6">6</value>
+ </row>
+ <row id="2000331" trl="N">
+  <value column="Name" original="Devoluções/Cancelamentos">Devoluções/Cancelamentos</value>
+  <value column="Description" original="24">24</value>
+ </row>
+ <row id="2000332" trl="N">
+  <value column="Name" original="IPI Sobre Devoluções/Cancelamentos">IPI Sobre Devoluções/Cancelamentos</value>
+  <value column="Description" original="34">34</value>
+ </row>
+ <row id="2000333" trl="N">
+  <value column="Name" original="ICMS Sobre Devoluções/Cancelamentos">ICMS Sobre Devoluções/Cancelamentos</value>
+  <value column="Description" original="35">35</value>
+ </row>
+ <row id="2000334" trl="N">
+  <value column="Name" original="PIS Sobre Devoluções/Cancelamentos">PIS Sobre Devoluções/Cancelamentos</value>
+  <value column="Description" original="34">34</value>
+ </row>
+ <row id="2000335" trl="N">
+  <value column="Name" original="COFINS Sobre Devoluções/Cancelamentos">COFINS Sobre Devoluções/Cancelamentos</value>
+  <value column="Description" original="37">37</value>
+ </row>
+ <row id="2000336" trl="N">
+  <value column="Name" original="INSS">INSS</value>
+  <value column="Description" original="4">4</value>
+ </row>
+ <row id="2000337" trl="N">
+  <value column="Name" original="PIS sobre Serviços">PIS sobre Serviços</value>
+  <value column="Description" original="18">18</value>
+ </row>
+ <row id="2000338" trl="N">
+  <value column="Name" original="COFINS sobre Serviços">COFINS sobre Serviços</value>
+  <value column="Description" original="21">21</value>
+ </row>
+ <row id="2000339" trl="N">
+  <value column="Name" original="Receitas Financeiras">Receitas Financeiras</value>
+  <value column="Description" original="20">20</value>
+ </row>
+ <row id="2000340" trl="N">
+  <value column="Name" original="Outras Receitas Financeiras">Outras Receitas Financeiras</value>
+  <value column="Description" original="27">27</value>
+ </row>
+ <row id="2000341" trl="N">
+  <value column="Name" original="Receita não Operacionais">Receita não Operacionais</value>
+  <value column="Description" original="24">24</value>
+ </row>
+ <row id="2000342" trl="N">
+  <value column="Name" original="Receitas Eventuais">Receitas Eventuais</value>
+  <value column="Description" original="18">18</value>
+ </row>
+ <row id="2000343" trl="N">
+  <value column="Name" original="Receitas Eventuais">Receitas Eventuais</value>
+  <value column="Description" original="18">18</value>
+ </row>
+ <row id="2000344" trl="N">
+  <value column="Name" original="Receitas Eventuais">Receitas Eventuais</value>
+  <value column="Description" original="18">18</value>
+ </row>
+ <row id="2000345" trl="N">
+  <value column="Name" original="Custos de Vendas">Custos de Vendas</value>
+  <value column="Description" original="16">16</value>
+ </row>
+ <row id="2000346" trl="N">
+  <value column="Name" original="Custos dos Produtos Vendidos">Custos dos Produtos Vendidos</value>
+  <value column="Description" original="28">28</value>
+ </row>
+ <row id="2000347" trl="N">
+  <value column="Name" original="Produtos">Produtos</value>
+  <value column="Description" original="8">8</value>
+ </row>
+ <row id="2000348" trl="N">
+  <value column="Name" original="Produtos">Produtos</value>
+  <value column="Description" original="8">8</value>
+ </row>
+ <row id="2000349" trl="N">
+  <value column="Name" original="Custos Dos Serviços Prestados">Custos Dos Serviços Prestados</value>
+  <value column="Description" original="29">29</value>
+ </row>
+ <row id="2000350" trl="N">
+  <value column="Name" original="Assistência Técnica">Assistência Técnica</value>
+  <value column="Description" original="19">19</value>
+ </row>
+ <row id="2000351" trl="N">
+  <value column="Name" original="Ajustes">Ajustes</value>
+  <value column="Description" original="7">7</value>
+ </row>
+ <row id="2000352" trl="N">
+  <value column="Name" original="Receitas e Despesas não Operacional">Receitas e Despesas não Operacional</value>
+  <value column="Description" original="35">35</value>
+ </row>
+ <row id="2000353" trl="N">
+  <value column="Name" original="Resultado na Alienação Ativo Imobilizado">Resultado na Alienação Ativo Imobilizado</value>
+  <value column="Description" original="40">40</value>
+ </row>
+ <row id="2000354" trl="N">
+  <value column="Name" original="Resultado na Alienação Ativo Imobilizado">Resultado na Alienação Ativo Imobilizado</value>
+  <value column="Description" original="40">40</value>
+ </row>
+ <row id="2000355" trl="N">
+  <value column="Name" original="Resultado na Alienação Ativo Imobilizado">Resultado na Alienação Ativo Imobilizado</value>
+  <value column="Description" original="40">40</value>
+ </row>
+ <row id="2000356" trl="N">
+  <value column="Name" original="Receita na Alienação Ativo Imobilizado">Receita na Alienação Ativo Imobilizado</value>
+  <value column="Description" original="38">38</value>
+ </row>
+ <row id="2000357" trl="N">
+  <value column="Name" original="Custo na Alienação Ativo Imobilizado">Custo na Alienação Ativo Imobilizado</value>
+  <value column="Description" original="36">36</value>
+ </row>
+ <row id="2000358" trl="N">
+  <value column="Name" original="Perda na Alienação de Investimentos">Perda na Alienação de Investimentos</value>
+  <value column="Description" original="35">35</value>
+ </row>
+ <row id="2000359" trl="N">
+  <value column="Name" original="Provisão para Desvalorização de Ativo">Provisão para Desvalorização de Ativo</value>
+  <value column="Description" original="37">37</value>
+ </row>
+ <row id="2000360" trl="N">
+  <value column="Name" original="Outras Receitas e Despesas não Operacional">Outras Receitas e Despesas não Operacional</value>
+  <value column="Description" original="42">42</value>
+ </row>
+ <row id="2000361" trl="N">
+  <value column="Name" original="Receitas não Operacional">Receitas não Operacional</value>
+  <value column="Description" original="24">24</value>
+ </row>
+ <row id="2000362" trl="N">
+  <value column="Name" original="Receita Ágio na Alienação Investimentos">Receita Ágio na Alienação Investimentos</value>
+  <value column="Description" original="39">39</value>
+ </row>
+ <row id="2000363" trl="N">
+  <value column="Name" original="Outras Receitas não Operacionais">Outras Receitas não Operacionais</value>
+  <value column="Description" original="32">32</value>
+ </row>
+ <row id="2000364" trl="N">
+  <value column="Name" original="Despesas não Operacional">Despesas não Operacional</value>
+  <value column="Description" original="24">24</value>
+ </row>
+ <row id="2000365" trl="N">
+  <value column="Name" original="Despesas não Operacional">Despesas não Operacional</value>
+  <value column="Description" original="24">24</value>
+ </row>
+ <row id="2000366" trl="N">
+  <value column="Name" original="Provisoes P/ Impostos - Contr. Social sobre Lucro">Provisoes P/ Impostos - Contr. Social sobre Lucro</value>
+  <value column="Description" original="49">49</value>
+ </row>
+ <row id="2000367" trl="N">
+  <value column="Name" original="Provisoes P/ Impostos - Contr. Social sobre Lucro">Provisoes P/ Impostos - Contr. Social sobre Lucro</value>
+  <value column="Description" original="49">49</value>
+ </row>
+ <row id="2000368" trl="N">
+  <value column="Name" original="Provisão para IRPJ">Provisão para IRPJ</value>
+  <value column="Description" original="18">18</value>
+ </row>
+ <row id="2000369" trl="N">
+  <value column="Name" original="Provisão para Contribuição Social">Provisão para Contribuição Social</value>
+  <value column="Description" original="33">33</value>
+ </row>
+ <row id="2000370" trl="N">
+  <value column="Name" original="Provisões">Provisões</value>
+  <value column="Description" original="9">9</value>
+ </row>
+ <row id="2000371" trl="N">
+  <value column="Name" original="Outras Provisões">Outras Provisões</value>
+  <value column="Description" original="16">16</value>
+ </row>
+ <row id="2000372" trl="N">
+  <value column="Name" original="Migração do Sistema">Migração do Sistema</value>
+  <value column="Description" original="9">9</value>
+ </row>
+ <row id="2000373" trl="N">
+  <value column="Name" original="Contas do Líbero para Parametrização">Contas do Líbero para Parametrização</value>
+  <value column="Description" original=""/>
+ </row>
+</idempiereTrl>

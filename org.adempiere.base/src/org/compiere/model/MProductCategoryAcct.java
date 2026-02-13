@@ -44,8 +44,7 @@ public class MProductCategoryAcct extends X_M_Product_Category_Acct
 	 *	@param trxName trx
 	 *	@return category acct
 	 */
-	public static MProductCategoryAcct get (Properties ctx, 
-							int M_Product_Category_ID, int C_AcctSchema_ID, String trxName)
+	public static MProductCategoryAcct get (Properties ctx, int M_Product_Category_ID, int C_AcctSchema_ID, String trxName)
 	{
 		String key = M_Product_Category_ID+"#"+C_AcctSchema_ID;
 		MProductCategoryAcct acct = s_cache.get(key);

@@ -1005,4 +1005,8 @@ public class MRequest extends X_R_Request
 		this.m_changed = changed;
 	}
 	
+	
+	
+	
+	
 }	//	MRequest

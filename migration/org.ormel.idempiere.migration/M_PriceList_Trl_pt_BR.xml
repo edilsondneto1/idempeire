@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Release 6.2_2019-01-06 -Smart Suite ERP, CRM and SCM- (c) 1999-2019 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community--><!--<!DOCTYPE idempiereTrl PUBLIC "-//ComPiere, Inc.//DTD iDempiere Translation 1.0//EN" "http://www.idempiere.com/dtd/idempiereTrl.dtd">--><idempiereTrl language="pt_BR" table="M_PriceList">
+ <row id="101" trl="N">
+  <value column="Name" original="Standard">Standard</value>
+  <value column="Description" original="This is the sales price list and we create it based on the Purchase list">This is the sales price list and we create it based on the Purchase list</value>
+ </row>
+ <row id="102" trl="N">
+  <value column="Name" original="Purchase">Purchase</value>
+  <value column="Description" original="This list is created first - the &quot;root&quot; of the other price lists">This list is created first - the "root" of the other price lists</value>
+ </row>
+ <row id="103" trl="N">
+  <value column="Name" original="Export">Export</value>
+  <value column="Description" original="Export Prices in EUR">Export Prices in EUR</value>
+ </row>
+ <row id="2000000" trl="Y">
+  <value column="Name" original="COLEGIO CHRISTUS VENDA">COLEGIO CHRISTUS VENDA</value>
+  <value column="Description" original="COLEGIO CHRISTUS VENDA">COLEGIO CHRISTUS VENDA</value>
+ </row>
+ <row id="2000001" trl="Y">
+  <value column="Name" original="HIPICA COMPRA">HIPICA COMPRA</value>
+  <value column="Description" original="HIPICA COMPRA">HIPICA COMPRA</value>
+ </row>
+ <row id="2000002" trl="Y">
+  <value column="Name" original="HIPICA VENDA">HIPICA VENDA</value>
+  <value column="Description" original="HIPICA VENDA">HIPICA VENDA</value>
+ </row>
+ <row id="2000003" trl="Y">
+  <value column="Name" original="KMC2 VENDA">KMC2 VENDA</value>
+  <value column="Description" original="KMC2 VENDA">KMC2 VENDA</value>
+ </row>
+ <row id="2000004" trl="Y">
+  <value column="Name" original="PADRAO MONTEFLOR">PADRAO MONTEFLOR</value>
+  <value column="Description" original="PADRAO MONTEFLOR">PADRAO MONTEFLOR</value>
+ </row>
+ <row id="2000005" trl="Y">
+  <value column="Name" original="ACEF VENDA">ACEF VENDA</value>
+  <value column="Description" original="ACEF VENDA">ACEF VENDA</value>
+ </row>
+ <row id="2000006" trl="Y">
+  <value column="Name" original="PADRAO INFRA">PADRAO INFRA</value>
+  <value column="Description" original="PADRAO INFRA">PADRAO INFRA</value>
+ </row>
+ <row id="2000007" trl="Y">
+  <value column="Name" original="ACEF COMPRA">ACEF COMPRA</value>
+  <value column="Description" original="ACEF COMPRA">ACEF COMPRA</value>
+ </row>
+ <row id="2000008" trl="Y">
+  <value column="Name" original="PADRAO ORMEL SISTEMAS">PADRAO ORMEL SISTEMAS</value>
+  <value column="Description" original="PADRAO ORMEL SISTEMAS">PADRAO ORMEL SISTEMAS</value>
+ </row>
+ <row id="2000009" trl="Y">
+  <value column="Name" original="PADRAO COMPRA">PADRAO COMPRA</value>
+  <value column="Description" original="PADRAO COMPRA">PADRAO COMPRA</value>
+ </row>
+ <row id="2000010" trl="Y">
+  <value column="Name" original="KMC2 COMPRA">KMC2 COMPRA</value>
+  <value column="Description" original="KMC2 COMPRA">KMC2 COMPRA</value>
+ </row>
+ <row id="2000011" trl="Y">
+  <value column="Name" original="PATRIMONIO COMPRA">PATRIMONIO COMPRA</value>
+  <value column="Description" original="PATRIMONIO COMPRA">PATRIMONIO COMPRA</value>
+ </row>
+ <row id="2000012" trl="Y">
+  <value column="Name" original="PATRIMONIO VENDA">PATRIMONIO VENDA</value>
+  <value column="Description" original="PATRIMONIO VENDA">PATRIMONIO VENDA</value>
+ </row>
+ <row id="2000013" trl="Y">
+  <value column="Name" original="HIPICA CONSUMO INTERNO">HIPICA CONSUMO INTERNO</value>
+  <value column="Description" original="HIPICA CONSUMO INTERNO">HIPICA CONSUMO INTERNO</value>
+ </row>
+ <row id="2000014" trl="Y">
+  <value column="Name" original="CANTINA COLEGIO VENDA">CANTINA COLEGIO VENDA</value>
+  <value column="Description" original="CANTINA COLEGIO VENDA">CANTINA COLEGIO VENDA</value>
+ </row>
+ <row id="2000015" trl="Y">
+  <value column="Name" original="CPA VENDA">CPA VENDA</value>
+  <value column="Description" original="CPA VENDA">CPA VENDA</value>
+ </row>
+ <row id="2000016" trl="Y">
+  <value column="Name" original="SEINFRA Versão 023">SEINFRA Versão 023</value>
+  <value column="Description" original="SEINFRA Versão 023">SEINFRA Versão 023</value>
+ </row>
+ <row id="2000017" trl="Y">
+  <value column="Name" original="CANTINA WS VENDA">CANTINA WS VENDA</value>
+  <value column="Description" original="CANTINA WS VENDA">CANTINA WS VENDA</value>
+ </row>
+ <row id="2000018" trl="Y">
+  <value column="Name" original="HIPICA MENSAL">HIPICA MENSAL</value>
+  <value column="Description" original="HIPICA MENSAL">HIPICA MENSAL</value>
+ </row>
+ <row id="2000019" trl="Y">
+  <value column="Name" original="HIPICA DIA">HIPICA DIA</value>
+  <value column="Description" original="HIPICA DIA">HIPICA DIA</value>
+ </row>
+ <row id="2000020" trl="Y">
+  <value column="Name" original="COPYVIP VENDA">COPYVIP VENDA</value>
+  <value column="Description" original="COPYVIP VENDA">COPYVIP VENDA</value>
+ </row>
+ <row id="2000021" trl="Y">
+  <value column="Name" original="oral center">oral center</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000022" trl="Y">
+  <value column="Name" original="REFEITORIO VENDAS.OLD">REFEITORIO VENDAS.OLD</value>
+  <value column="Description" original="REFEITORIO VENDAS.OLD">REFEITORIO VENDAS.OLD</value>
+ </row>
+ <row id="2000023" trl="Y">
+  <value column="Name" original="REFEITORIO FUNCIONARIO">REFEITORIO FUNCIONARIO</value>
+  <value column="Description" original="REFEITORIO FUNCIONARIO">REFEITORIO FUNCIONARIO</value>
+ </row>
+ <row id="2000025" trl="Y">
+  <value column="Name" original="ALMOX PE VENDA">ALMOX PE VENDA</value>
+  <value column="Description" original="ALMOX PE VENDA">ALMOX PE VENDA</value>
+ </row>
+ <row id="2000026" trl="Y">
+  <value column="Name" original="Lista SINAPI">Lista SINAPI</value>
+  <value column="Description" original="Lista SINAPI">Lista SINAPI</value>
+ </row>
+ <row id="2000027" trl="Y">
+  <value column="Name" original="GASTRONOMIA">GASTRONOMIA</value>
+  <value column="Description" original="GASTRONOMIA">GASTRONOMIA</value>
+ </row>
+ <row id="2000028" trl="Y">
+  <value column="Name" original="Lista SICOB">Lista SICOB</value>
+  <value column="Description" original="Lista SICOB">Lista SICOB</value>
+ </row>
+ <row id="2000029" trl="Y">
+  <value column="Name" original="REFEITORIO PE">REFEITORIO PE</value>
+  <value column="Description" original="REFEITORIO PE">REFEITORIO PE</value>
+ </row>
+ <row id="2000030" trl="Y">
+  <value column="Name" original="SEINFRA 024 - Onerada">SEINFRA 024 - Onerada</value>
+  <value column="Description" original="SEINFRA 024 - Onerada">SEINFRA 024 - Onerada</value>
+ </row>
+ <row id="2000031" trl="Y">
+  <value column="Name" original="SEINFRA 024.1 - Desonerada">SEINFRA 024.1 - Desonerada</value>
+  <value column="Description" original="SEINFRA 024.1 - Desonerada">SEINFRA 024.1 - Desonerada</value>
+ </row>
+ <row id="2000032" trl="Y">
+  <value column="Name" original="CANTINA FACULDADE VENDA">CANTINA FACULDADE VENDA</value>
+  <value column="Description" original="CANTINA FACULDADE VENDA">CANTINA FACULDADE VENDA</value>
+ </row>
+ <row id="2000033" trl="Y">
+  <value column="Name" original="REFEITORIO INTEGRAL">REFEITORIO INTEGRAL</value>
+  <value column="Description" original="REFEITORIO INTEGRAL">REFEITORIO INTEGRAL</value>
+ </row>
+ <row id="2000034" trl="Y">
+  <value column="Name" original="HIPICA LOJA VENDA">HIPICA LOJA VENDA</value>
+  <value column="Description" original="HIPICA LOJA VENDA">HIPICA LOJA VENDA</value>
+ </row>
+ <row id="2000041" trl="Y">
+  <value column="Name" original="CPA REFEITORIO">CPA REFEITORIO</value>
+  <value column="Description" original="CPA REFEITORIO">CPA REFEITORIO</value>
+ </row>
+ <row id="2000042" trl="Y">
+  <value column="Name" original="LCR">LCR</value>
+  <value column="Description" original="LCR">LCR</value>
+ </row>
+ <row id="2000043" trl="Y">
+  <value column="Name" original="TCPO">TCPO</value>
+  <value column="Description" original="COMPOSIÇÕES">COMPOSIÇÕES</value>
+ </row>
+ <row id="2000044" trl="Y">
+  <value column="Name" original="FORRO DE PVC EM REGUA DE 100 MM (COM COLOCACAO, EXCLUSIVE ES">FORRO DE PVC EM REGUA DE 100 MM (COM COLOCACAO, EXCLUSIVE ES</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000045" trl="Y">
+  <value column="Name" original="DEMOLICAO DE FORRO DE ESTUQUE OU GESSO EM PLACAS">DEMOLICAO DE FORRO DE ESTUQUE OU GESSO EM PLACAS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000047" trl="Y">
+  <value column="Name" original="GASTRONOMIA VENDA">GASTRONOMIA VENDA</value>
+  <value column="Description" original="GASTRONOMIA VENDA">GASTRONOMIA VENDA</value>
+ </row>
+ <row id="2000048" trl="Y">
+  <value column="Name" original="FILE DE ATUM">FILE DE ATUM</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000049" trl="Y">
+  <value column="Name" original="%file%mignom">%file%mignom</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000051" trl="Y">
+  <value column="Name" original="REFEITORIO FUNCIONARIO SUL">REFEITORIO FUNCIONARIO SUL</value>
+  <value column="Description" original="REFEITORIO FUNCIONARIO SUL">REFEITORIO FUNCIONARIO SUL</value>
+ </row>
+ <row id="2000052" trl="Y">
+  <value column="Name" original="METALURGICA VENDA">METALURGICA VENDA</value>
+  <value column="Description" original="METALURGICA VENDA">METALURGICA VENDA</value>
+ </row>
+ <row id="2000053" trl="Y">
+  <value column="Name" original="PADRAO COMPRA (BRL)">PADRAO COMPRA (BRL)</value>
+  <value column="Description" original=""/>
+ </row>
+</idempiereTrl>

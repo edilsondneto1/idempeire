@@ -1,0 +1,2828 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Release 6.2_2019-01-06 -Smart Suite ERP, CRM and SCM- (c) 1999-2019 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community--><!--<!DOCTYPE idempiereTrl PUBLIC "-//ComPiere, Inc.//DTD iDempiere Translation 1.0//EN" "http://www.idempiere.com/dtd/idempiereTrl.dtd">--><idempiereTrl language="pt_BR" table="AD_PrintFormatItem">
+ <row id="153" trl="Y">
+  <value column="Name" original="Name">Nome</value>
+  <value column="PrintName" original="Descrição">Produto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="189" trl="Y">
+  <value column="Name" original="Organization">Organização</value>
+  <value column="PrintName" original="Cedente:">Cedente:</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="236" trl="Y">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="">Nº:</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="238" trl="N">
+  <value column="Name" original="Document Type">Tipo de Documento</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="326" trl="N">
+  <value column="Name" original="Logo">Logo</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="336" trl="N">
+  <value column="Name" original="Logo">Logo</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="1670" trl="Y">
+  <value column="Name" original="Name">Nome</value>
+  <value column="PrintName" original="Name">Produto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="1774" trl="Y">
+  <value column="Name" original="Quantity">Quantidade</value>
+  <value column="PrintName" original="Qty">Qtd</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="1776" trl="Y">
+  <value column="Name" original="UOM">UDM</value>
+  <value column="PrintName" original="UOM">UDM</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="1778" trl="Y">
+  <value column="Name" original="Price">Preço</value>
+  <value column="PrintName" original="Price">Preço Unitário</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2147" trl="Y">
+  <value column="Name" original="Rectangle">Rectangle</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2148" trl="Y">
+  <value column="Name" original="Product Image">URL da Imagem</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2325" trl="Y">
+  <value column="Name" original="DocumentNo Barcode">Número do Documento</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2326" trl="Y">
+  <value column="Name" original="UPC">UPC/EAN</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2327" trl="Y">
+  <value column="Name" original="Postal">CEP</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="50477" trl="Y">
+  <value column="Name" original="VendorProductNo">Chave de Produto de Parceiro</value>
+  <value column="PrintName" original="VendorProductNo">VendorProductNo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="50992" trl="Y">
+  <value column="Name" original="Setup T">Tempo de Instalação</value>
+  <value column="PrintName" original="Setup">Configuração</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51001" trl="Y">
+  <value column="Name" original="Cost T">Custo</value>
+  <value column="PrintName" original="Cost T">Cost T</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51005" trl="Y">
+  <value column="Name" original="Cost TL">Preço de Custo Atual</value>
+  <value column="PrintName" original="Cost TL">Cost TL</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51006" trl="Y">
+  <value column="Name" original="Cost LL">Preço de Custo Atual Nível Inferior</value>
+  <value column="PrintName" original="Cost LL">Cost LL</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51013" trl="Y">
+  <value column="Name" original="Levels">Níveis</value>
+  <value column="PrintName" original="Levels">Níveis</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51018" trl="Y">
+  <value column="Name" original="Parent">Produto</value>
+  <value column="PrintName" original="Parent">Pai</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51026" trl="Y">
+  <value column="Name" original="Acct Schema">Esquema Contábil</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51066" trl="Y">
+  <value column="Name" original="F Cost">Preço de Custo Futuro</value>
+  <value column="PrintName" original="F  Cost">F  Cost</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51067" trl="Y">
+  <value column="Name" original="F Cost LL">Nível Inferior de Preço de Custo Futuro</value>
+  <value column="PrintName" original="F  Cost LL">F  Cost LL</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51068" trl="Y">
+  <value column="Name" original="S Cost">Custo Padrão</value>
+  <value column="PrintName" original="S Cost">S Cost</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51069" trl="Y">
+  <value column="Name" original="Frozen">Custo Congelado</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51074" trl="Y">
+  <value column="Name" original="Description">Descrição</value>
+  <value column="PrintName" original="Description">Descrição</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51075" trl="Y">
+  <value column="Name" original="Help">Comentário/Ajuda</value>
+  <value column="PrintName" original="Help">Ajuda</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51076" trl="Y">
+  <value column="Name" original="Help">Comentário/Ajuda</value>
+  <value column="PrintName" original="Help">Ajuda</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51337" trl="Y">
+  <value column="Name" original="PP_Order_Node_ID">Atividade de Ordem de Produção</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200010" trl="N">
+  <value column="Name" original="Standard Cost">Standard Cost</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200011" trl="N">
+  <value column="Name" original="Std Cost Amount Sum">Std Cost Amount Sum</value>
+  <value column="PrintName" original="Std Cost Amount Sum">Somatória de Valores de Custo Padrão</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200067" trl="N">
+  <value column="Name" original="Report Title">Report Title</value>
+  <value column="PrintName" original="Single Level BOM">Single Level BOM</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200068" trl="N">
+  <value column="Name" original="Label Part Number">Label Part Number</value>
+  <value column="PrintName" original="Part Number">Part Number</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200069" trl="N">
+  <value column="Name" original="Label Product Name">Label Product Name</value>
+  <value column="PrintName" original="Product Name">Product Name</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200070" trl="N">
+  <value column="Name" original="Label Product Category">Label Product Category</value>
+  <value column="PrintName" original="Product Category">Product Category</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200071" trl="N">
+  <value column="Name" original="Label Part Type">Label Part Type</value>
+  <value column="PrintName" original="Part Type">Part Type</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200072" trl="N">
+  <value column="Name" original="Label Unit Of Measure">Label Unit Of Measure</value>
+  <value column="PrintName" original="Unit of Measure">Unit of Measure</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200073" trl="N">
+  <value column="Name" original="Label Locator">Label Locator</value>
+  <value column="PrintName" original="Locator">Locator</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200074" trl="N">
+  <value column="Name" original="Label Standard Cost">Label Standard Cost</value>
+  <value column="PrintName" original="Standard Cost">Standard Cost</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200075" trl="N">
+  <value column="Name" original="Part Type">Part Type</value>
+  <value column="PrintName" original="">Categoria de Produto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200076" trl="N">
+  <value column="Name" original="Standard Cost">Standard Cost</value>
+  <value column="PrintName" original="">Custo Padrão</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200077" trl="N">
+  <value column="Name" original="Label Bill of Materials">Label Bill of Materials</value>
+  <value column="PrintName" original="Bill of Materials">Custo Padrão</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200078" trl="N">
+  <value column="Name" original="Label Manufactured">Label BOM Verified</value>
+  <value column="PrintName" original="Manufactured">Custo Padrão</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200079" trl="N">
+  <value column="Name" original="Label Purchased">Label Purchased</value>
+  <value column="PrintName" original="Purchased">Custo Padrão</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200080" trl="N">
+  <value column="Name" original="Label Sold">Label Sold</value>
+  <value column="PrintName" original="Sold">Custo Padrão</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200081" trl="N">
+  <value column="Name" original="Label Kanban">Label Kanban</value>
+  <value column="PrintName" original="Kanban Controlled">Custo Padrão</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200085" trl="N">
+  <value column="Name" original="Label BOM Verified">Label BOM Verified</value>
+  <value column="PrintName" original="BOM Verified">Custo Padrão</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200153" trl="N">
+  <value column="Name" original="Master BOM" xml:space="preserve"><![CDATA[BOM & Formula]]></value>
+  <value column="PrintName" original="Master BOM" xml:space="preserve"><![CDATA[LDM & Fórmula]]></value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row trl="N" uuid="7a380008-899c-4037-bcf3-a97caeb4f03d">
+  <value column="Name" original="Production Line">Production Line</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2000509" trl="Y">
+  <value column="Name" original="Date Required">Data Exigida</value>
+  <value column="PrintName" original="Date Required">Dt Exigida</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2000512" trl="Y">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Document No">Documento</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2000515" trl="Y">
+  <value column="Name" original="Line Description">Descrição de Linha</value>
+  <value column="PrintName" original="Line Description">Descrição de Linha</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2000521" trl="Y">
+  <value column="Name" original="Product">Produto</value>
+  <value column="PrintName" original="Product">Produto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2000522" trl="Y">
+  <value column="Name" original="Quantity">Quantidade</value>
+  <value column="PrintName" original="Qty">Qde</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2001287" trl="N">
+  <value column="Name" original="logo">logo</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2001288" trl="Y">
+  <value column="Name" original="RMS">RMS</value>
+  <value column="PrintName" original="RMS - REQUISIÇAO DE MATERIAL OU SERVIÇO">RMS - REQUISIÇAO DE MATERIAL OU SERVIÇO</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2001509" trl="Y">
+  <value column="Name" original="Saldo aberto">Saldo em Aberto</value>
+  <value column="PrintName" original="">Saldo aberto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2001985" trl="N">
+  <value column="Name" original="Produto">Produto</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2002087" trl="Y">
+  <value column="Name" original="Expedicao de Material">Expedicao de Material</value>
+  <value column="PrintName" original="EXPEDICAO DE MATERIAL">EXPEDICAO DE MATERIAL</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2002224" trl="N">
+  <value column="Name" original="Linha de assinatura do receptor">Linha de assinatura do receptor</value>
+  <value column="PrintName" original="Linha de assinatura do receptor"/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2002225" trl="N">
+  <value column="Name" original="Ass. do Receptor">Ass. do Receptor</value>
+  <value column="PrintName" original="        Ass. Resp. Receb.">        Ass. Resp. Receb.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2002226" trl="N">
+  <value column="Name" original="Dados do Fornecedor">Dados do Fornecedor</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2002227" trl="N">
+  <value column="Name" original="Dados do pedido:">Dados do pedido:</value>
+  <value column="PrintName" original="Dados:">Dados:</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2002328" trl="N">
+  <value column="Name" original="Endereço:">Endereço:</value>
+  <value column="PrintName" original="Endereço:">Endereço:</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2002822" trl="Y">
+  <value column="Name" original="Credit Available">Crédito Disponível</value>
+  <value column="PrintName" original="Credit Available">Disponível</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2002829" trl="Y">
+  <value column="Name" original="Open Balance">Saldo em Aberto</value>
+  <value column="PrintName" original="Open Balance">Aberto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2003372" trl="N">
+  <value column="Name" original="Logo">Logo</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2003373" trl="N">
+  <value column="Name" original="Ass Solicitante">Ass Solicitante</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2003374" trl="N">
+  <value column="Name" original="Ass. Solicitante">Ass. Solicitante</value>
+  <value column="PrintName" original="Ass. Solicitante">Ass. Solicitante</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2003375" trl="N">
+  <value column="Name" original="Ass Aprovaçao">Ass Aprovaçao</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2003376" trl="N">
+  <value column="Name" original="Ass. Aprovacao">Ass. Aprovacao</value>
+  <value column="PrintName" original="Ass. Aprovação">Ass. Aprovação</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2003378" trl="Y">
+  <value column="Name" original="UDM">Símbolo</value>
+  <value column="PrintName" original="UDM">UDM</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2005000" trl="Y">
+  <value column="Name" original="UDM">Símbolo</value>
+  <value column="PrintName" original="UDM">UDM</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2005002" trl="N">
+  <value column="Name" original="Logo">Logo</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2006296" trl="N">
+  <value column="Name" original="Attribute Set Instance">Instância de Atributos</value>
+  <value column="PrintName" original="Baia">Baia</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2006500" trl="Y">
+  <value column="Name" original="Aisle (X)">Corredor (X)</value>
+  <value column="PrintName" original="X">Setor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2006502" trl="Y">
+  <value column="Name" original="Bin (Y)">Estante (Y)</value>
+  <value column="PrintName" original="Y">Andar</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2006505" trl="Y">
+  <value column="Name" original="Level (Z)">Nível (Z)</value>
+  <value column="PrintName" original="Z">Sala</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2006512" trl="Y">
+  <value column="Name" original="User/Contact">Usuário/Contato</value>
+  <value column="PrintName" original="User">Responsável</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2006531" trl="N">
+  <value column="Name" original="pageinfo">pageinfo</value>
+  <value column="PrintName" original="@*CopyInfo@  @*MultiPageInfo@">@*CopyInfo@  @*MultiPageInfo@</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2006782" trl="Y">
+  <value column="Name" original="sum">sum</value>
+  <value column="PrintName" original="Qtde">Qtde</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2006832" trl="Y">
+  <value column="Name" original="Business Partner ">Emissor NF/Imposto</value>
+  <value column="PrintName" original="Business Partner">Fornecedor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2006838" trl="Y">
+  <value column="Name" original="lcr_dafnumbernf">Número Nota Fiscal</value>
+  <value column="PrintName" original="Nº NF">Nº NF</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2006850" trl="Y">
+  <value column="Name" original="Business Partner Group">Grupo de Parceiros</value>
+  <value column="PrintName" original="Business Partner Group">Conta</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2006852" trl="Y">
+  <value column="Name" original="lcr_dafcpd">CPD</value>
+  <value column="PrintName" original="CPD">CPD</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007144" trl="Y">
+  <value column="Name" original="Sales Region">Região de Vendas</value>
+  <value column="PrintName" original="Sede">Sede</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007150" trl="Y">
+  <value column="Name" original="Sales Region">Região de Vendas</value>
+  <value column="PrintName" original="Sede">Sede</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007154" trl="Y">
+  <value column="Name" original="Date Ordered">Data do Pedido</value>
+  <value column="PrintName" original="Date Ordered">Data Pedido</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007156" trl="Y">
+  <value column="Name" original="diasatraso">diasatraso</value>
+  <value column="PrintName" original="diasatraso">Atraso</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007158" trl="Y">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Document No">N° Doc.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007161" trl="Y">
+  <value column="Name" original="Due Date">Data do Vencimento</value>
+  <value column="PrintName" original="Due Date">Vencimento</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007165" trl="Y">
+  <value column="Name" original="lcr_student_ID">Aluno</value>
+  <value column="PrintName" original="lcr_student_ID">Aluno</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007213" trl="Y">
+  <value column="Name" original="lcr_student_ID">Aluno</value>
+  <value column="PrintName" original="lcr_student_ID">Aluno</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007221" trl="Y">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Document No">N° Doc.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007223" trl="Y">
+  <value column="Name" original="Due Date">Data do Vencimento</value>
+  <value column="PrintName" original="Due Date">Vencimento</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007228" trl="Y">
+  <value column="Name" original="Line Amount">Valor da Linha</value>
+  <value column="PrintName" original="Line Amt">Valor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007233" trl="Y">
+  <value column="Name" original="Payment Term">Condição de Pagamento</value>
+  <value column="PrintName" original="Payment Term">Cond. Pag.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007237" trl="Y">
+  <value column="Name" original="Quantity Invoiced">Quantidade Faturada</value>
+  <value column="PrintName" original="Invoiced">Qntd.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007246" trl="Y">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Document No">N° Doc.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007248" trl="N">
+  <value column="Name" original="DateAcct">Data da Conta</value>
+  <value column="PrintName" original="DateAcct">Vencimento</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007249" trl="Y">
+  <value column="Name" original="Grand Total">Total Geral</value>
+  <value column="PrintName" original="Grand Total">Total</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007251" trl="Y">
+  <value column="Name" original="lcr_horse_ID">Cavalo</value>
+  <value column="PrintName" original="lcr_horse_ID">Cavalo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007253" trl="Y">
+  <value column="Name" original="Line Amount">Valor da Linha</value>
+  <value column="PrintName" original="Line Amt">Total</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007258" trl="Y">
+  <value column="Name" original="Payment Term">Condição de Pagamento</value>
+  <value column="PrintName" original="Payment Term">Cond. Pag.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007261" trl="Y">
+  <value column="Name" original="Product Category">Categoria de Produto</value>
+  <value column="PrintName" original="Product Category">Categoria</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007262" trl="Y">
+  <value column="Name" original="Quantity Invoiced">Quantidade Faturada</value>
+  <value column="PrintName" original="Invoiced">Qntd.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007269" trl="Y">
+  <value column="Name" original="Date Ordered">Data do Pedido</value>
+  <value column="PrintName" original="Date Ordered">Data Pedido</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007271" trl="Y">
+  <value column="Name" original="diasatraso">diasatraso</value>
+  <value column="PrintName" original="diasatraso">Atraso</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007281" trl="Y">
+  <value column="Name" original="Line Amount">Valor da Linha</value>
+  <value column="PrintName" original="Line Amt">Valor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007287" trl="Y">
+  <value column="Name" original="Payment Term">Condição de Pagamento</value>
+  <value column="PrintName" original="Payment Term">Cond. Pag.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007291" trl="Y">
+  <value column="Name" original="Quantity Invoiced">Quantidade Faturada</value>
+  <value column="PrintName" original="Invoiced">Qntd.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007301" trl="Y">
+  <value column="Name" original="Discount Amount">Valor do Desconto</value>
+  <value column="PrintName" original="Discount">Desconto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007302" trl="Y">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Document No">N° Doc.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007305" trl="Y">
+  <value column="Name" original="Due Date">Data do Vencimento</value>
+  <value column="PrintName" original="Due Date">Vencimento</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007310" trl="Y">
+  <value column="Name" original="Line Amount">Valor da Linha</value>
+  <value column="PrintName" original="Line Amt">Valor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007316" trl="Y">
+  <value column="Name" original="Payment Term">Condição de Pagamento</value>
+  <value column="PrintName" original="Payment Term">Cond. Pag.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007320" trl="Y">
+  <value column="Name" original="Quantity Invoiced">Quantidade Faturada</value>
+  <value column="PrintName" original="Invoiced">Qntd.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007326" trl="Y">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Business Partner ">Parceiro de Negócios </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007331" trl="N">
+  <value column="Name" original="Discount Amount">Valor do Desconto</value>
+  <value column="PrintName" original="Discount">Desconto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007332" trl="Y">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Document No">N° Doc.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007335" trl="Y">
+  <value column="Name" original="Due Date">Data do Vencimento</value>
+  <value column="PrintName" original="Due Date">Vencimento</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007336" trl="Y">
+  <value column="Name" original="Grand Total">Total Geral</value>
+  <value column="PrintName" original="Grand Total">Valor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007339" trl="Y">
+  <value column="Name" original="lcr_student_ID">Aluno</value>
+  <value column="PrintName" original="lcr_student_ID">Aluno</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007345" trl="Y">
+  <value column="Name" original="Payment Term">Condição de Pagamento</value>
+  <value column="PrintName" original="Payment Term">Cond. Pag.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007347" trl="Y">
+  <value column="Name" original="Product">Produto</value>
+  <value column="PrintName" original="Product">Produto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007353" trl="Y">
+  <value column="Name" original="Attribute Set Instance">Instância de Atributos</value>
+  <value column="PrintName" original="Attribute Set Instance">Baia</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007354" trl="Y">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Business Partner ">Parceiro de Negócios </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007359" trl="Y">
+  <value column="Name" original="Discount Amount">Valor do Desconto</value>
+  <value column="PrintName" original="Discount">Desconto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007360" trl="Y">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Document No">N° Doc.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007363" trl="Y">
+  <value column="Name" original="Due Date">Data do Vencimento</value>
+  <value column="PrintName" original="Due Date">Vencimento</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007364" trl="Y">
+  <value column="Name" original="Grand Total">Total Geral</value>
+  <value column="PrintName" original="Grand Total">Valor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007365" trl="Y">
+  <value column="Name" original="invoice_open">Pago</value>
+  <value column="PrintName" original="invoice_open">Pago</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007381" trl="Y">
+  <value column="Name" original="Attribute Set Instance">Instância de Atributos</value>
+  <value column="PrintName" original="Attribute Set Instance">Baia</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007382" trl="Y">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Business Partner ">Parceiro de Negócios </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007386" trl="Y">
+  <value column="Name" original="diasatraso">diasatraso</value>
+  <value column="PrintName" original="diasatraso">Atraso</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007388" trl="Y">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Document No">N° Doc.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007392" trl="Y">
+  <value column="Name" original="Grand Total">Total Geral</value>
+  <value column="PrintName" original="Grand Total">Valor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007393" trl="Y">
+  <value column="Name" original="invoice_open">Pago</value>
+  <value column="PrintName" original="invoice_open">Pago</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007394" trl="Y">
+  <value column="Name" original="lcr_horse_ID">Cavalo</value>
+  <value column="PrintName" original="lcr_horse_ID">Cavalo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007401" trl="Y">
+  <value column="Name" original="Payment Term">Condição de Pagamento</value>
+  <value column="PrintName" original="Payment Term">Cond. Pag.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007409" trl="Y">
+  <value column="Name" original="DateOrdered">Data do Pedido</value>
+  <value column="PrintName" original="">Data do Pedido</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007410" trl="Y">
+  <value column="Name" original="DateOrdered">Data do Pedido</value>
+  <value column="PrintName" original="">Data Pedido</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007411" trl="Y">
+  <value column="Name" original="DateTrx">Data da Transação</value>
+  <value column="PrintName" original="">Data Pagamento</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007412" trl="Y">
+  <value column="Name" original="DateTrx">Data da Transação</value>
+  <value column="PrintName" original="">Data Pagamento</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007413" trl="Y">
+  <value column="Name" original="DateTrx">Data da Transação</value>
+  <value column="PrintName" original="">Data Pagamento</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007415" trl="Y">
+  <value column="Name" original="Aisle (X)">Corredor (X)</value>
+  <value column="PrintName" original="Localizador">Localizador</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007423" trl="Y">
+  <value column="Name" original="Date Ordered">Data do Pedido</value>
+  <value column="PrintName" original="Date Ordered">Data</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007453" trl="Y">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Setor">Setor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007454" trl="N">
+  <value column="Name" original="Business Partner Group">Grupo de Parceiros</value>
+  <value column="PrintName" original="Conta">Conta</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007456" trl="Y">
+  <value column="Name" original="Created">Criado</value>
+  <value column="PrintName" original="Data Aprovação">Data Aprovação</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007459" trl="Y">
+  <value column="Name" original="Grand Total">Total Geral</value>
+  <value column="PrintName" original="Grand Total">Total Geral</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007461" trl="Y">
+  <value column="Name" original="Order">Pedido</value>
+  <value column="PrintName" original="N° Doc">N° Doc</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007465" trl="N">
+  <value column="Name" original="AD_User_ID">Usuário/Contato</value>
+  <value column="PrintName" original="Responsável">Responsável</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007469" trl="Y">
+  <value column="Name" original="Description">Descrição</value>
+  <value column="PrintName" original="Imóvel">Imóvel</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007470" trl="Y">
+  <value column="Name" original="diasatraso">diasatraso</value>
+  <value column="PrintName" original="Dias atraso">Dias atraso</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007472" trl="Y">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Nº Doc.">Nº Doc.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007474" trl="Y">
+  <value column="Name" original="Due Date">Data do Vencimento</value>
+  <value column="PrintName" original="Data Venc.">Data Venc.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007475" trl="Y">
+  <value column="Name" original="Grand Total">Total Geral</value>
+  <value column="PrintName" original="Val. Parcela">Val. Parcela</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007476" trl="Y">
+  <value column="Name" original="grandtotal2">grandtotal2</value>
+  <value column="PrintName" original="Val. Atual">Val. Atual</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007485" trl="Y">
+  <value column="Name" original="Product">Produto</value>
+  <value column="PrintName" original="Serviço">Serviço</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007487" trl="Y">
+  <value column="Name" original="Quantity Invoiced">Quantidade Faturada</value>
+  <value column="PrintName" original="Parcela">Parcela</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007494" trl="Y">
+  <value column="Name" original="Description">Descrição</value>
+  <value column="PrintName" original="Imóvel">Imóvel</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007497" trl="Y">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Nº Doc.">Nº Doc.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007499" trl="Y">
+  <value column="Name" original="Due Date">Data do Vencimento</value>
+  <value column="PrintName" original="Data Venc.">Data Venc.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007500" trl="Y">
+  <value column="Name" original="Grand Total">Total Geral</value>
+  <value column="PrintName" original="Val. Parcela">Val. Parcela</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007501" trl="Y">
+  <value column="Name" original="grandtotal2">grandtotal2</value>
+  <value column="PrintName" original="Val. Recebido">Val. Recebido</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007507" trl="Y">
+  <value column="Name" original="Paid Amount">Valor Pago</value>
+  <value column="PrintName" original="Val. Pago">Val. Pago</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007510" trl="Y">
+  <value column="Name" original="Product">Produto</value>
+  <value column="PrintName" original="Serviço">Serviço</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007512" trl="Y">
+  <value column="Name" original="Quantity Invoiced">Quantidade Faturada</value>
+  <value column="PrintName" original="Parcela">Parcela</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007517" trl="Y">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Business Partner ">Setor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007518" trl="Y">
+  <value column="Name" original="Business Partner Group">Grupo de Parceiros</value>
+  <value column="PrintName" original="BPartner Group">Conta</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007523" trl="Y">
+  <value column="Name" original="Grand Total">Total Geral</value>
+  <value column="PrintName" original="Vl. Pedido">Vl. Pedido</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2007531" trl="Y">
+  <value column="Name" original="User/Contact">Usuário/Contato</value>
+  <value column="PrintName" original="Aprovado Por">Aprovado Por</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008269" trl="Y">
+  <value column="Name" original="Asset">Ativo</value>
+  <value column="PrintName" original="Asset">N° de Série</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008270" trl="Y">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Business Partner ">Setor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008274" trl="Y">
+  <value column="Name" original="Locator">Localizador</value>
+  <value column="PrintName" original="Locator">Localizador</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008275" trl="Y">
+  <value column="Name" original="Movement Date">Data da Movimentação</value>
+  <value column="PrintName" original="Movement Date">Data Mov.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008290" trl="Y">
+  <value column="Name" original="Asset">Ativo</value>
+  <value column="PrintName" original="Asset">Serial</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008297" trl="Y">
+  <value column="Name" original="Movement Date">Data da Movimentação</value>
+  <value column="PrintName" original="Movement Date">Data Mov.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008301" trl="Y">
+  <value column="Name" original="Product">Produto</value>
+  <value column="PrintName" original="Product">Ativo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008306" trl="Y">
+  <value column="Name" original="businessday">businessday</value>
+  <value column="PrintName" original="businessday">Difer.(d)</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008308" trl="Y">
+  <value column="Name" original="currentlife">currentlife</value>
+  <value column="PrintName" original="currentlife">V.Atl (d)</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008309" trl="Y">
+  <value column="Name" original="Customer NF Number">Número da NF</value>
+  <value column="PrintName" original="Customer NF Number">N. Fiscal</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008310" trl="Y">
+  <value column="Name" original="Guarantee Date">Vencimento da Garantia</value>
+  <value column="PrintName" original="Guarantee date">Garantia</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008313" trl="Y">
+  <value column="Name" original="Locator">Localizador</value>
+  <value column="PrintName" original="Locator">Localizador</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008315" trl="Y">
+  <value column="Name" original="Product">Produto</value>
+  <value column="PrintName" original="Product">Descrição dos Bens</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008316" trl="N">
+  <value column="Name" original="Serial No">Núm. Série</value>
+  <value column="PrintName" original="Serial No">Serial</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008317" trl="Y">
+  <value column="Name" original="warrantyperiod">warrantyperiod</value>
+  <value column="PrintName" original="warrantyperiod">P.Vld (d)</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008318" trl="Y">
+  <value column="Name" original="Account Date">Data da Conta</value>
+  <value column="PrintName" original="Acct Date">Dt Vcto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008319" trl="Y">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Business Partner ">Parceiro de Negócios </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008320" trl="Y">
+  <value column="Name" original="Charge">Despesa</value>
+  <value column="PrintName" original="Charge">Despesa</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008323" trl="Y">
+  <value column="Name" original="Date Invoiced">Data Faturada</value>
+  <value column="PrintName" original="Date Invoiced">Dt Fat</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008324" trl="Y">
+  <value column="Name" original="Description">Descrição</value>
+  <value column="PrintName" original="Description">Descrição</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008329" trl="Y">
+  <value column="Name" original="Grand Total">Total Geral</value>
+  <value column="PrintName" original="Grand Total">Vl Fat</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008333" trl="Y">
+  <value column="Name" original="Payment Term">Condição de Pagamento</value>
+  <value column="PrintName" original="Payment Term">Cond Pgto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008348" trl="Y">
+  <value column="Name" original="C_BPartner_Location_ID_Partner Location">Localização do Parceiro</value>
+  <value column="PrintName" original="">Localização</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008350" trl="N">
+  <value column="Name" original="Asset Creation Date">Data de Criação de Ativo</value>
+  <value column="PrintName" original="Asset Creation Date">Aquisição</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008351" trl="Y">
+  <value column="Name" original="Asset ID">ID de Ativo</value>
+  <value column="PrintName" original="Asset ID">Bem</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008354" trl="Y">
+  <value column="Name" original="currentlife">currentlife</value>
+  <value column="PrintName" original="currentlife">Vida Atual(d)</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008355" trl="Y">
+  <value column="Name" original="depreciate">depreciate</value>
+  <value column="PrintName" original="depreciate">Depreciação</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008356" trl="Y">
+  <value column="Name" original="depreciationdays">depreciationdays</value>
+  <value column="PrintName" original="depreciationdays">Dif.(d)</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008360" trl="Y">
+  <value column="Name" original="Product">Produto</value>
+  <value column="PrintName" original="Product">Composição</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008362" trl="Y">
+  <value column="Name" original="usefullife">usefullife</value>
+  <value column="PrintName" original="usefullife">Vida Útil(d)</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008363" trl="Y">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Business Partner ">Parceiro de Negócios </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008365" trl="Y">
+  <value column="Name" original="Customer NF Number">Número da NF</value>
+  <value column="PrintName" original="Customer NF Number">Nf</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008367" trl="Y">
+  <value column="Name" original="datavenc">datavenc</value>
+  <value column="PrintName" original="datavenc">Vecto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008368" trl="Y">
+  <value column="Name" original="Date Invoiced">Data Faturada</value>
+  <value column="PrintName" original="Date Invoiced">Emissão</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008370" trl="Y">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Document No">Fatura</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008371" trl="Y">
+  <value column="Name" original="Grand Total">Total Geral</value>
+  <value column="PrintName" original="Grand Total">Vr. Fat</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008373" trl="Y">
+  <value column="Name" original="lcr_daf">lcr_daf</value>
+  <value column="PrintName" original="lcr_daf">DAF</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008380" trl="Y">
+  <value column="Name" original="valorpagamento">valorpagamento</value>
+  <value column="PrintName" original="valorpagamento">Vr. Pago</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008382" trl="Y">
+  <value column="Name" original="DateTrx_Transaction Date">Data da Transação</value>
+  <value column="PrintName" original="">Pgto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008423" trl="Y">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Business Partner ">Setor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008425" trl="Y">
+  <value column="Name" original="Confirmed Quantity">Quantidade Confirmada</value>
+  <value column="PrintName" original="Confirmed Qty">Qde Conf</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008428" trl="Y">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Document No">Núm. Confirmação</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008437" trl="Y">
+  <value column="Name" original="Status">Estado</value>
+  <value column="PrintName" original="Status">Confirmado</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008438" trl="Y">
+  <value column="Name" original="Target Quantity">Quantidade Alvo</value>
+  <value column="PrintName" original="Target Qty">Qde</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008519" trl="Y">
+  <value column="Name" original="C_BPartner_ID">Parceiro de Negócios</value>
+  <value column="PrintName" original="Setor">Setor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008520" trl="N">
+  <value column="Name" original="M_InOutConfirm_ID">Confirmação de Envio/Recebimento</value>
+  <value column="PrintName" original="Confirmação de Envio/Recebimento:">Confirmação de Envio/Recebimento:</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008521" trl="Y">
+  <value column="Name" original="Approved">Aprovado</value>
+  <value column="PrintName" original="Approved">Estado</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008523" trl="Y">
+  <value column="Name" original="Asset Disposal Date">Data do Descarte do Ativo</value>
+  <value column="PrintName" original="Asset disposal date">Data Descarte</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008531" trl="Y">
+  <value column="Name" original="Location comment">Comentário de localização</value>
+  <value column="PrintName" original="Location comment">Motivo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008534" trl="Y">
+  <value column="Name" original="Product">Produto</value>
+  <value column="PrintName" original="Product">Ativo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008541" trl="Y">
+  <value column="Name" original="Document Status">Estado do Documento</value>
+  <value column="PrintName" original="Doc Status">Estado</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008542" trl="Y">
+  <value column="Name" original="lcr_AprovedBy">Aprovado Por</value>
+  <value column="PrintName" original="lcr_AprovedBy">Usuário</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008586" trl="Y">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Business Partner ">Setor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008592" trl="Y">
+  <value column="Name" original="parentserno">parentserno</value>
+  <value column="PrintName" original="parentserno">Bem Primário</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008593" trl="Y">
+  <value column="Name" original="Product">Produto</value>
+  <value column="PrintName" original="Product">Ativo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008594" trl="Y">
+  <value column="Name" original="Serial No">Núm. Série</value>
+  <value column="PrintName" original="Serial No">Núm. Série</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008595" trl="Y">
+  <value column="Name" original="User/Contact">Usuário/Contato</value>
+  <value column="PrintName" original="User">Responsável</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008761" trl="Y">
+  <value column="Name" original="SerNo">Núm. Série</value>
+  <value column="PrintName" original="">Nº de Série</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008762" trl="Y">
+  <value column="Name" original="LocationComment">Comentário de localização</value>
+  <value column="PrintName" original="">Comentário</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008763" trl="Y">
+  <value column="Name" original="AD_User_ID">Usuário/Contato</value>
+  <value column="PrintName" original="">Responsável</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008764" trl="Y">
+  <value column="Name" original="POReference_Order Reference">Referência do Pedido</value>
+  <value column="PrintName" original="Cheque">DAF</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008767" trl="Y">
+  <value column="Name" original="Aisle (X)">Corredor (X)</value>
+  <value column="PrintName" original="X">Setor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008770" trl="Y">
+  <value column="Name" original="Bin (Y)">Estante (Y)</value>
+  <value column="PrintName" original="Y">Andar</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008776" trl="Y">
+  <value column="Name" original="Level (Z)">Nível (Z)</value>
+  <value column="PrintName" original="Z">Sala</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008779" trl="Y">
+  <value column="Name" original="Product">Produto</value>
+  <value column="PrintName" original="Product">Ativo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008858" trl="Y">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Business Partner ">Setor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008864" trl="Y">
+  <value column="Name" original="Product">Produto</value>
+  <value column="PrintName" original="Product">Ativo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008868" trl="Y">
+  <value column="Name" original="User/Contact">Usuário/Contato</value>
+  <value column="PrintName" original="User">Responsável</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008870" trl="Y">
+  <value column="Name" original="MovementDate">Data da Movimentação</value>
+  <value column="PrintName" original="Data da Auditoria">Data Auditoria</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2008895" trl="N">
+  <value column="Name" original="AD_User_ID_User/Contact">Usuário/Contato</value>
+  <value column="PrintName" original="Responsável">Responsável</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009329" trl="Y">
+  <value column="Name" original="Updated">Atualizado</value>
+  <value column="PrintName" original="Updated">Cadastrado</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009330" trl="Y">
+  <value column="Name" original="Updated By">Atualizado por</value>
+  <value column="PrintName" original="Updated By">Cadastrado Por</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009332" trl="Y">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Business Partner ">Setor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009333" trl="Y">
+  <value column="Name" original="Business Partner Group">Grupo de Parceiros</value>
+  <value column="PrintName" original="BPartner Group">Conta</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009337" trl="Y">
+  <value column="Name" original="Line Amount">Valor da Linha</value>
+  <value column="PrintName" original="Line Amt">Val.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009341" trl="Y">
+  <value column="Name" original="Quantity">Quantidade</value>
+  <value column="PrintName" original="Quantity">Qtde</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009360" trl="Y">
+  <value column="Name" original="lcr_statusdisposed">lcr_statusdisposed</value>
+  <value column="PrintName" original="Estado">Estado</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009390" trl="Y">
+  <value column="Name" original="RMS">RMS</value>
+  <value column="PrintName" original="RMS - REQUISIÇAO DE MATERIAL OU SERVIÇO">RMS - REQUISIÇAO DE MATERIAL OU SERVIÇO</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009394" trl="N">
+  <value column="Name" original="Logo">Logo</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009397" trl="Y">
+  <value column="Name" original="Date Invoiced">Data Faturada</value>
+  <value column="PrintName" original="Data Emissão:">Data Vencimento:</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009406" trl="Y">
+  <value column="Name" original="Phone">Fone</value>
+  <value column="PrintName" original="Fone:">Fone: </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009407" trl="N">
+  <value column="Name" original="Org Address">End. Organização</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009408" trl="N">
+  <value column="Name" original="Document Type">Tipo de Documento</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009409" trl="Y">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Nº:">Nº:</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009410" trl="Y">
+  <value column="Name" original="Date Ordered">Data do Pedido</value>
+  <value column="PrintName" original="Emissão: ">Emissão: </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009412" trl="Y">
+  <value column="Name" original="Organization">Organização</value>
+  <value column="PrintName" original="Cedente:">Cedente:</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009413" trl="N">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009414" trl="N">
+  <value column="Name" original="Invoice">Fatura</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009415" trl="N">
+  <value column="Name" original="CopyPage Info">CopyPage Info</value>
+  <value column="PrintName" original="@*CopyInfo@  @*MultiPageInfo@">@*CopyInfo@  @*MultiPageInfo@</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009416" trl="Y">
+  <value column="Name" original="Payment Term">Condição de Pagamento</value>
+  <value column="PrintName" original="Forma de Pagamento: ">Forma de Pagamento: </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009418" trl="N">
+  <value column="Name" original="Logo">Logo</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009419" trl="N">
+  <value column="Name" original="Legal Entity">Razão Social</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009420" trl="Y">
+  <value column="Name" original="CNPJ">CNPJ</value>
+  <value column="PrintName" original="CNPJ: ">CNPJ</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009421" trl="N">
+  <value column="Name" original="Address">Endereço</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009422" trl="Y">
+  <value column="Name" original="Data Receb.">Data da Transação</value>
+  <value column="PrintName" original="Data Receb.">Data Receb.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009423" trl="Y">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Business Partner ">Proprietário</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009431" trl="Y">
+  <value column="Name" original="Ordered Quantity">Quantidade Requisitada</value>
+  <value column="PrintName" original="Ordered Qty">Qde</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2009797" trl="Y">
+  <value column="Name" original="Serial Antigo">Lote Núm.</value>
+  <value column="PrintName" original="Serial Antigo">Serial Antigo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2010390" trl="Y">
+  <value column="Name" original="C_UOM_ID_UOM">UDM</value>
+  <value column="PrintName" original="UDM">UDM</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2011225" trl="Y">
+  <value column="Name" original="CreatedBy_Created By">Criado por</value>
+  <value column="PrintName" original="Resp. por">Moviment. por</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2011469" trl="N">
+  <value column="Name" original="Business Partner Group">Grupo de Parceiros</value>
+  <value column="PrintName" original="BPartner Group">Conta</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2011471" trl="N">
+  <value column="Name" original="Committed Amount">Valor Comprometido</value>
+  <value column="PrintName" original="Committed Amt">Vlr Comprometido</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2011472" trl="N">
+  <value column="Name" original="Contract Date">Data do Contrato</value>
+  <value column="PrintName" original="Contract Date">Data Início</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2011473" trl="N">
+  <value column="Name" original="Finish Date">Data Final</value>
+  <value column="PrintName" original="Finish Date">Data Final</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2011474" trl="N">
+  <value column="Name" original="Note">Nota</value>
+  <value column="PrintName" original="Note">Descrição</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2011475" trl="N">
+  <value column="Name" original="Open Amount">Valor Aberto</value>
+  <value column="PrintName" original="Open">Vlr Aberto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2011477" trl="N">
+  <value column="Name" original="Planned Amount">Valor Planejado</value>
+  <value column="PrintName" original="Planned Amt">Vlr Total</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2011479" trl="N">
+  <value column="Name" original="Project">Projeto</value>
+  <value column="PrintName" original="Project">Cód. DAS</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2011681" trl="Y">
+  <value column="Name" original="Created By">Criado por</value>
+  <value column="PrintName" original="Created By">Usuário</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2011683" trl="Y">
+  <value column="Name" original="Product">Produto</value>
+  <value column="PrintName" original="Product">Produto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2011685" trl="Y">
+  <value column="Name" original="Serial No">Núm. Série</value>
+  <value column="PrintName" original="Serial No">Núm. Série</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2011689" trl="Y">
+  <value column="Name" original="lcr_oprecacao">Operação</value>
+  <value column="PrintName" original="lcr_oprecacao">Operação</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2011690" trl="Y">
+  <value column="Name" original="observacao">observacao</value>
+  <value column="PrintName" original="observacao">Observação</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2011946" trl="Y">
+  <value column="Name" original="DocumentNo">Número do Documento</value>
+  <value column="PrintName" original="DocumentNo">Nº DAF</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012255" trl="Y">
+  <value column="Name" original="Sales Region">Região de Vendas</value>
+  <value column="PrintName" original="Sales Region">Sede</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012429" trl="Y">
+  <value column="Name" original="lcr_RefAsset_ID_lcr_RefAsset_ID">Ativo Antigo</value>
+  <value column="PrintName" original="Substituido">Substituído</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012567" trl="Y">
+  <value column="Name" original="Account Date">Data da Conta</value>
+  <value column="PrintName" original="Acct Date">Período</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012576" trl="Y">
+  <value column="Name" original="Product">Produto</value>
+  <value column="PrintName" original="Product">Serviço</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012807" trl="Y">
+  <value column="Name" original="Date Ordered">Data do Pedido</value>
+  <value column="PrintName" original="Date Ordered">Dt Pedido</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012808" trl="Y">
+  <value column="Name" original="daterequest">Data da Solicitação</value>
+  <value column="PrintName" original="daterequest">Dt Solicitação</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012810" trl="Y">
+  <value column="Name" original="Delivered Quantity">Quantidade Entregue</value>
+  <value column="PrintName" original="Delivered Qty">Q Ent</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012811" trl="Y">
+  <value column="Name" original="lcr_StatusRequest">Estado da Solicitação</value>
+  <value column="PrintName" original="lcr_StatusRequest">Estado da Solicitação</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012813" trl="Y">
+  <value column="Name" original="Ordered Quantity">Quantidade Requisitada</value>
+  <value column="PrintName" original="Ordered Qty">Q Ped</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012817" trl="Y">
+  <value column="Name" original="Quantity">Quantidade</value>
+  <value column="PrintName" original="Qty">Q Req</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012819" trl="Y">
+  <value column="Name" original="Request">Solicitação</value>
+  <value column="PrintName" original="Request">Solicitação</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012820" trl="Y">
+  <value column="Name" original="Requisition">Requisição</value>
+  <value column="PrintName" original="Requisition">Requisição</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012821" trl="Y">
+  <value column="Name" original="RequisitionDate">Data da Requisição</value>
+  <value column="PrintName" original="RequisitionDate">Dt Requisição</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012822" trl="Y">
+  <value column="Name" original="RfQ">SdC</value>
+  <value column="PrintName" original="RfQ">SdC</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012823" trl="Y">
+  <value column="Name" original="Shipment/Receipt">Remessa/Recebimento</value>
+  <value column="PrintName" original="Shipment/Receipt">Recebimento</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012981" trl="Y">
+  <value column="Name" original="Name">Nome</value>
+  <value column="PrintName" original="Centro de Custo">Centro de Custo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012983" trl="Y">
+  <value column="Name" original="Business Partner Group">Grupo de Parceiros</value>
+  <value column="PrintName" original="Conta">Conta</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012985" trl="Y">
+  <value column="Name" original="lcr_dafamtnf">Valor Daf</value>
+  <value column="PrintName" original="Valor Daf">Valor Daf</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012986" trl="Y">
+  <value column="Name" original="lcr_dafcpd">CPD</value>
+  <value column="PrintName" original="lcr_dafcpd">CPD</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012987" trl="Y">
+  <value column="Name" original="lcr_dafdate">Data Daf</value>
+  <value column="PrintName" original="Data Daf">Data Daf</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012992" trl="Y">
+  <value column="Name" original="Document Status">Estado do Documento</value>
+  <value column="PrintName" original="Doc Status">Estado Aprovação</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012994" trl="Y">
+  <value column="Name" original="lcr_dafamtnf">Valor Daf</value>
+  <value column="PrintName" original="Valor Daf">Valor Daf</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2012995" trl="Y">
+  <value column="Name" original="lcr_dafdate">Data Daf</value>
+  <value column="PrintName" original="Data Daf">Data Daf</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2013021" trl="Y">
+  <value column="Name" original="DocumentNo_Document No">Número do Documento</value>
+  <value column="PrintName" original="Daf">Daf</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2013097" trl="Y">
+  <value column="Name" original="DaysTo">daysto</value>
+  <value column="PrintName" original="DaysTo">Dias</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2013098" trl="Y">
+  <value column="Name" original="M_Warehouse_ID">Armazém</value>
+  <value column="PrintName" original="M_Warehouse_ID">Armazém</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2013099" trl="N">
+  <value column="Name" original="Asset Group">Grupo de Ativo</value>
+  <value column="PrintName" original="Asset Group">Grupo de Ativo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2013100" trl="Y">
+  <value column="Name" original="Name">Nome</value>
+  <value column="PrintName" original="Name">Ativo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2013101" trl="N">
+  <value column="Name" original="Serial No">Núm. Série</value>
+  <value column="PrintName" original="Serial No">Núm. Série</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2013102" trl="N">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Business Partner ">Parceiro de Negócios </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2013103" trl="N">
+  <value column="Name" original="User/Contact">Usuário/Contato</value>
+  <value column="PrintName" original="User/Contact">Usuário / Contato</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2013104" trl="Y">
+  <value column="Name" original="Location Comment">Comentário de localização</value>
+  <value column="PrintName" original="Location Comment">Comentário de Localização</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2013105" trl="Y">
+  <value column="Name" original="Days">days</value>
+  <value column="PrintName" original="Days">Dias</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2013106" trl="Y">
+  <value column="Name" original="lcr_CBPartner_ID">Emissor NF/Imposto</value>
+  <value column="PrintName" original="Emissor">Emissor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2013107" trl="Y">
+  <value column="Name" original="lcr_firm_ID">Firma</value>
+  <value column="PrintName" original="Fima">Firma</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2013455" trl="Y">
+  <value column="Name" original="A_Asset_Group_ID">Grupo de Ativo</value>
+  <value column="PrintName" original="A_Asset_Group_ID">Grupo de Ativo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2013456" trl="Y">
+  <value column="Name" original="Created">Criado</value>
+  <value column="PrintName" original="Created">Data</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014511" trl="Y">
+  <value column="Name" original="HourFinish">Data Final</value>
+  <value column="PrintName" original="HourFinish">Hr Final</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014512" trl="Y">
+  <value column="Name" original="DateIni">Data Inicial</value>
+  <value column="PrintName" original="DateIni">Data</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014514" trl="Y">
+  <value column="Name" original="HourInitial">hourinitial</value>
+  <value column="PrintName" original="HourInitial">Hr Inicial</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014549" trl="Y">
+  <value column="Name" original="Date Ordered">Data do Pedido</value>
+  <value column="PrintName" original="Date Ordered">Dt Pedido</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014550" trl="Y">
+  <value column="Name" original="DateRequisition">Data da Requisição</value>
+  <value column="PrintName" original="DateRequisition">Dt Requisição</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014551" trl="Y">
+  <value column="Name" original="Delivered Quantity">Quantidade Entregue</value>
+  <value column="PrintName" original="Delivered Qty">Q Ent</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014554" trl="Y">
+  <value column="Name" original="lcr_StatusRequisition">Estado da Requisição</value>
+  <value column="PrintName" original="lcr_StatusRequisition">Estado da Req.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014556" trl="Y">
+  <value column="Name" original="Movement Date">Data da Movimentação</value>
+  <value column="PrintName" original="Movement Date">Dt Expedição</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014557" trl="Y">
+  <value column="Name" original="Movement Quantity">Quantidade Movimentada</value>
+  <value column="PrintName" original="Qty">Q Exp</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014559" trl="Y">
+  <value column="Name" original="Ordered Quantity">Quantidade Requisitada</value>
+  <value column="PrintName" original="Ordered Qty">Q Ped</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014562" trl="Y">
+  <value column="Name" original="qtyrequested">qtyrequested</value>
+  <value column="PrintName" original="qtyrequested">Q Req</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014563" trl="Y">
+  <value column="Name" original="Requisition_ID">Requisição</value>
+  <value column="PrintName" original="Requisition_ID">Requisição</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014564" trl="Y">
+  <value column="Name" original="Shipment/Receipt">Remessa/Recebimento</value>
+  <value column="PrintName" original="Shipment/Receipt">Expedição</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014567" trl="N">
+  <value column="Name" original="Sales Region">Região de Vendas</value>
+  <value column="PrintName" original="Sede">Sede</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014569" trl="N">
+  <value column="Name" original="C_Order_ID">Pedido</value>
+  <value column="PrintName" original="Pedido">Ped</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014573" trl="N">
+  <value column="Name" original="Ordered Quantity">Quantidade Requisitada</value>
+  <value column="PrintName" original="Qtd Req.">Q.Req.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014574" trl="N">
+  <value column="Name" original="Qty to deliver">Qde a entregar</value>
+  <value column="PrintName" original="Qtd Rest.">Q.Res.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014575" trl="N">
+  <value column="Name" original="qtystock">qtystock</value>
+  <value column="PrintName" original="Qtd Disp.">Q.Disp.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014577" trl="Y">
+  <value column="Name" original="DateTo">Ao dia</value>
+  <value column="PrintName" original="DateTo">Validade</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014578" trl="Y">
+  <value column="Name" original="QtyStorage">qtystorage</value>
+  <value column="PrintName" original="QtyStorage">Qtde</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014590" trl="Y">
+  <value column="Name" original="M_AttributeSetInstance_ID">Instância de Atributos</value>
+  <value column="PrintName" original="M_AttributeSetInstance_ID">Instância</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014591" trl="Y">
+  <value column="Name" original="QtyPurchased">qtypurchased</value>
+  <value column="PrintName" original="QtyPurchased">Compras</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014757" trl="Y">
+  <value column="Name" original="productivitydate">productivitydate</value>
+  <value column="PrintName" original="productivitydate">Data</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014937" trl="Y">
+  <value column="Name" original="DaysCotation">Dias - Cotação</value>
+  <value column="PrintName" original="DaysCotation">Dias</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014938" trl="Y">
+  <value column="Name" original="DaysDelivered">Dias - Entrega</value>
+  <value column="PrintName" original="DaysDelivered">Dias</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014939" trl="Y">
+  <value column="Name" original="DaysOrder">Dias - Pedido</value>
+  <value column="PrintName" original="DaysOrder">Dias</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014940" trl="Y">
+  <value column="Name" original="DaysRequest">Dias - Solicitação</value>
+  <value column="PrintName" original="DaysRequest">Dias</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014941" trl="Y">
+  <value column="Name" original="DaysRequisition">Dias - Requisição</value>
+  <value column="PrintName" original="DaysRequisition">Dias</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014942" trl="Y">
+  <value column="Name" original="MovementDate">Data da Movimentação</value>
+  <value column="PrintName" original="MovementDate">Dt Expedição</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2014943" trl="Y">
+  <value column="Name" original="MovementQty">Quantidade Movimentada</value>
+  <value column="PrintName" original="MovementQty">Q Exp</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015170" trl="Y">
+  <value column="Name" original="IsRealized">IsValued</value>
+  <value column="PrintName" original="">Resolvido</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015171" trl="N">
+  <value column="Name" original="C_Invoice_ID">Fatura</value>
+  <value column="PrintName" original="">Fatura</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015173" trl="Y">
+  <value column="Name" original="DateAcct">Data da Conta</value>
+  <value column="PrintName" original="DateAcct">Dt Venc</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015174" trl="Y">
+  <value column="Name" original="C_Order_ID">Pedido</value>
+  <value column="PrintName" original="C_Order_ID">Contrato</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015175" trl="Y">
+  <value column="Name" original="DateOrdered">Data do Pedido</value>
+  <value column="PrintName" original="DateOrdered">Dt Início</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015176" trl="Y">
+  <value column="Name" original="IsActive">Ativo</value>
+  <value column="PrintName" original="IsActive">Ativo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015190" trl="Y">
+  <value column="Name" original="Account Date">Data da Conta</value>
+  <value column="PrintName" original="Acct Date">Dt Venc</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015193" trl="Y">
+  <value column="Name" original="datedaf">Data do DAF</value>
+  <value column="PrintName" original="datedaf">Dt DAF</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015194" trl="Y">
+  <value column="Name" original="Date Invoiced">Data Faturada</value>
+  <value column="PrintName" original="Date Invoiced">Dt Fatura</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015195" trl="Y">
+  <value column="Name" original="Date Ordered">Data do Pedido</value>
+  <value column="PrintName" original="Date Ordered">Dt Pedido</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015198" trl="Y">
+  <value column="Name" original="doctypeorder">doctypeorder</value>
+  <value column="PrintName" original="doctypeorder">Tipo Doc</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015199" trl="Y">
+  <value column="Name" original="Grand Total">Total Geral</value>
+  <value column="PrintName" original="Grand Total">Vl Pedido</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015200" trl="Y">
+  <value column="Name" original="Invoice">Fatura</value>
+  <value column="PrintName" original="Invoice">Fatura</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015201" trl="Y">
+  <value column="Name" original="Nota Fiscal">Nota Fiscal</value>
+  <value column="PrintName" original="Nota Fiscal">N Fiscal</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015202" trl="Y">
+  <value column="Name" original="Order">Pedido</value>
+  <value column="PrintName" original="Order">Pedido</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015203" trl="Y">
+  <value column="Name" original="Order Reference">Referência do Pedido</value>
+  <value column="PrintName" original="Order Reference">DAF</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015211" trl="Y">
+  <value column="Name" original="totalinvoice">totalinvoice</value>
+  <value column="PrintName" original="totalinvoice">Vl Fatura</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015215" trl="N">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Setor">Setor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015220" trl="N">
+  <value column="Name" original="lcr_AprovedBy2">lcr_AprovedBy2</value>
+  <value column="PrintName" original="lcr_AprovedBy2">Aprovado Por</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015223" trl="N">
+  <value column="Name" original="Sales Region">Região de Vendas</value>
+  <value column="PrintName" original="Sede">Sede</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015224" trl="N">
+  <value column="Name" original="statusapproval">statusapproval</value>
+  <value column="PrintName" original="Estado">Estado</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015226" trl="N">
+  <value column="Name" original="typeapproval">typeapproval</value>
+  <value column="PrintName" original="Níveis">Níveis</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015229" trl="N">
+  <value column="Name" original="M_Product_ID">Produto</value>
+  <value column="PrintName" original="Produto">Produto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015230" trl="N">
+  <value column="Name" original="QtyOrdered">Quantidade Requisitada</value>
+  <value column="PrintName" original="Qtde">Qtde</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015231" trl="N">
+  <value column="Name" original="LineNetAmt">Valor da Linha</value>
+  <value column="PrintName" original="Valor">Valor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015326" trl="Y">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Documento N°">Documento N° </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015330" trl="Y">
+  <value column="Name" original="Document Type">Tipo de Documento</value>
+  <value column="PrintName" original="Doc Type">Requisição: </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015336" trl="Y">
+  <value column="Name" original="Date Required">Data Exigida</value>
+  <value column="PrintName" original="Date Required">Data Exigida: </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015337" trl="Y">
+  <value column="Name" original="Document Date">Data do Documento</value>
+  <value column="PrintName" original="Doc date">Data do Documento: </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015338" trl="Y">
+  <value column="Name" original="Warehouse">Armazém</value>
+  <value column="PrintName" original="Warehouse">Armazém: </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015339" trl="Y">
+  <value column="Name" original="Price List">Lista de Preço</value>
+  <value column="PrintName" original="Price List">Lista de Preço: </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015340" trl="Y">
+  <value column="Name" original="Total Lines">Total de Linhas</value>
+  <value column="PrintName" original="Total Lines">Total Geral: </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015341" trl="Y">
+  <value column="Name" original="Document Status">Estado do Documento</value>
+  <value column="PrintName" original="Doc Status">Estado do Documento: </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015353" trl="Y">
+  <value column="Name" original="UOM">UDM</value>
+  <value column="PrintName" original="UOM">Un Medida</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015355" trl="Y">
+  <value column="Name" original="Quantity">Quantidade</value>
+  <value column="PrintName" original="Qty">Qtde</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015356" trl="Y">
+  <value column="Name" original="Unit Price">Preço Unitário</value>
+  <value column="PrintName" original="Unit Price">Vl Unit</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015358" trl="Y">
+  <value column="Name" original="Line Amount">Valor da Linha</value>
+  <value column="PrintName" original="Line Amt">Total</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015468" trl="Y">
+  <value column="Name" original="ds_warehouse_adress_ds">ds_warehouse_adress</value>
+  <value column="PrintName" original="">Endereço da Entrega: </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015469" trl="Y">
+  <value column="Name" original="ds_warehouse_salesregion_id">ds_warehouse_salesregion_id</value>
+  <value column="PrintName" original="">Sede da Entrega: </value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015575" trl="N">
+  <value column="Name" original="M_Requisition_ID">Requisição</value>
+  <value column="PrintName" original="Req PO">Req PO</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015578" trl="Y">
+  <value column="Name" original="Guarantee Days">Prazo de Validade</value>
+  <value column="PrintName" original="Guarantee days">Val (Dias)</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015581" trl="Y">
+  <value column="Name" original="lcr_Realized">lcr_Realized</value>
+  <value column="PrintName" original="lcr_Realized">Realização</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015583" trl="Y">
+  <value column="Name" original="prevision">prevision</value>
+  <value column="PrintName" original="prevision">Previsão</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015585" trl="N">
+  <value column="Name" original="R_Status_ID">Estado</value>
+  <value column="PrintName" original="Estado PO">Estado PO</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015586" trl="Y">
+  <value column="Name" original="Req PO">Requisição</value>
+  <value column="PrintName" original="">Req PO</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015587" trl="Y">
+  <value column="Name" original="Estado PO">Estado</value>
+  <value column="PrintName" original="">Estado PO</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015646" trl="N">
+  <value column="Name" original="justification">justification</value>
+  <value column="PrintName" original="Justificativa">Justificativa</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015647" trl="N">
+  <value column="Name" original="namedescription">namedescription</value>
+  <value column="PrintName" original="Descrição">Descrição</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015648" trl="N">
+  <value column="Name" original="namesdc">namesdc</value>
+  <value column="PrintName" original="Tópico de SDC">Tópico de SDC</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015650" trl="N">
+  <value column="Name" original="partner">partner</value>
+  <value column="PrintName" original="Parceiro de Negócios">Parceiro de Negócios</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015701" trl="Y">
+  <value column="Name" original="Date Ordered">Data do Pedido</value>
+  <value column="PrintName" original="Date Ordered">Dt.Ped.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015702" trl="Y">
+  <value column="Name" original="Date Promised">Data Prometida</value>
+  <value column="PrintName" original="Date Promised">Dt.Desej.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015703" trl="Y">
+  <value column="Name" original="Delivered Quantity">Quantidade Entregue</value>
+  <value column="PrintName" original="Delivered Qty">Qde.Ent.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015708" trl="Y">
+  <value column="Name" original="Ordered Quantity">Quantidade Requisitada</value>
+  <value column="PrintName" original="Ordered Qty">Qde.Req.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015712" trl="Y">
+  <value column="Name" original="qtystock">qtystock</value>
+  <value column="PrintName" original="qtystock">Estoque</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015721" trl="Y">
+  <value column="Name" original="Account Date">Data da Conta</value>
+  <value column="PrintName" original="Acct Date">Data da Conta</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015722" trl="Y">
+  <value column="Name" original="Amount">Valor</value>
+  <value column="PrintName" original="Amt">Valor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015726" trl="Y">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Document No">Nº Rec</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015727" trl="Y">
+  <value column="Name" original="Grand Total">Total Geral</value>
+  <value column="PrintName" original="Grand Total">Total Geral</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015728" trl="Y">
+  <value column="Name" original="increase">increase</value>
+  <value column="PrintName" original="increase">Juros</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015729" trl="Y">
+  <value column="Name" original="lcr_DafReceiptNo">Nº da Receita</value>
+  <value column="PrintName" original="lcr_DafReceiptNo">Receita</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015730" trl="Y">
+  <value column="Name" original="lcr_discount02">Desconto</value>
+  <value column="PrintName" original="Desconto">Desconto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015732" trl="N">
+  <value column="Name" original="lcr_horse_ID">Cavalo</value>
+  <value column="PrintName" original="lcr_horse_ID">Cavalo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015734" trl="N">
+  <value column="Name" original="lcr_student_ID">Aluno</value>
+  <value column="PrintName" original="lcr_student_ID">Aluno</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2015742" trl="Y">
+  <value column="Name" original="Transaction Date">Data da Transação</value>
+  <value column="PrintName" original="Trx Date">Data do Pgto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016334" trl="Y">
+  <value column="Name" original="Conta">Grupo de Parceiros</value>
+  <value column="PrintName" original="Conta">Conta</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016335" trl="N">
+  <value column="Name" original="Lote">Lote DAF</value>
+  <value column="PrintName" original="">Lote</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016336" trl="Y">
+  <value column="Name" original="Digitado por">Criado por</value>
+  <value column="PrintName" original="Dig.">Dig.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016378" trl="N">
+  <value column="Name" original="Criado">Criado</value>
+  <value column="PrintName" original="Criado em">Criado em</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016400" trl="N">
+  <value column="Name" original="sistema">sistema</value>
+  <value column="PrintName" original="sistema">Sistema / Serviço</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016402" trl="N">
+  <value column="Name" original="usuario">usuario</value>
+  <value column="PrintName" original="usuario">Usuário</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016446" trl="N">
+  <value column="Name" original="BarCode">Número do Documento</value>
+  <value column="PrintName" original="@DocumentNo@">Número do Documento</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016487" trl="N">
+  <value column="Name" original="Name">Nome</value>
+  <value column="PrintName" original="Lote">Lote</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016488" trl="N">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Setor">Setor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016490" trl="Y">
+  <value column="Name" original="Current Next">Próximo Número</value>
+  <value column="PrintName" original="Qtd Usada">Qtd Usada</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016492" trl="Y">
+  <value column="Name" original="diferencelabels">diferencelabels</value>
+  <value column="PrintName" original="Qtde Rest.">Qtd Pendente</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016494" trl="N">
+  <value column="Name" original="listserno">listserno</value>
+  <value column="PrintName" original="Ativos">Plaq. Pend.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016497" trl="Y">
+  <value column="Name" original="Sequence">Seqüência</value>
+  <value column="PrintName" original="Sequence">N° Controle</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016498" trl="Y">
+  <value column="Name" original="Start No">Núm. Inicial</value>
+  <value column="PrintName" original="Qtd Entregue">Qtd Entregue</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016500" trl="N">
+  <value column="Name" original="Produto">Produto</value>
+  <value column="PrintName" original="Produto">Produto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016648" trl="N">
+  <value column="Name" original="Último Aprov.">aprovador</value>
+  <value column="PrintName" original="Último Aprov.">Último Aprov.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016650" trl="N">
+  <value column="Name" original="Data Aprov./Rep.">dataaprovacao</value>
+  <value column="PrintName" original="Data Aprov./Rep.">Data Aprov./Rep.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016651" trl="N">
+  <value column="Name" original="Data Lote">datalote</value>
+  <value column="PrintName" original="Data Lote">Data Lote</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016654" trl="N">
+  <value column="Name" original="N° Lote">numlote</value>
+  <value column="PrintName" original="N° Lote">N° Lote</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016656" trl="N">
+  <value column="Name" original="Qtd Daf">qtddaf</value>
+  <value column="PrintName" original="Qtd Daf">Qtd Daf</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016657" trl="N">
+  <value column="Name" original="Responsável">resplot</value>
+  <value column="PrintName" original="Responsável">Responsável</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016658" trl="N">
+  <value column="Name" original="Valor Lote">valorlote</value>
+  <value column="PrintName" original="Valor Lote">Valor Lote</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016659" trl="Y">
+  <value column="Name" original="Estado Aprov.">estadoexibido</value>
+  <value column="PrintName" original="Estado Aprov.">Estado Aprov.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016660" trl="Y">
+  <value column="Name" original="NextService">nextservice</value>
+  <value column="PrintName" original="NextService">Prox Serv</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016667" trl="Y">
+  <value column="Name" original="nextservice">nextservice</value>
+  <value column="PrintName" original="nextservice">Dias - Prox Serv</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016669" trl="Y">
+  <value column="Name" original="prevision">prevision</value>
+  <value column="PrintName" original="prevision">Dt Prevista</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016705" trl="N">
+  <value column="Name" original="Delivery Period">Período de Entrega</value>
+  <value column="PrintName" original="Delivery Period">Período Entrega</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016706" trl="N">
+  <value column="Name" original="Line No">Linha Núm.</value>
+  <value column="PrintName" original="Line No">Linha Núm.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016709" trl="N">
+  <value column="Name" original="Order">Pedido</value>
+  <value column="PrintName" original="Order">Pedido Nº</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016715" trl="N">
+  <value column="Name" original="Production Quantity">Quantidade de Produção</value>
+  <value column="PrintName" original="Production Qty">Qde Prod.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016745" trl="N">
+  <value column="Name" original="Aproved By">Aprovado Por</value>
+  <value column="PrintName" original="Aproved By">Aproved By</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016746" trl="Y">
+  <value column="Name" original="Aproved By">Aprovado Por</value>
+  <value column="PrintName" original="Aproved By">Aprovado Por:</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016747" trl="Y">
+  <value column="Name" original="lcr_textmsg">lcr_textmsg</value>
+  <value column="PrintName" original="Msg de Aprovação">Msg de Aprovação</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016748" trl="Y">
+  <value column="Name" original="lcr_isapproved">lcr_isapproved</value>
+  <value column="PrintName" original="Aprovado">Aprovado</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016776" trl="N">
+  <value column="Name" original="Date Promised">Data Prometida</value>
+  <value column="PrintName" original="Date Promised">Dta Pro/Dias</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016777" trl="N">
+  <value column="Name" original="dias_atr">dias_atr</value>
+  <value column="PrintName" original="dias_atr">dias_atr</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016778" trl="N">
+  <value column="Name" original="est_ped">est_ped</value>
+  <value column="PrintName" original="est_ped">est_ped</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016779" trl="Y">
+  <value column="Name" original="est_pendente">est_pendente</value>
+  <value column="PrintName" original="est_pendente">Est Pend.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016780" trl="N">
+  <value column="Name" original="fornec">fornec</value>
+  <value column="PrintName" original="fornec">Fornecedor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016781" trl="N">
+  <value column="Name" original="medida">medida</value>
+  <value column="PrintName" original="medida">UDM</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016782" trl="Y">
+  <value column="Name" original="num_ped">num_ped</value>
+  <value column="PrintName" original="num_ped">N° Ped</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016783" trl="Y">
+  <value column="Name" original="num_rec">num_rec</value>
+  <value column="PrintName" original="num_rec">N° Rec</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016784" trl="Y">
+  <value column="Name" original="num_req">num_req</value>
+  <value column="PrintName" original="num_req">N° Req</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016785" trl="Y">
+  <value column="Name" original="num_sdc">num_sdc</value>
+  <value column="PrintName" original="num_sdc">N° Sdc</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016786" trl="Y">
+  <value column="Name" original="num_sol">num_sol</value>
+  <value column="PrintName" original="num_sol">N° Sol</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016789" trl="N">
+  <value column="Name" original="produto">produto</value>
+  <value column="PrintName" original="produto">Produto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016790" trl="N">
+  <value column="Name" original="qtd_ent">qtd_ent</value>
+  <value column="PrintName" original="qtd_ent">Qtd. Ent.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016791" trl="N">
+  <value column="Name" original="qtd_ped">qtd_ped</value>
+  <value column="PrintName" original="qtd_ped">Qtd Ped.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016794" trl="Y">
+  <value column="Name" original="usu_con">usu_con</value>
+  <value column="PrintName" original="usu_con">Usu Cont</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016795" trl="Y">
+  <value column="Name" original="usu_resp">usu_resp</value>
+  <value column="PrintName" original="usu_resp">Usu Resp</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016978" trl="Y">
+  <value column="Name" original="Name">Nome</value>
+  <value column="PrintName" original="Ativo">Ativo</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016987" trl="Y">
+  <value column="Name" original="Asset Group">Grupo de Ativo</value>
+  <value column="PrintName" original="Grupo de Ativos">Grupo de Ativos</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2016992" trl="Y">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Setor">Setor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017040" trl="Y">
+  <value column="Name" original="Serial No">Núm. Série</value>
+  <value column="PrintName" original="Nº Serial">Nº Serial</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017046" trl="Y">
+  <value column="Name" original="User/Contact">Usuário/Contato</value>
+  <value column="PrintName" original="Usuário/Contato">Usuário/Contato</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017203" trl="N">
+  <value column="Name" original="Attribute Set Instance">Instância de Atributos</value>
+  <value column="PrintName" original="Attribute Set Instance">Instância do Conjunto de Atributos</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017208" trl="N">
+  <value column="Name" original="Delivered Quantity">Quantidade Entregue</value>
+  <value column="PrintName" original="Delivered Qty">Qde Entregue</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017209" trl="N">
+  <value column="Name" original="Document Status">Estado do Documento</value>
+  <value column="PrintName" original="Doc Status">Estado do Documento</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017211" trl="N">
+  <value column="Name" original="Order">Pedido</value>
+  <value column="PrintName" original="Order">Pedido</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017212" trl="N">
+  <value column="Name" original="Ordered Quantity">Quantidade Requisitada</value>
+  <value column="PrintName" original="Ordered Qty">Qde Requisitada</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017216" trl="N">
+  <value column="Name" original="qtystock">qtystock</value>
+  <value column="PrintName" original="qtystock">qtystock</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017218" trl="N">
+  <value column="Name" original="Requisition">Requisição</value>
+  <value column="PrintName" original="Requisition">Requisição</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017220" trl="Y">
+  <value column="Name" original="Sales Region">Região de Vendas</value>
+  <value column="PrintName" original="Sede">Sede</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017475" trl="Y">
+  <value column="Name" original="Business Partner Group">Grupo de Parceiros</value>
+  <value column="PrintName" original="Conta">Conta</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017477" trl="Y">
+  <value column="Name" original="cpd">CPD</value>
+  <value column="PrintName" original="CPD">CPD</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017479" trl="N">
+  <value column="Name" original="lcr_daf">Daf</value>
+  <value column="PrintName" original="Daf">Daf</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017480" trl="N">
+  <value column="Name" original="lcr_dafamtnf">Valor Daf</value>
+  <value column="PrintName" original="Valor Daf">Valor Daf</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017481" trl="N">
+  <value column="Name" original="lcr_dafdate">Data Daf</value>
+  <value column="PrintName" original="Data Daf">Data Daf</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017483" trl="Y">
+  <value column="Name" original="lcr_ProjectTypeAmt">lcr_ProjectTypeAmt</value>
+  <value column="PrintName" original="Tipo Verba">Tipo Verba</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017485" trl="Y">
+  <value column="Name" original="Project">Projeto</value>
+  <value column="PrintName" original="DAS">DAS</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017504" trl="Y">
+  <value column="Name" original="R_Status">Estado</value>
+  <value column="PrintName" original="">Estado da Solicitação</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017540" trl="N">
+  <value column="Name" original="Created">Criado</value>
+  <value column="PrintName" original="Created">Data do Pedido</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017541" trl="N">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Document No">Núm. Doc.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017547" trl="N">
+  <value column="Name" original="OpenDocQty">Qtde documentos em aberto</value>
+  <value column="PrintName" original="OpenDocQty">Qtde Doc.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017588" trl="Y">
+  <value column="Name" original="R_Request_ID">Solicitação</value>
+  <value column="PrintName" original="Solicitação">Solicitação</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017589" trl="N">
+  <value column="Name" original="Created">Criado</value>
+  <value column="PrintName" original="Dt Solic.">Criado</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017590" trl="N">
+  <value column="Name" original="R_Status_ID">Estado</value>
+  <value column="PrintName" original="Estado Sol.">Estado</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017591" trl="N">
+  <value column="Name" original="setor">setor</value>
+  <value column="PrintName" original="Setor">setor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017592" trl="N">
+  <value column="Name" original="IsRealized">Realizado</value>
+  <value column="PrintName" original="Resolvido">Realizado</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017638" trl="N">
+  <value column="Name" original="Receita">Nº da Receita</value>
+  <value column="PrintName" original="Receita">Nº da Receita</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017777" trl="Y">
+  <value column="Name" original="Business Partner ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Business Partner ">Parc.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017779" trl="Y">
+  <value column="Name" original="Created By">Criado por</value>
+  <value column="PrintName" original="Created By">Solicit.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017780" trl="Y">
+  <value column="Name" original="Date Ordered">Data do Pedido</value>
+  <value column="PrintName" original="Date Ordered">Data do Pedido</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017781" trl="N">
+  <value column="Name" original="DateRequisition">Data da Requisição</value>
+  <value column="PrintName" original="DateRequisition">Data da Requisição</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017782" trl="Y">
+  <value column="Name" original="daysinstate">daysinstate</value>
+  <value column="PrintName" original="daysinstate">Dias Est.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017783" trl="Y">
+  <value column="Name" original="Delivered Quantity">Quantidade Entregue</value>
+  <value column="PrintName" original="Delivered Qty">Qde Env.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017784" trl="N">
+  <value column="Name" original="Document Date">Data do Documento</value>
+  <value column="PrintName" original="Doc date">Data do Documento</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017785" trl="N">
+  <value column="Name" original="Movement Date">Data da Movimentação</value>
+  <value column="PrintName" original="Movement Date">Data Mov.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017786" trl="Y">
+  <value column="Name" original="On Hand Quantity">Quantidade Em Mãos</value>
+  <value column="PrintName" original="On Hand Qty">Qde Estoq.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017787" trl="Y">
+  <value column="Name" original="Order">Pedido</value>
+  <value column="PrintName" original="Order">Nº Ped/Dt</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017788" trl="Y">
+  <value column="Name" original="Ordered Quantity">Quantidade Requisitada</value>
+  <value column="PrintName" original="Ordered Qty">Qde Req.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017791" trl="Y">
+  <value column="Name" original="qtdpending">qtdpending</value>
+  <value column="PrintName" original="qtdpending">Qtd à Env.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017792" trl="Y">
+  <value column="Name" original="Requisition">Requisição</value>
+  <value column="PrintName" original="Requisition">N°Req C/Dt</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017793" trl="Y">
+  <value column="Name" original="Requisition_ID">Requisição</value>
+  <value column="PrintName" original="Requisition_ID">N°Req/Dt</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017795" trl="Y">
+  <value column="Name" original="Sales Region">Região de Vendas</value>
+  <value column="PrintName" original="Sales Region">Sede</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017796" trl="Y">
+  <value column="Name" original="Shipment/Receipt">Remessa/Recebimento</value>
+  <value column="PrintName" original="Shipment/Receipt">N°Exp/Dt</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017797" trl="Y">
+  <value column="Name" original="Status">Estado</value>
+  <value column="PrintName" original="Status">Est Com</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017827" trl="Y">
+  <value column="Name" original="lcr_statusrequisition">Estado da Requisição</value>
+  <value column="PrintName" original="lcr_statusrequisition">Est Ven</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017828" trl="Y">
+  <value column="Name" original="lcr_NextVal">Número</value>
+  <value column="PrintName" original="lcr_NextVal">N° Controle</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017911" trl="N">
+  <value column="Name" original="competence_name">competence_name</value>
+  <value column="PrintName" original="competence_name">Compet.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017914" trl="Y">
+  <value column="Name" original="Product">Produto</value>
+  <value column="PrintName" original="Product">Descrição</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017916" trl="N">
+  <value column="Name" original="product_value">product_value</value>
+  <value column="PrintName" original="product_value">Código</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017917" trl="Y">
+  <value column="Name" original="Quantity">Quantidade</value>
+  <value column="PrintName" original="Qty">Qtde</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2017918" trl="Y">
+  <value column="Name" original="unid_name">unid_name</value>
+  <value column="PrintName" original="unid_name">Unid.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018017" trl="N">
+  <value column="Name" original="On Hand Quantity">Quantidade Em Mãos</value>
+  <value column="PrintName" original="Estoq.">Estoq.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018257" trl="Y">
+  <value column="Name" original="lcr_dafcode">Código Daf</value>
+  <value column="PrintName" original="DAF Code">C. DAF</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018258" trl="N">
+  <value column="Name" original="Business Partner Group">Grupo de Parceiros</value>
+  <value column="PrintName" original="BPartner Group">Conta</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018260" trl="N">
+  <value column="Name" original="Document No">Número do Documento</value>
+  <value column="PrintName" original="Document No">DAF</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018261" trl="N">
+  <value column="Name" original="lcr_dafamtnf">Valor Daf</value>
+  <value column="PrintName" original="Valor Daf">Valor DAF</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018262" trl="N">
+  <value column="Name" original="lcr_dafcpd">CPD</value>
+  <value column="PrintName" original="lcr_dafcpd">CPD</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018263" trl="N">
+  <value column="Name" original="lcr_dafnumbernf">Número Nota Fiscal</value>
+  <value column="PrintName" original="Número Nota Fiscal">Nº Nota</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018265" trl="N">
+  <value column="Name" original="parceiro">parceiro</value>
+  <value column="PrintName" original="parceiro">Fornecedor</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018266" trl="Y">
+  <value column="Name" original="tp_verba">tp_verba</value>
+  <value column="PrintName" original="tp_verba">Tipo de Verba</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018398" trl="N">
+  <value column="Name" original="Linha receptor2">Linha receptor2</value>
+  <value column="PrintName" original="Linha receptor2">Linha de assinatura do receptor2</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018406" trl="N">
+  <value column="Name" original="Document No2">Número do Documento</value>
+  <value column="PrintName" original="n.:">Exp.n.:</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018407" trl="N">
+  <value column="Name" original="Ass. do Receptor2">Ass. do Receptor2</value>
+  <value column="PrintName" original="Ass. do Receptor2">Visto / Data</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018408" trl="N">
+  <value column="Name" original="Linha divisao2">Linha divisao2</value>
+  <value column="PrintName" original="------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------">------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018412" trl="N">
+  <value column="Name" original="Linha divisao3">Linha divisao3</value>
+  <value column="PrintName" original="----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------">----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018414" trl="N">
+  <value column="Name" original="Ass. do Receptor3">Ass. do Receptor3</value>
+  <value column="PrintName" original="Ass. do Receptor3">Visto / Data</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018415" trl="N">
+  <value column="Name" original="Linha receptor3">Linha receptor3</value>
+  <value column="PrintName" original="Linha receptor3">Linha receptor3</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018419" trl="N">
+  <value column="Name" original="Document No3">Número do Documento</value>
+  <value column="PrintName" original="n.:">Exp.n.:</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018420" trl="N">
+  <value column="Name" original="Linha divisao4">Linha divisao4</value>
+  <value column="PrintName" original="----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------">----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018421" trl="N">
+  <value column="Name" original="Linha receptor4">Linha receptor4</value>
+  <value column="PrintName" original="Linha receptor4">Linha receptor4</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018422" trl="N">
+  <value column="Name" original="Ass. do Receptor4">Ass. do Receptor4</value>
+  <value column="PrintName" original="Ass. do Receptor4">Visto / Data</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018423" trl="N">
+  <value column="Name" original="Document No4">Número do Documento</value>
+  <value column="PrintName" original="n.:">Exp.n.:</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018424" trl="N">
+  <value column="Name" original="Linha divisao0">Linha divisao0</value>
+  <value column="PrintName" original="------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------">------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018425" trl="Y">
+  <value column="Name" original="Conta">Grupo de Parceiros</value>
+  <value column="PrintName" original="Conta">Conta</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018429" trl="Y">
+  <value column="Name" original="Created By">Criado por</value>
+  <value column="PrintName" original="Dig.">Dig.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018431" trl="Y">
+  <value column="Name" original="Document Status">Estado do Documento</value>
+  <value column="PrintName" original="Doc Status">Est.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018435" trl="Y">
+  <value column="Name" original="lcr_dafdate">Data Daf</value>
+  <value column="PrintName" original="Data Daf">Data Daf</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018442" trl="N">
+  <value column="Name" original="Parceiro ">Parceiro de Negócios</value>
+  <value column="PrintName" original="Parceiro">Parceiro de Negócios</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018443" trl="Y">
+  <value column="Name" original="CPD">CPD</value>
+  <value column="PrintName" original="CPD">CPD</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018649" trl="Y">
+  <value column="Name" original="DAS">Projeto</value>
+  <value column="PrintName" original="DAS">DAS</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018650" trl="N">
+  <value column="Name" original="DAS">Projeto</value>
+  <value column="PrintName" original="DAS">Projeto</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018651" trl="Y">
+  <value column="Name" original="CPD">CPD</value>
+  <value column="PrintName" original="CPD">CPD</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018652" trl="N">
+  <value column="Name" original="Parceiro">Parceiro de Negócios</value>
+  <value column="PrintName" original="Parceiro">Parceiro de Negócios</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2018835" trl="Y">
+  <value column="Name" original="ProjectTypeAmt">vlcommittedamt</value>
+  <value column="PrintName" original="Valor Daf">Valor Daf</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2019192" trl="Y">
+  <value column="Name" original="CNPJ Recebedor">rec</value>
+  <value column="PrintName" original="CNPJ For.">CNPJ For.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2019405" trl="Y">
+  <value column="Name" original="DocStatus">Estado do Documento</value>
+  <value column="PrintName" original="Estado Doc.">Estado Doc.</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2019437" trl="Y">
+  <value column="Name" original="V. XML">lcr_isXMLValidated</value>
+  <value column="PrintName" original="V. XML">V. XML</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2019438" trl="N">
+  <value column="Name" original="Tipo DAF">Tipo do DAF</value>
+  <value column="PrintName" original="Tipo DAF">Tipo DAF</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2019521" trl="Y">
+  <value column="Name" original="lcr_lotedaf">Lote DAF</value>
+  <value column="PrintName" original="Lote">Lote</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2019934" trl="N">
+  <value column="Name" original="lcr_dafcode">Código Daf</value>
+  <value column="PrintName" original="lcr_dafcode">Código Daf</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2019935" trl="N">
+  <value column="Name" original="lcr_dafamtnf">Valor Daf</value>
+  <value column="PrintName" original="lcr_dafamtnf">Valor Daf</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+</idempiereTrl>

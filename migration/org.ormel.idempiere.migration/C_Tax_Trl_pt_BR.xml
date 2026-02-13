@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Release 6.2_2019-01-06 -Smart Suite ERP, CRM and SCM- (c) 1999-2019 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community--><!--<!DOCTYPE idempiereTrl PUBLIC "-//ComPiere, Inc.//DTD iDempiere Translation 1.0//EN" "http://www.idempiere.com/dtd/idempiereTrl.dtd">--><idempiereTrl language="pt_BR" table="C_Tax">
+ <row id="104" trl="Y">
+  <value column="Name" original="Standard">Padrão</value>
+  <value column="Description" original=""/>
+  <value column="TaxIndicator" original=""/>
+ </row>
+ <row id="105" trl="Y">
+  <value column="Name" original="CT Sales">Vendas CT</value>
+  <value column="Description" original=""/>
+  <value column="TaxIndicator" original="6%CT">6%CT</value>
+ </row>
+ <row id="106" trl="Y">
+  <value column="Name" original="GST">GST</value>
+  <value column="Description" original="Canadian Federal Sales Tax">Impostos de Vendas Federais Canadenses</value>
+  <value column="TaxIndicator" original="GST">GST</value>
+ </row>
+ <row id="107" trl="Y">
+  <value column="Name" original="PST">PST</value>
+  <value column="Description" original="Canadian Provintial Tax">Impostos Municipais Canadenses</value>
+  <value column="TaxIndicator" original="PST">PST</value>
+ </row>
+ <row id="108" trl="Y">
+  <value column="Name" original="GST/PST">GST/PST</value>
+  <value column="Description" original="Canadian Federal &amp; State Tax" xml:space="preserve"><![CDATA[Canadian Federal & State Tax]]></value>
+  <value column="TaxIndicator" original="Tax">Taxa</value>
+ </row>
+ <row id="109" trl="Y">
+  <value column="Name" original="Exempt">Isento</value>
+  <value column="Description" original="Used when Business Partners are exempt from tax">Usado quando os Parceiros de Negócios são isentos de impostos</value>
+  <value column="TaxIndicator" original=""/>
+ </row>
+ <row id="2000001" trl="Y">
+  <value column="Name" original="Taxa">Taxa</value>
+  <value column="Description" original=""/>
+  <value column="TaxIndicator" original=""/>
+ </row>
+ <row id="2000002" trl="Y">
+  <value column="Name" original="ISS">ISS</value>
+  <value column="Description" original="ISS">ISS</value>
+  <value column="TaxIndicator" original=""/>
+ </row>
+ <row id="2000003" trl="Y">
+  <value column="Name" original="INSS">INSS</value>
+  <value column="Description" original="INSS">INSS</value>
+  <value column="TaxIndicator" original=""/>
+ </row>
+ <row id="2000004" trl="Y">
+  <value column="Name" original="IR">IR</value>
+  <value column="Description" original="IR">IR</value>
+  <value column="TaxIndicator" original=""/>
+ </row>
+ <row id="2000005" trl="Y">
+  <value column="Name" original="PIS">PIS</value>
+  <value column="Description" original="PIS">PIS</value>
+  <value column="TaxIndicator" original=""/>
+ </row>
+ <row id="2000006" trl="Y">
+  <value column="Name" original="COFINS">COFINS</value>
+  <value column="Description" original="COFINS">COFINS</value>
+  <value column="TaxIndicator" original=""/>
+ </row>
+ <row id="2000007" trl="Y">
+  <value column="Name" original="CSLL">CSLL</value>
+  <value column="Description" original="CSLL">CSLL</value>
+  <value column="TaxIndicator" original=""/>
+ </row>
+</idempiereTrl>

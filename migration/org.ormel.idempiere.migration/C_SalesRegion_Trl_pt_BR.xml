@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Release 6.2_2019-01-06 -Smart Suite ERP, CRM and SCM- (c) 1999-2019 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community--><!--<!DOCTYPE idempiereTrl PUBLIC "-//ComPiere, Inc.//DTD iDempiere Translation 1.0//EN" "http://www.idempiere.com/dtd/idempiereTrl.dtd">--><idempiereTrl language="pt_BR" table="C_SalesRegion">
+ <row id="101" trl="N">
+  <value column="Name" original="East">East</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="102" trl="N">
+  <value column="Name" original="West">West</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000000" trl="Y">
+  <value column="Name" original="Padrão">Padrão</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000001" trl="Y">
+  <value column="Name" original="KMC2">KMC2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000003" trl="Y">
+  <value column="Name" original="KWS">KWS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000004" trl="Y">
+  <value column="Name" original="DIONISIO TORRES">DIONISIO TORRES</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000005" trl="Y">
+  <value column="Name" original="PARQUE ECOLOGICO">PARQUE ECOLOGICO</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000006" trl="Y">
+  <value column="Name" original="JOVITA FEITOSA">JOVITA FEITOSA</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000007" trl="Y">
+  <value column="Name" original="PRE-NUNES">PRE-NUNES</value>
+  <value column="Description" original="PRE-NUNES">PRE-NUNES</value>
+ </row>
+ <row id="2000008" trl="Y">
+  <value column="Name" original="B.STUDART">B.STUDART</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000009" trl="Y">
+  <value column="Name" original="PRE-JOV">PRE-JOV</value>
+  <value column="Description" original="PRE-JOV">PRE-JOV</value>
+ </row>
+ <row id="2000010" trl="Y">
+  <value column="Name" original="PRE-DT">PRE-DT</value>
+  <value column="Description" original="PRE-DT">PRE-DT</value>
+ </row>
+ <row id="2000011" trl="Y">
+  <value column="Name" original="PARQUELANDIA 1">PARQUELANDIA 1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000012" trl="Y">
+  <value column="Name" original="PARQUELANDIA 2">PARQUELANDIA 2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000013" trl="Y">
+  <value column="Name" original="PARQUELANDIA 3">PARQUELANDIA 3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000014" trl="Y">
+  <value column="Name" original="GRAFICA">GRAFICA</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000015" trl="Y">
+  <value column="Name" original="OFICINA">OFICINA</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000017" trl="Y">
+  <value column="Name" original="SUL 1">SUL 1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000018" trl="Y">
+  <value column="Name" original="SUL 2">SUL 2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000019" trl="Y">
+  <value column="Name" original="METALURGICA">METALURGICA</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000020" trl="Y">
+  <value column="Name" original="K- CONSTR">K- CONSTR</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000021" trl="Y">
+  <value column="Name" original="K- PAMA">K- PAMA</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000022" trl="Y">
+  <value column="Name" original="FAZENDINHA">FAZENDINHA</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000023" trl="Y">
+  <value column="Name" original="HIPICA">HIPICA</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000024" trl="Y">
+  <value column="Name" original="RESIDENCIAS">RESIDENCIAS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000025" trl="Y">
+  <value column="Name" original="BENFICA">BENFICA</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000026" trl="Y">
+  <value column="Name" original="DOM LUIS">DOM LUIS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000028" trl="Y">
+  <value column="Name" original="CALIPSO VIAGENS">CALIPSO VIAGENS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000029" trl="Y">
+  <value column="Name" original="SILVA PAULET">SILVA PAULET</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000030" trl="Y">
+  <value column="Name" original="ORAL CENTER">ORAL CENTER</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000031" trl="Y">
+  <value column="Name" original="K-TROL">K-TROL</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000032" trl="Y">
+  <value column="Name" original="LIVROS">LIVROS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000033" trl="Y">
+  <value column="Name" original="INCON">INCON</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000035" trl="Y">
+  <value column="Name" original="IPADE">IPADE</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000036" trl="Y">
+  <value column="Name" original="K-PARQ">K-PARQ</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000037" trl="Y">
+  <value column="Name" original="K-SECOL">K-SECOL</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000039" trl="Y">
+  <value column="Name" original="K-PRED">K-PRED</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000040" trl="Y">
+  <value column="Name" original="LCR TECH">LCR TECH</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000041" trl="Y">
+  <value column="Name" original="MARKETING">MARKETING</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000042" trl="Y">
+  <value column="Name" original="CTEC">CTEC</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000044" trl="Y">
+  <value column="Name" original="SOBRAL">SOBRAL</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000045" trl="Y">
+  <value column="Name" original="NPJ">NPJ</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000046" trl="Y">
+  <value column="Name" original="PRE-SUL">PRE-SUL</value>
+  <value column="Description" original="PRE-SUL">PRE-SUL</value>
+ </row>
+ <row id="2000047" trl="Y">
+  <value column="Name" original="CASA CLOVIS">CASA CLOVIS</value>
+  <value column="Description" original="CASA CLOVIS">CASA CLOVIS</value>
+ </row>
+ <row id="2000048" trl="Y">
+  <value column="Name" original="TIRADENTES">TIRADENTES</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000049" trl="Y">
+  <value column="Name" original="CURSO PERCURSO">CURSO PERCURSO</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000050" trl="Y">
+  <value column="Name" original="LOAN">LOAN</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000052" trl="Y">
+  <value column="Name" original="ESCRITORIO">ESCRITORIO</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000055" trl="Y">
+  <value column="Name" original="LCR TECH ">LCR TECH </value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000056" trl="Y">
+  <value column="Name" original="LUMEN">LUMEN</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000057" trl="Y">
+  <value column="Name" original="LIMOEIRO">LIMOEIRO</value>
+  <value column="Description" original="LIMOEIRO">LIMOEIRO</value>
+ </row>
+ <row id="2000058" trl="Y">
+  <value column="Name" original="MOSSORO">MOSSORO</value>
+  <value column="Description" original="MOSSORO">MOSSORO</value>
+ </row>
+ <row id="2000059" trl="Y">
+  <value column="Name" original="CS MIRIAM MOTA">CS MIRIAM MOTA</value>
+  <value column="Description" original="CS MIRIAM MOTA">CS MIRIAM MOTA</value>
+ </row>
+ <row id="2000060" trl="Y">
+  <value column="Name" original="JUAZEIRO">JUAZEIRO</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000061" trl="Y">
+  <value column="Name" original="NEXT LEARNING">NEXT LEARNING</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000062" trl="Y">
+  <value column="Name" original="SUL 3">SUL 3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000063" trl="Y">
+  <value column="Name" original="SUL">SUL</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000064" trl="Y">
+  <value column="Name" original="EDIFICIO EQUATORIAL">EDIFICIO EQUATORIAL</value>
+  <value column="Description" original="EDIFICIO EQUATORIAL">EDIFICIO EQUATORIAL</value>
+ </row>
+ <row id="2000065" trl="Y">
+  <value column="Name" original="AAA">AAA</value>
+  <value column="Description" original="obras adm">obras adm</value>
+ </row>
+ <row id="2000066" trl="Y">
+  <value column="Name" original="EUSEBIO">EUSEBIO</value>
+  <value column="Description" original="EUSEBIO">EUSEBIO</value>
+ </row>
+ <row id="2000067" trl="Y">
+  <value column="Name" original="KBENTO">KBENTO</value>
+  <value column="Description" original="KBENTO">KBENTO</value>
+ </row>
+ <row id="2000068" trl="Y">
+  <value column="Name" original="TERCEIROS">TERCEIROS</value>
+  <value column="Description" original="TERCEIROS">TERCEIROS</value>
+ </row>
+ <row id="2000069" trl="Y">
+  <value column="Name" original="ANTONIO SALES">ANTONIO SALES</value>
+  <value column="Description" original="ANTONIO SALES">ANTONIO SALES</value>
+ </row>
+ <row id="2000070" trl="Y">
+  <value column="Name" original="CACA E PESCA">CACA E PESCA</value>
+  <value column="Description" original="CACA E PESCA">CACA E PESCA</value>
+ </row>
+ <row id="2000071" trl="Y">
+  <value column="Name" original="MARACANAU">MARACANAU</value>
+  <value column="Description" original="MARACANAU">MARACANAU</value>
+ </row>
+</idempiereTrl>

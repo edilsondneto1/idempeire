@@ -19,6 +19,9 @@ import org.adempiere.util.ModelClassGenerator;
 import org.adempiere.util.ModelGeneratorDialog;
 import org.adempiere.util.ModelInterfaceGenerator;
 import org.compiere.Adempiere;
+import org.compiere.model.MTable;
+import org.compiere.util.DB;
+import org.compiere.util.Env;
 import org.eclipse.equinox.app.IApplication;
 import org.eclipse.equinox.app.IApplicationContext;
 
@@ -40,11 +43,25 @@ public class ModelGeneratorApplication implements IApplication {
 		String commandlineArgs[] = (String[]) args.get("application.args");
 		if (commandlineArgs.length == 4) {
 			String folder = commandlineArgs[0];
-			String packageName = commandlineArgs[1];
+			String packageName = commandlineArgs[1];			
 			String entityType = commandlineArgs[2];
 			String tableName = commandlineArgs[3];
-			ModelInterfaceGenerator.generateSource(folder, packageName, entityType, tableName);
-			ModelClassGenerator.generateSource(folder, packageName, entityType, tableName);
+				
+			String sql = "SELECT EntityType FROM AD_Table WHERE TableName = " + tableName;
+
+			String EntityType = DB.getSQLValueString(null, sql);
+								
+	
+
+			if (EntityType.contains(entityType)) {					
+				ModelInterfaceGenerator.generateSource(folder, packageName, entityType, tableName);
+				ModelClassGenerator.generateSource(folder, packageName, entityType, tableName);
+					
+			}else {			
+				GenerateWrapper.main(commandlineArgs);
+
+			
+			}
 		} else if (commandlineArgs.length != 0) {
 			System.out.println("usage: ModelGenerator folder packageName entityType tableName");
 		} else {

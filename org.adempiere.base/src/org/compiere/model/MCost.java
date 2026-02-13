@@ -702,6 +702,7 @@ public class MCost extends X_M_Cost
 			if (X_M_CostElement.COSTINGMETHOD_StandardCosting.equals(element.getCostingMethod()))
 			{
 				ce = element;
+				//deu cerrto MCostElement[2000000-Custeio Padrão,Type=M,Method=S]
 				break;
 			}
 		}
@@ -718,6 +719,8 @@ public class MCost extends X_M_Cost
 		int M_ASI_ID = 0;		//	No Attribute
 		for (MAcctSchema as : mass)
 		{
+			
+			//AcctSchema[2000000-take UN/35 Brazilian Real] deu certo
 			String cl = product.getCostingLevel(as);
 			//	Create Std Costing
 			if (MAcctSchema.COSTINGLEVEL_Client.equals(cl))

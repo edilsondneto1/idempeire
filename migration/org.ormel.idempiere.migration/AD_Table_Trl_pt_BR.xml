@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Release 6.2_2019-01-06 -Smart Suite ERP, CRM and SCM- (c) 1999-2019 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community--><!--<!DOCTYPE idempiereTrl PUBLIC "-//ComPiere, Inc.//DTD iDempiere Translation 1.0//EN" "http://www.idempiere.com/dtd/idempiereTrl.dtd">--><idempiereTrl language="pt_BR" table="AD_Table">
+ <row id="2000376" trl="Y">
+  <value column="Name" original="lcr_HistoricalHorse">lcr_HistoricalHorse</value>
+ </row>
+ <row id="2000381" trl="Y">
+  <value column="Name" original="lcr_HorseService">lcr_HorseService</value>
+ </row>
+ <row id="2000917" trl="N">
+  <value column="Name" original="lcr_ProjectAmtHistory">lcr_ProjectAmtHistory</value>
+ </row>
+ <row id="2001309" trl="N">
+  <value column="Name" original="lcr_ExtraCreditDebit">Crédito e Debito de Horas</value>
+ </row>
+</idempiereTrl>

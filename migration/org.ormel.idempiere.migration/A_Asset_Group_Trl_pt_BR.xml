@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Release 6.2_2019-01-06 -Smart Suite ERP, CRM and SCM- (c) 1999-2019 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community--><!--<!DOCTYPE idempiereTrl PUBLIC "-//ComPiere, Inc.//DTD iDempiere Translation 1.0//EN" "http://www.idempiere.com/dtd/idempiereTrl.dtd">--><idempiereTrl language="pt_BR" table="A_Asset_Group">
+ <row id="100" trl="N">
+  <value column="Name" original="Documentation">Documentation</value>
+  <value column="Description" original="Download Documentation">Download Documentation</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50000" trl="N">
+  <value column="Name" original="Buildings">Buildings</value>
+  <value column="Description" original="Buildings">Buildings</value>
+  <value column="Help" original="All Buildings">All Buildings</value>
+ </row>
+ <row id="50001" trl="N">
+  <value column="Name" original="Software">Software</value>
+  <value column="Description" original="Software">Software</value>
+  <value column="Help" original="Software">Software</value>
+ </row>
+ <row id="50002" trl="N">
+  <value column="Name" original="Documentation">Documentation</value>
+  <value column="Description" original="Download Documentation">Download Documentation</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50003" trl="N">
+  <value column="Name" original="Data Processing Equipment">Data Processing Equipment</value>
+  <value column="Description" original="Data Processing Equipment">Data Processing Equipment</value>
+  <value column="Help" original="Group defines Data Processing Equipment">Group defines Data Processing Equipment</value>
+ </row>
+ <row id="50004" trl="N">
+  <value column="Name" original="Furniture">Furniture</value>
+  <value column="Description" original="Furniture">Furniture</value>
+  <value column="Help" original="Office furniture including office and shop">Office furniture including office and shop</value>
+ </row>
+ <row id="50005" trl="N">
+  <value column="Name" original="Fixtures">Fixtures</value>
+  <value column="Description" original="Fixtures">Fixtures</value>
+  <value column="Help" original="Fixtures including tools &amp; dies" xml:space="preserve"><![CDATA[Fixtures including tools & dies]]></value>
+ </row>
+ <row id="50006" trl="N">
+  <value column="Name" original="Vehicles">Vehicles</value>
+  <value column="Description" original="Trucks Cars Vans Forklifts">Trucks Cars Vans Forklifts</value>
+  <value column="Help" original="All vehicles">All vehicles</value>
+ </row>
+ <row id="50007" trl="N">
+  <value column="Name" original="Equipment">Equipment</value>
+  <value column="Description" original="Equipment">Equipment</value>
+  <value column="Help" original="Light equipment including  test equipment and computers">Light equipment including  test equipment and computers</value>
+ </row>
+ <row id="2000001" trl="Y">
+  <value column="Name" original="AR CONDICIONADO">AR CONDICIONADO</value>
+  <value column="Description" original="AR CONDICIONADO">AR CONDICIONADO</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="2000002" trl="Y">
+  <value column="Name" original="INFORMATICA">INFORMATICA</value>
+  <value column="Description" original="INFORMATICA">INFORMATICA</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="2000005" trl="Y">
+  <value column="Name" original="REDES">REDES</value>
+  <value column="Description" original="REDES">REDES</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="2000006" trl="Y">
+  <value column="Name" original="SERVIDORES">SERVIDORES</value>
+  <value column="Description" original="SERVIDORES">SERVIDORES</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="2000007" trl="Y">
+  <value column="Name" original="SOM / ILUMINACAO">SOM / ILUMINACAO</value>
+  <value column="Description" original="SOM / ILUMINACAO">SOM / ILUMINACAO</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="2000008" trl="Y">
+  <value column="Name" original="BOMBAS HIDRAULICAS">BOMBAS HIDRAULICAS</value>
+  <value column="Description" original="BOMBAS HIDRAULICAS">BOMBAS HIDRAULICAS</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="2000009" trl="Y">
+  <value column="Name" original="MOVEIS">MOVEIS</value>
+  <value column="Description" original="MOVEIS">MOVEIS</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="2000010" trl="Y">
+  <value column="Name" original="CONSTRUTIVO">CONSTRUTIVO</value>
+  <value column="Description" original="CONSTRUTIVO">CONSTRUTIVO</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="2000011" trl="Y">
+  <value column="Name" original="LABORATORIO QUI/FISI">LABORATORIO QUI/FISI</value>
+  <value column="Description" original="LABORATORIO QUI/FISI">LABORATORIO QUI/FISI</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="2000012" trl="Y">
+  <value column="Name" original="UTENSILIO DOMESTICO">UTENSILIO DOMESTICO</value>
+  <value column="Description" original="UTENSILIO DOMESTICO">UTENSILIO DOMESTICO</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="2000013" trl="Y">
+  <value column="Name" original="EQUIPAMENTOS INFRAESTRUTURA">EQUIPAMENTOS INFRAESTRUTURA</value>
+  <value column="Description" original="EQUIPAMENTOS INFRAESTRUTURA">EQUIPAMENTOS INFRAESTRUTURA</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="2000014" trl="Y">
+  <value column="Name" original="VEICULOS">VEICULOS</value>
+  <value column="Description" original="VEICULOS">VEICULOS</value>
+  <value column="Help" original=""/>
+ </row>
+</idempiereTrl>

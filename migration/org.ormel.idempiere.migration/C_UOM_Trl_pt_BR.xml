@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Release 6.2_2019-01-06 -Smart Suite ERP, CRM and SCM- (c) 1999-2019 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community--><!--<!DOCTYPE idempiereTrl PUBLIC "-//ComPiere, Inc.//DTD iDempiere Translation 1.0//EN" "http://www.idempiere.com/dtd/idempiereTrl.dtd">--><idempiereTrl language="pt_BR" table="C_UOM">
+ <row id="100" trl="Y">
+  <value column="Name" original="Unidade">Unidade</value>
+  <value column="Description" original="Unidade">Unidade</value>
+  <value column="UOMSymbol" original="UND">UN</value>
+ </row>
+ <row id="101" trl="Y">
+  <value column="Name" original="Hour">Hora</value>
+  <value column="Description" original=""/>
+  <value column="UOMSymbol" original="HR">h  </value>
+ </row>
+ <row id="102" trl="Y">
+  <value column="Name" original="Day">Dia</value>
+  <value column="Description" original=""/>
+  <value column="UOMSymbol" original="DA">d  </value>
+ </row>
+ <row id="103" trl="Y">
+  <value column="Name" original="Minutes">Minutos</value>
+  <value column="Description" original="(lowest unit for resorce assigments)">(menor unidade para designação de recursos)</value>
+  <value column="UOMSymbol" original="MJ">m</value>
+ </row>
+ <row id="104" trl="Y">
+  <value column="Name" original="Work Day">Dia de Trabalho</value>
+  <value column="Description" original="8 hour">8 horas</value>
+  <value column="UOMSymbol" original="WD">D  </value>
+ </row>
+ <row id="105" trl="Y">
+  <value column="Name" original="Week">Semana</value>
+  <value column="Description" original=""/>
+  <value column="UOMSymbol" original="WK">s  </value>
+ </row>
+ <row id="106" trl="Y">
+  <value column="Name" original="Month">Mês</value>
+  <value column="Description" original="30 days">30 dias</value>
+  <value column="UOMSymbol" original="MO">m</value>
+ </row>
+ <row id="107" trl="Y">
+  <value column="Name" original="Working Month">Mês de Trabalho</value>
+  <value column="Description" original="20 days">20 dias</value>
+  <value column="UOMSymbol" original="WM">M  </value>
+ </row>
+ <row id="108" trl="Y">
+  <value column="Name" original="Year">Ano</value>
+  <value column="Description" original=""/>
+  <value column="UOMSymbol" original="YR">a  </value>
+ </row>
+ <row id="109" trl="Y">
+  <value column="Name" original="6-Pack">1/2 Dúzia</value>
+  <value column="Description" original=""/>
+  <value column="UOMSymbol" original="6PK">6pç</value>
+ </row>
+ <row id="50000" trl="Y">
+  <value column="Name" original="Mililiter">Mililitro</value>
+  <value column="Description" original=""/>
+  <value column="UOMSymbol" original="LM">ml</value>
+ </row>
+ <row id="50001" trl="Y">
+  <value column="Name" original="kilogram">quilograma</value>
+  <value column="Description" original=""/>
+  <value column="UOMSymbol" original="GK">Kg</value>
+ </row>
+ <row id="50002" trl="Y">
+  <value column="Name" original="milligram">miligrama</value>
+  <value column="Description" original=""/>
+  <value column="UOMSymbol" original="mg">mg</value>
+ </row>
+ <row id="50003" trl="Y">
+  <value column="Name" original="litre">litro</value>
+  <value column="Description" original=""/>
+  <value column="UOMSymbol" original="OZ">L</value>
+ </row>
+ <row id="2000001" trl="Y">
+  <value column="Name" original="Centimetro">Centimetro</value>
+  <value column="Description" original="Centimetro">Centimetro</value>
+  <value column="UOMSymbol" original="CM">CM</value>
+ </row>
+ <row id="2000002" trl="Y">
+  <value column="Name" original="Metro">Metro</value>
+  <value column="Description" original="Metro">Metro</value>
+  <value column="UOMSymbol" original="M">M</value>
+ </row>
+ <row id="2000003" trl="Y">
+  <value column="Name" original="GALAO">GALAO</value>
+  <value column="Description" original="3,2 OU 3,6 LITROS">3,2 OU 3,6 LITROS</value>
+  <value column="UOMSymbol" original="GL">GL</value>
+ </row>
+ <row id="2000004" trl="Y">
+  <value column="Name" original="BOMBONA">BOMBONA</value>
+  <value column="Description" original="5 LITROS">5 LITROS</value>
+  <value column="UOMSymbol" original="BB">BB</value>
+ </row>
+ <row id="2000005" trl="Y">
+  <value column="Name" original="QUILOGRAMA">QUILOGRAMA</value>
+  <value column="Description" original="1.000 GRAMAS">1.000 GRAMAS</value>
+  <value column="UOMSymbol" original="KG">KG</value>
+ </row>
+ <row id="2000006" trl="Y">
+  <value column="Name" original="VARA">VARA</value>
+  <value column="Description" original="3 OU 6 METROS">3 OU 6 METROS</value>
+  <value column="UOMSymbol" original="VR">VR</value>
+ </row>
+ <row id="2000007" trl="Y">
+  <value column="Name" original="BARRA">BARRA</value>
+  <value column="Description" original="COMPORTADO EM BASTAO">COMPORTADO EM BASTAO</value>
+  <value column="UOMSymbol" original="BR">BR</value>
+ </row>
+ <row id="2000008" trl="Y">
+  <value column="Name" original="LITRO">LITRO</value>
+  <value column="Description" original="1.000 MILILITROS">1.000 MILILITROS</value>
+  <value column="UOMSymbol" original="L">L</value>
+ </row>
+ <row id="2000009" trl="Y">
+  <value column="Name" original="PACOTE">PACOTE</value>
+  <value column="Description" original="COMPORTADO EM EMBALAGEM">COMPORTADO EM EMBALAGEM</value>
+  <value column="UOMSymbol" original="PCT">PCT</value>
+ </row>
+ <row id="2000010" trl="Y">
+  <value column="Name" original="FARDO">FARDO</value>
+  <value column="Description" original="COMPORTADO EM CONJUNTO">COMPORTADO EM CONJUNTO</value>
+  <value column="UOMSymbol" original="FD">FD</value>
+ </row>
+ <row id="2000011" trl="Y">
+  <value column="Name" original="LATA">LATA</value>
+  <value column="Description" original="18 LITROS">18 LITROS</value>
+  <value column="UOMSymbol" original="LAT">LAT</value>
+ </row>
+ <row id="2000012" trl="Y">
+  <value column="Name" original="ROLO">ROLO</value>
+  <value column="Description" original="COMPORTADO CILINDRICAMENTE">COMPORTADO CILINDRICAMENTE</value>
+  <value column="UOMSymbol" original="RL">RL</value>
+ </row>
+ <row id="2000013" trl="Y">
+  <value column="Name" original="PECA">PECA</value>
+  <value column="Description" original="COMPORTADO EM PARTES">COMPORTADO EM PARTES</value>
+  <value column="UOMSymbol" original="PC">PC</value>
+ </row>
+ <row id="2000014" trl="Y">
+  <value column="Name" original="CAIXA">CAIXA</value>
+  <value column="Description" original="COMPORTADO EM EMBALAGEM DE PAPELAO">COMPORTADO EM EMBALAGEM DE PAPELAO</value>
+  <value column="UOMSymbol" original="CX">CX</value>
+ </row>
+ <row id="2000015" trl="Y">
+  <value column="Name" original="RESMA">RESMA</value>
+  <value column="Description" original="COMPORTADO CONJUNTO DE FOLHAS">COMPORTADO CONJUNTO DE FOLHAS</value>
+  <value column="UOMSymbol" original="RM">RM</value>
+ </row>
+ <row id="2000016" trl="Y">
+  <value column="Name" original="FOLHA">FOLHA</value>
+  <value column="Description" original="COMPORTADO EM LAMINA">COMPORTADO EM LAMINA</value>
+  <value column="UOMSymbol" original="FL">FL</value>
+ </row>
+ <row id="2000017" trl="Y">
+  <value column="Name" original="PAR">PAR</value>
+  <value column="Description" original="COMPORTADO EM DUPLA">COMPORTADO EM DUPLA</value>
+  <value column="UOMSymbol" original="PAR">PAR</value>
+ </row>
+ <row id="2000018" trl="Y">
+  <value column="Name" original="ENVELOPE">ENVELOPE</value>
+  <value column="Description" original="COMPORTADO EM EMBALAGEM AGRUPADA">COMPORTADO EM EMBALAGEM AGRUPADA</value>
+  <value column="UOMSymbol" original="ENV">ENV</value>
+ </row>
+ <row id="2000019" trl="Y">
+  <value column="Name" original="KIT">KIT</value>
+  <value column="Description" original="COMPORTADO EM JOGO">COMPORTADO EM JOGO</value>
+  <value column="UOMSymbol" original="KIT">KIT</value>
+ </row>
+ <row id="2000020" trl="Y">
+  <value column="Name" original="BLOCO">BLOCO</value>
+  <value column="Description" original="COMPORTADO VARIAS FOLHAS E VIAS">COMPORTADO VARIAS FOLHAS E VIAS</value>
+  <value column="UOMSymbol" original="BL">BL</value>
+ </row>
+ <row id="2000021" trl="Y">
+  <value column="Name" original="FRASCO">FRASCO</value>
+  <value column="Description" original="COMPORTADO EMBALAGEM PEQUENA">COMPORTADO EMBALAGEM PEQUENA</value>
+  <value column="UOMSymbol" original="FR">FR</value>
+ </row>
+ <row id="2000022" trl="Y">
+  <value column="Name" original="BISNAGA">BISNAGA</value>
+  <value column="Description" original="COMPORTADO EM EMBALAGEM ESPREMIVEL">COMPORTADO EM EMBALAGEM ESPREMIVEL</value>
+  <value column="UOMSymbol" original="BN">BN</value>
+ </row>
+ <row id="2000023" trl="Y">
+  <value column="Name" original="GRAMA">GRAMA</value>
+  <value column="Description" original=""/>
+  <value column="UOMSymbol" original="G">G</value>
+ </row>
+ <row id="2000024" trl="Y">
+  <value column="Name" original="CENTO">CENTO</value>
+  <value column="Description" original=""/>
+  <value column="UOMSymbol" original="CENT">CENT</value>
+ </row>
+ <row id="2000025" trl="Y">
+  <value column="Name" original="BALAO">BALAO</value>
+  <value column="Description" original=""/>
+  <value column="UOMSymbol" original="BAL">BAL</value>
+ </row>
+ <row id="2000029" trl="Y">
+  <value column="Name" original="SERVICO">SERVICO</value>
+  <value column="Description" original="SERVIÇOS">SERVIÇOS</value>
+  <value column="UOMSymbol" original="S">S</value>
+ </row>
+ <row id="2000030" trl="Y">
+  <value column="Name" original="MILILITRO">MILILITRO</value>
+  <value column="Description" original="MILILITRO">MILILITRO</value>
+  <value column="UOMSymbol" original="ML">ML</value>
+ </row>
+ <row id="2000033" trl="Y">
+  <value column="Name" original="DISPLAY">DISPLAY</value>
+  <value column="Description" original="COMPORTADO EM EMBALAGEM">COMPORTADO EM EMBALAGEM</value>
+  <value column="UOMSymbol" original="DIS">DIS</value>
+ </row>
+ <row id="2000034" trl="Y">
+  <value column="Name" original="BANDEJA">BANDEJA</value>
+  <value column="Description" original="COMPORTADO EM EMBALAGEM">COMPORTADO EM EMBALAGEM</value>
+  <value column="UOMSymbol" original="BDJ">BDJ</value>
+ </row>
+ <row id="2000035" trl="Y">
+  <value column="Name" original="M2">M2</value>
+  <value column="Description" original="Metro Quadrado">Metro Quadrado</value>
+  <value column="UOMSymbol" original="M2">M2</value>
+ </row>
+ <row id="2000036" trl="Y">
+  <value column="Name" original="QUILOWATT">QUILOWATT</value>
+  <value column="Description" original=""/>
+  <value column="UOMSymbol" original="KW">KW</value>
+ </row>
+ <row id="2000037" trl="Y">
+  <value column="Name" original="M3">M3</value>
+  <value column="Description" original="Metro Cubico">Metro Cubico</value>
+  <value column="UOMSymbol" original="M3">M3</value>
+ </row>
+ <row id="2000038" trl="Y">
+  <value column="Name" original="H">H</value>
+  <value column="Description" original="H">H</value>
+  <value column="UOMSymbol" original="H">H</value>
+ </row>
+ <row id="2000039" trl="Y">
+  <value column="Name" original="T">T</value>
+  <value column="Description" original="T">T</value>
+  <value column="UOMSymbol" original="T">T</value>
+ </row>
+ <row id="2000040" trl="Y">
+  <value column="Name" original="TxKM">TxKM</value>
+  <value column="Description" original="TxKM">TxKM</value>
+  <value column="UOMSymbol" original="TxKM">TxKM</value>
+ </row>
+ <row id="2000041" trl="Y">
+  <value column="Name" original="CJ">CJ</value>
+  <value column="Description" original="CJ">CJ</value>
+  <value column="UOMSymbol" original="CJ">CJ</value>
+ </row>
+ <row id="2000042" trl="Y">
+  <value column="Name" original="IMOVEL">IMOVEL</value>
+  <value column="Description" original="IMOVEL">IMOVEL</value>
+  <value column="UOMSymbol" original="IMOVEL">IMOVEL</value>
+ </row>
+ <row id="2000043" trl="Y">
+  <value column="Name" original="DIA">DIA</value>
+  <value column="Description" original="DIA">DIA</value>
+  <value column="UOMSymbol" original="DIA">DIA</value>
+ </row>
+ <row id="2000044" trl="Y">
+  <value column="Name" original="JG">JG</value>
+  <value column="Description" original="JG">JG</value>
+  <value column="UOMSymbol" original="JG">JG</value>
+ </row>
+ <row id="2000045" trl="Y">
+  <value column="Name" original="KWH">KWH</value>
+  <value column="Description" original="KWH">KWH</value>
+  <value column="UOMSymbol" original="KWH">KWH</value>
+ </row>
+ <row id="2000046" trl="Y">
+  <value column="Name" original="CICLO">CICLO</value>
+  <value column="Description" original="CICLO">CICLO</value>
+  <value column="UOMSymbol" original="CICLO">CICLO</value>
+ </row>
+ <row id="2000047" trl="Y">
+  <value column="Name" original="UT">UT</value>
+  <value column="Description" original="UT">UT</value>
+  <value column="UOMSymbol" original="UT">UT</value>
+ </row>
+ <row id="2000048" trl="Y">
+  <value column="Name" original="KM">KM</value>
+  <value column="Description" original="KM">KM</value>
+  <value column="UOMSymbol" original="KM">KM</value>
+ </row>
+ <row id="2000049" trl="Y">
+  <value column="Name" original="HA">HA</value>
+  <value column="Description" original="HA">HA</value>
+  <value column="UOMSymbol" original="HA">HA</value>
+ </row>
+ <row id="2000050" trl="Y">
+  <value column="Name" original="M2xARF">M2xARF</value>
+  <value column="Description" original="M2xARF">M2xARF</value>
+  <value column="UOMSymbol" original="M2xARF">M2xARF</value>
+ </row>
+ <row id="2000051" trl="Y">
+  <value column="Name" original="PT">PT</value>
+  <value column="Description" original="PT">PT</value>
+  <value column="UOMSymbol" original="PT">PT</value>
+ </row>
+ <row id="2000052" trl="Y">
+  <value column="Name" original="MES">MES</value>
+  <value column="Description" original="MES">MES</value>
+  <value column="UOMSymbol" original="MES">MES</value>
+ </row>
+ <row id="2000053" trl="Y">
+  <value column="Name" original="DM3">DM3</value>
+  <value column="Description" original="DM3">DM3</value>
+  <value column="UOMSymbol" original="DM3">DM3</value>
+ </row>
+ <row id="2000054" trl="Y">
+  <value column="Name" original="TR">TR</value>
+  <value column="Description" original="TR">TR</value>
+  <value column="UOMSymbol" original="TR">TR</value>
+ </row>
+ <row id="2000055" trl="Y">
+  <value column="Name" original="QUADRA">QUADRA</value>
+  <value column="Description" original="QUADRA">QUADRA</value>
+  <value column="UOMSymbol" original="QUADRA">QUADRA</value>
+ </row>
+ <row id="2000056" trl="Y">
+  <value column="Name" original="UD">UD</value>
+  <value column="Description" original="UD">UD</value>
+  <value column="UOMSymbol" original="UD">UD</value>
+ </row>
+ <row id="2000057" trl="Y">
+  <value column="Name" original="BAN">BAN</value>
+  <value column="Description" original="BAN">BAN</value>
+  <value column="UOMSymbol" original="BAN">BAN</value>
+ </row>
+ <row id="2000058" trl="Y">
+  <value column="Name" original="M/L">M/L</value>
+  <value column="Description" original="M/L">M/L</value>
+  <value column="UOMSymbol" original="M/L">M/L</value>
+ </row>
+ <row id="2000059" trl="Y">
+  <value column="Name" original="PTxDIA">PTxDIA</value>
+  <value column="Description" original="PTxDIA">PTxDIA</value>
+  <value column="UOMSymbol" original="PTxDIA">PTxDIA</value>
+ </row>
+ <row id="2000060" trl="Y">
+  <value column="Name" original="M3xKM">M3xKM</value>
+  <value column="Description" original="M3xKM">M3xKM</value>
+  <value column="UOMSymbol" original="M3xKM">M3xKM</value>
+ </row>
+ <row id="2000061" trl="Y">
+  <value column="Name" original="AMV">AMV</value>
+  <value column="Description" original="AMV">AMV</value>
+  <value column="UOMSymbol" original="AMV">AMV</value>
+ </row>
+ <row id="2000062" trl="Y">
+  <value column="Name" original="M3xMES">M3xMES</value>
+  <value column="Description" original="M3xMES">M3xMES</value>
+  <value column="UOMSymbol" original="M3xMES">M3xMES</value>
+ </row>
+ <row id="2000063" trl="Y">
+  <value column="Name" original="VB">VB</value>
+  <value column="Description" original="VB">VB</value>
+  <value column="UOMSymbol" original="VB">VB</value>
+ </row>
+ <row id="2000078" trl="Y">
+  <value column="Name" original="10M">10M</value>
+  <value column="Description" original="10M">10M</value>
+  <value column="UOMSymbol" original="10M">10M</value>
+ </row>
+ <row id="2000079" trl="Y">
+  <value column="Name" original="18L">18L</value>
+  <value column="Description" original="18L">18L</value>
+  <value column="UOMSymbol" original="18L">18L</value>
+ </row>
+ <row id="2000080" trl="Y">
+  <value column="Name" original="200KG">200KG</value>
+  <value column="Description" original="200KG">200KG</value>
+  <value column="UOMSymbol" original="200KG">200KG</value>
+ </row>
+ <row id="2000081" trl="Y">
+  <value column="Name" original="300ML">300ML</value>
+  <value column="Description" original="300ML">300ML</value>
+  <value column="UOMSymbol" original="300ML">300ML</value>
+ </row>
+ <row id="2000082" trl="Y">
+  <value column="Name" original="310ML">310ML</value>
+  <value column="Description" original="310ML">310ML</value>
+  <value column="UOMSymbol" original="310ML">310ML</value>
+ </row>
+ <row id="2000083" trl="Y">
+  <value column="Name" original="50KG">50KG</value>
+  <value column="Description" original="50KG">50KG</value>
+  <value column="UOMSymbol" original="50KG">50KG</value>
+ </row>
+ <row id="2000084" trl="Y">
+  <value column="Name" original="6KG">6KG</value>
+  <value column="Description" original="6KG">6KG</value>
+  <value column="UOMSymbol" original="6KG">6KG</value>
+ </row>
+ <row id="2000085" trl="Y">
+  <value column="Name" original="KG/MES">KG/MES</value>
+  <value column="Description" original="KG/MES">KG/MES</value>
+  <value column="UOMSymbol" original="KG/MES">KG/MES</value>
+ </row>
+ <row id="2000086" trl="Y">
+  <value column="Name" original="KW/H">KW/H</value>
+  <value column="Description" original="KW/H">KW/H</value>
+  <value column="UOMSymbol" original="KW/H">KW/H</value>
+ </row>
+ <row id="2000087" trl="Y">
+  <value column="Name" original="M/MES">M/MES</value>
+  <value column="Description" original="M/MES">M/MES</value>
+  <value column="UOMSymbol" original="M/MES">M/MES</value>
+ </row>
+ <row id="2000088" trl="Y">
+  <value column="Name" original="M2/MES">M2/MES</value>
+  <value column="Description" original="M2/MES">M2/MES</value>
+  <value column="UOMSymbol" original="M2/MES">M2/MES</value>
+ </row>
+ <row id="2000089" trl="Y">
+  <value column="Name" original="MIL">MIL</value>
+  <value column="Description" original="MIL">MIL</value>
+  <value column="UOMSymbol" original="MIL">MIL</value>
+ </row>
+ <row id="2000090" trl="Y">
+  <value column="Name" original="SC25KG">SC25KG</value>
+  <value column="Description" original="SC25KG">SC25KG</value>
+  <value column="UOMSymbol" original="SC25KG">SC25KG</value>
+ </row>
+ <row id="2000091" trl="Y">
+  <value column="Name" original="SC50KG">SC50KG</value>
+  <value column="Description" original="SC50KG">SC50KG</value>
+  <value column="UOMSymbol" original="SC50KG">SC50KG</value>
+ </row>
+ <row id="2000092" trl="Y">
+  <value column="Name" original="CHP">CHP</value>
+  <value column="Description" original="CHP">CHP</value>
+  <value column="UOMSymbol" original="CHP">CHP</value>
+ </row>
+ <row id="2000093" trl="Y">
+  <value column="Name" original="CHP-N">CHP-N</value>
+  <value column="Description" original="CHP-N">CHP-N</value>
+  <value column="UOMSymbol" original="CHP-N">CHP-N</value>
+ </row>
+ <row id="2000094" trl="Y">
+  <value column="Name" original="CHI">CHI</value>
+  <value column="Description" original="CHI">CHI</value>
+  <value column="UOMSymbol" original="CHI">CHI</value>
+ </row>
+ <row id="2000095" trl="Y">
+  <value column="Name" original="CHI-N">CHI-N</value>
+  <value column="Description" original="CHI-N">CHI-N</value>
+  <value column="UOMSymbol" original="CHI-N">CHI-N</value>
+ </row>
+ <row id="2000096" trl="Y">
+  <value column="Name" original="T/KM">T/KM</value>
+  <value column="Description" original="T/KM">T/KM</value>
+  <value column="UOMSymbol" original="T/KM">T/KM</value>
+ </row>
+ <row id="2000097" trl="Y">
+  <value column="Name" original="UND">UND</value>
+  <value column="Description" original="UND">UND</value>
+  <value column="UOMSymbol" original="UND">UND</value>
+ </row>
+ <row id="2000098" trl="Y">
+  <value column="Name" original="SC">SC</value>
+  <value column="Description" original="SC">SC</value>
+  <value column="UOMSymbol" original="SC">SC</value>
+ </row>
+ <row id="2000099" trl="Y">
+  <value column="Name" original="BD">BD</value>
+  <value column="Description" original="BD">BD</value>
+  <value column="UOMSymbol" original="BD">BD</value>
+ </row>
+ <row id="2000100" trl="Y">
+  <value column="Name" original="TUBO">TUBO</value>
+  <value column="Description" original="TUBO">TUBO</value>
+  <value column="UOMSymbol" original="TUBO">TUBO</value>
+ </row>
+ <row id="2000101" trl="Y">
+  <value column="Name" original="PACT">PACT</value>
+  <value column="Description" original="PACT">PACT</value>
+  <value column="UOMSymbol" original="PACT">PACT</value>
+ </row>
+ <row id="2000102" trl="Y">
+  <value column="Name" original="LT">LT</value>
+  <value column="Description" original="LT">LT</value>
+  <value column="UOMSymbol" original="LT">LT</value>
+ </row>
+ <row id="2000103" trl="Y">
+  <value column="Name" original="FRASC">FRASC</value>
+  <value column="Description" original="FRASC">FRASC</value>
+  <value column="UOMSymbol" original="FRASC">FRASC</value>
+ </row>
+ <row id="2000104" trl="Y">
+  <value column="Name" original="M2XMES">M2XMES</value>
+  <value column="Description" original="M2XMES">M2XMES</value>
+  <value column="UOMSymbol" original="M2XMES">M2XMES</value>
+ </row>
+ <row id="2000136" trl="Y">
+  <value column="Name" original="H PROD">H PROD</value>
+  <value column="Description" original="H PROD">H PROD</value>
+  <value column="UOMSymbol" original="H PROD">H PROD</value>
+ </row>
+ <row id="2000137" trl="Y">
+  <value column="Name" original="H IMP">H IMP</value>
+  <value column="Description" original="H IMP">H IMP</value>
+  <value column="UOMSymbol" original="H IMP">H IMP</value>
+ </row>
+ <row id="2000138" trl="Y">
+  <value column="Name" original="LOC/M/MÊS">LOC/M/MÊS</value>
+  <value column="Description" original="LOC/M/MÊS">LOC/M/MÊS</value>
+  <value column="UOMSymbol" original="LOC/M/MÊS">LOC/M/MÊS</value>
+ </row>
+ <row id="2000139" trl="Y">
+  <value column="Name" original="LOC/UN/MÊS">LOC/UN/MÊS</value>
+  <value column="Description" original="LOC/UN/MÊS">LOC/UN/MÊS</value>
+  <value column="UOMSymbol" original="LOC/UN/MÊS">LOC/UN/MÊS</value>
+ </row>
+ <row id="2000140" trl="Y">
+  <value column="Name" original="LOC/UN/DIA">LOC/UN/DIA</value>
+  <value column="Description" original="LOC/UN/DIA">LOC/UN/DIA</value>
+  <value column="UOMSymbol" original="LOC/UN/DIA">LOC/UN/DIA</value>
+ </row>
+ <row id="2000141" trl="Y">
+  <value column="Name" original="loc/m/dia">loc/m/dia</value>
+  <value column="Description" original="loc/m/dia">loc/m/dia</value>
+  <value column="UOMSymbol" original="loc/m/dia">loc/m/dia</value>
+ </row>
+ <row id="2000142" trl="Y">
+  <value column="Name" original="LOC/UN/H">LOC/UN/H</value>
+  <value column="Description" original="LOC/UN/H">LOC/UN/H</value>
+  <value column="UOMSymbol" original="LOC/UN/H">LOC/UN/H</value>
+ </row>
+ <row id="2000143" trl="Y">
+  <value column="Name" original="loc/un/20d">loc/un/20d</value>
+  <value column="Description" original="loc/un/20d">loc/un/20d</value>
+  <value column="UOMSymbol" original="loc/un/20d">loc/un/20d</value>
+ </row>
+ <row id="2000144" trl="Y">
+  <value column="Name" original="loc/m²/10d">loc/m²/10d</value>
+  <value column="Description" original="loc/m²/10d">loc/m²/10d</value>
+  <value column="UOMSymbol" original="loc/m²/10d">loc/m²/10d</value>
+ </row>
+ <row id="2000145" trl="Y">
+  <value column="Name" original="loc/m/10d">loc/m/10d</value>
+  <value column="Description" original="loc/m/10d">loc/m/10d</value>
+  <value column="UOMSymbol" original="loc/m/10d">loc/m/10d</value>
+ </row>
+ <row id="2000146" trl="Y">
+  <value column="Name" original="loc/un/10d">loc/un/10d</value>
+  <value column="Description" original="loc/un/10d">loc/un/10d</value>
+  <value column="UOMSymbol" original="loc/un/10d">loc/un/10d</value>
+ </row>
+ <row id="2000147" trl="Y">
+  <value column="Name" original="T X KM">T X KM</value>
+  <value column="Description" original="T X KM">T X KM</value>
+  <value column="UOMSymbol" original="T X KM">T X KM</value>
+ </row>
+ <row id="2000148" trl="Y">
+  <value column="Name" original="LOC/MÊS">LOC/MÊS</value>
+  <value column="Description" original="LOC/MÊS">LOC/MÊS</value>
+  <value column="UOMSymbol" original="LOC/MÊS">LOC/MÊS</value>
+ </row>
+ <row id="2000149" trl="Y">
+  <value column="Name" original="Percent %">Percent %</value>
+  <value column="Description" original="Percent %">Percent %</value>
+  <value column="UOMSymbol" original="Percent %">Percent %</value>
+ </row>
+ <row id="2000150" trl="Y">
+  <value column="Name" original="m³ x mês">m³ x mês</value>
+  <value column="Description" original="m³ x mês">m³ x mês</value>
+  <value column="UOMSymbol" original="m³ x mês">m³ x mês</value>
+ </row>
+ <row id="2000151" trl="Y">
+  <value column="Name" original="m³x nºeven">m³x nºeven</value>
+  <value column="Description" original="m³x nºeven">m³x nºeven</value>
+  <value column="UOMSymbol" original="m³x nºeven">m³x nºeven</value>
+ </row>
+ <row id="2000152" trl="Y">
+  <value column="Name" original="m² x mês">m² x mês</value>
+  <value column="Description" original="m² x mês">m² x mês</value>
+  <value column="UOMSymbol" original="m² x mês">m² x mês</value>
+ </row>
+ <row id="2000153" trl="Y">
+  <value column="Name" original="m²x nºeven">m²x nºeven</value>
+  <value column="Description" original="m²x nºeven">m²x nºeven</value>
+  <value column="UOMSymbol" original="m²x nºeven">m²x nºeven</value>
+ </row>
+ <row id="2000154" trl="Y">
+  <value column="Name" original="Bandeja">Bandeja</value>
+  <value column="Description" original="Bandeja">Bandeja</value>
+  <value column="UOMSymbol" original="BJ">BJ</value>
+ </row>
+ <row id="2000155" trl="Y">
+  <value column="Name" original="Maço">Maço</value>
+  <value column="Description" original="Maço">Maço</value>
+  <value column="UOMSymbol" original="MC">MC</value>
+ </row>
+ <row id="2000156" trl="Y">
+  <value column="Name" original="G">G</value>
+  <value column="Description" original="G">G</value>
+  <value column="UOMSymbol" original="G">G</value>
+ </row>
+ <row id="2000157" trl="Y">
+  <value column="Name" original="UN">UN</value>
+  <value column="Description" original="UN">UN</value>
+  <value column="UOMSymbol" original="UN">UN</value>
+ </row>
+</idempiereTrl>

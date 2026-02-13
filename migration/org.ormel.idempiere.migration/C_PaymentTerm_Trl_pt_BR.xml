@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Release 6.2_2019-01-06 -Smart Suite ERP, CRM and SCM- (c) 1999-2019 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community--><!--<!DOCTYPE idempiereTrl PUBLIC "-//ComPiere, Inc.//DTD iDempiere Translation 1.0//EN" "http://www.idempiere.com/dtd/idempiereTrl.dtd">--><idempiereTrl language="pt_BR" table="C_PaymentTerm">
+ <row id="100" trl="Y">
+  <value column="Name" original="30 Net">30 ddl</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="105" trl="Y">
+  <value column="Name" original="Immediate">Imediato</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="106" trl="Y">
+  <value column="Name" original="2%10 Net 30">2%10 ddl 30</value>
+  <value column="Description" original="2% discount if paid in 10 days, net due in 30 days">2% de desconto se pago em 10 dias, ou até 30 ddl</value>
+  <value column="DocumentNote" original="Payment Term Note: Long Term Contracts are eligible for payment discounts.">Nota do Termo de Pagamento: Contratos de Longo Termo são elegíveis para descontos de pagamentos.</value>
+ </row>
+ <row id="107" trl="Y">
+  <value column="Name" original="30 Days Net">30 Dias Líquido</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="108" trl="Y">
+  <value column="Name" original="50% Immediate - 50% in 30 days">50% à vista - 50% em 30 dias</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000001" trl="Y">
+  <value column="Name" original="à vista">à vista</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000002" trl="Y">
+  <value column="Name" original="a vista">a vista</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000003" trl="Y">
+  <value column="Name" original="A VISTA">A VISTA</value>
+  <value column="Description" original="A VISTA">A VISTA</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000004" trl="Y">
+  <value column="Name" original="30 DIAS">30 DIAS</value>
+  <value column="Description" original="30 DIAS">30 DIAS</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000005" trl="Y">
+  <value column="Name" original="02 MESES">02 MESES</value>
+  <value column="Description" original="02 MESES">02 MESES</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000006" trl="Y">
+  <value column="Name" original="30/60/90 DIAS">30/60/90 DIAS</value>
+  <value column="Description" original="30/60/90 DIAS">30/60/90 DIAS</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000007" trl="Y">
+  <value column="Name" original="03 MESES">03 MESES</value>
+  <value column="Description" original="03 MESES">03 MESES</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000008" trl="Y">
+  <value column="Name" original="04 MESES">04 MESES</value>
+  <value column="Description" original="04 MESES">04 MESES</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000009" trl="Y">
+  <value column="Name" original="05 MESES">05 MESES</value>
+  <value column="Description" original="05 MESES">05 MESES</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000010" trl="Y">
+  <value column="Name" original="06 MESES">06 MESES</value>
+  <value column="Description" original="06 MESES">06 MESES</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000011" trl="Y">
+  <value column="Name" original="07 MESES">07 MESES</value>
+  <value column="Description" original="07 MESES">07 MESES</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000012" trl="Y">
+  <value column="Name" original="08 MESES">08 MESES</value>
+  <value column="Description" original="08 MESES">08 MESES</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000013" trl="Y">
+  <value column="Name" original="10 MESES">10 MESES</value>
+  <value column="Description" original="10 MESES">10 MESES</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000014" trl="Y">
+  <value column="Name" original="11 MESES">11 MESES</value>
+  <value column="Description" original="11 MESES">11 MESES</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000015" trl="Y">
+  <value column="Name" original="09 MESES">09 MESES</value>
+  <value column="Description" original="09 MESES">09 MESES</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000016" trl="Y">
+  <value column="Name" original="12 MESES">12 MESES</value>
+  <value column="Description" original="12 MESES">12 MESES</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000019" trl="Y">
+  <value column="Name" original="04 meses">04 meses</value>
+  <value column="Description" original="04 meses">04 meses</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000020" trl="Y">
+  <value column="Name" original="02 meses">02 meses</value>
+  <value column="Description" original="02 meses">02 meses</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000021" trl="Y">
+  <value column="Name" original="05 meses">05 meses</value>
+  <value column="Description" original="05 meses">05 meses</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000022" trl="Y">
+  <value column="Name" original="03 meses">03 meses</value>
+  <value column="Description" original="03 meses">03 meses</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000023" trl="Y">
+  <value column="Name" original="06 meses">06 meses</value>
+  <value column="Description" original="06 meses">06 meses</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000024" trl="Y">
+  <value column="Name" original="07 meses">07 meses</value>
+  <value column="Description" original="07 meses">07 meses</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000025" trl="Y">
+  <value column="Name" original="08 meses ..">08 meses ..</value>
+  <value column="Description" original="08 meses ..">08 meses ..</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000026" trl="Y">
+  <value column="Name" original="09 meses ..">09 meses ..</value>
+  <value column="Description" original="09 meses ..">09 meses ..</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000029" trl="Y">
+  <value column="Name" original="08 meses">08 meses</value>
+  <value column="Description" original="08 meses">08 meses</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000030" trl="Y">
+  <value column="Name" original="09 meses">09 meses</value>
+  <value column="Description" original="09 meses">09 meses</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000031" trl="Y">
+  <value column="Name" original="10 meses">10 meses</value>
+  <value column="Description" original="10 meses">10 meses</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000032" trl="Y">
+  <value column="Name" original="11 meses">11 meses</value>
+  <value column="Description" original="11 meses">11 meses</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000033" trl="Y">
+  <value column="Name" original="12 meses">12 meses</value>
+  <value column="Description" original="12 meses">12 meses</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000034" trl="Y">
+  <value column="Name" original="1 parcela">1 parcela</value>
+  <value column="Description" original="1 parcela">1 parcela</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000035" trl="Y">
+  <value column="Name" original="21 DIAS">21 DIAS</value>
+  <value column="Description" original="21 DIAS">21 DIAS</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000036" trl="Y">
+  <value column="Name" original="28 dias">28 dias</value>
+  <value column="Description" original="28 dias">28 dias</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000037" trl="Y">
+  <value column="Name" original="20 Prox/Mês">20 Prox/Mês</value>
+  <value column="Description" original="20 Prox/Mês">20 Prox/Mês</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000038" trl="Y">
+  <value column="Name" original="14 DIAS">14 DIAS</value>
+  <value column="Description" original="14 DIAS">14 DIAS</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000039" trl="Y">
+  <value column="Name" original="9 DIAS">9 DIAS</value>
+  <value column="Description" original="9 DIAS">9 DIAS</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="2000040" trl="Y">
+  <value column="Name" original="Cartão">Cartão</value>
+  <value column="Description" original="Cartão">Cartão</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+</idempiereTrl>

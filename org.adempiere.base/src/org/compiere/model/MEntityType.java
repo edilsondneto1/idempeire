@@ -18,7 +18,7 @@ package org.compiere.model;
 
 import static org.compiere.model.SystemIDs.ENTITYTYPE_ADEMPIERE;
 import static org.compiere.model.SystemIDs.ENTITYTYPE_DICTIONARY;
-
+import java.util.List;
 import java.sql.ResultSet;
 import java.util.Properties;
 
@@ -45,6 +45,9 @@ public class MEntityType extends X_AD_EntityType
 	 * 
 	 */
 	private static final long serialVersionUID = -8449015496292546851L;
+	
+	/** Cached EntityTypes						*/
+	private static MEntityType[] s_entityTypes = null; //carlosffx
 
 	/**
 	 * Get EntityType object by name  
@@ -182,5 +185,26 @@ public class MEntityType extends X_AD_EntityType
 		}
 		return true;
 	}	//	beforeDelete
+	
+	/**
+	 * 
+	 * carlosffx
+	 * 	Get Entity Types
+	 * 	@param ctx context
+	 *	@return entity type array
+	 */
+	static public MEntityType[] getEntityTypes(Properties ctx)
+	{
+		if (s_entityTypes != null)
+			return s_entityTypes;
+		List<MEntityType> list = new Query(ctx, Table_Name, null, null)
+		.setOnlyActiveRecords(true)
+		.setOrderBy(COLUMNNAME_AD_EntityType_ID)
+		.list();
+		s_entityTypes = new MEntityType[list.size()];
+		list.toArray(s_entityTypes);
+		s_log.finer("# " + s_entityTypes.length);
+		return s_entityTypes;
+	}	//	getEntityTypes
 	
 }	//	MEntityType

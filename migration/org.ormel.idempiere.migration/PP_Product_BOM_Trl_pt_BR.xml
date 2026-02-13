@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Release 6.2_2019-01-06 -Smart Suite ERP, CRM and SCM- (c) 1999-2019 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community--><!--<!DOCTYPE idempiereTrl PUBLIC "-//ComPiere, Inc.//DTD iDempiere Translation 1.0//EN" "http://www.idempiere.com/dtd/idempiereTrl.dtd">--><idempiereTrl language="pt_BR" table="PP_Product_BOM">
+ <row id="145" trl="Y">
+  <value column="Name" original="Patio Furniture Set">Conjunto de Mobília de Pátio</value>
+  <value column="Description" original="1 table, 4 Chairs and 1 Sun Screen">1 mesa, 4 cadeiras e 1 Protetor Solar</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50000" trl="Y">
+  <value column="Name" original="Patio Chair">Cadeira de Pátio</value>
+  <value column="Description" original="Nice Chair for outdoors">Cadeira Agradável para Exterior</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50001" trl="Y">
+  <value column="Name" original="Assembly Back Leg">Montagem de Perna Trazeira</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50003" trl="Y">
+  <value column="Name" original="Assembly Front Leg">Montagem de Perna Dianteira</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50004" trl="Y">
+  <value column="Name" original="Fertilizer #50">Fertilizante #50</value>
+  <value column="Description" original="50 # Bag of Lawn Fertilizer">Saco de Fertilizante Agrícola 50 #</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50005" trl="Y">
+  <value column="Name" original="Fertilizer #70">Fertilizante #70</value>
+  <value column="Description" original="70 # Bag of Lawn Fertilizer">Saco de Fertilizante Agrícola 70 #</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50006" trl="Y">
+  <value column="Name" original="Lawn Fertilizer">Fertilizante Agrícola</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000000" trl="Y">
+  <value column="Name" original="AGULHA-PARA REDES_N.4_GRILON">AGULHA-PARA REDES_N.4_GRILON</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000001" trl="Y">
+  <value column="Name" original="BOTA-COURO_N.40_PRETO_8762_ELETRICISTA_CANO CURTO_BRACOL_COM CADARCO">BOTA-COURO_N.40_PRETO_8762_ELETRICISTA_CANO CURTO_BRACOL_COM CADARCO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000003" trl="Y">
+  <value column="Name" original="LIMPADOR-VIDRO_500ML">LIMPADOR-VIDRO_500ML</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000005" trl="Y">
+  <value column="Name" original="BEM PRIMARIO-">BEM PRIMARIO-</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000006" trl="Y">
+  <value column="Name" original="BEBEDOURO 2,5L_PLASTICO**_C235XL210XP110_MM_LAUFEL">BEBEDOURO 2,5L_PLASTICO**_C235XL210XP110_MM_LAUFEL</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000007" trl="Y">
+  <value column="Name" original="FOLHEADO_FRANGO_110_G_FORNO">FOLHEADO_FRANGO_110_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000008" trl="Y">
+  <value column="Name" original="SALGADOS-FOLHEADO_FRANGO">SALGADOS-FOLHEADO_FRANGO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000009" trl="Y">
+  <value column="Name" original="PAO_CHEESEBURGER_165_G_FORNO">PAO_CHEESEBURGER_165_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000010" trl="Y">
+  <value column="Name" original="COXINHA_FRANGO_145_G_FRITO">COXINHA_FRANGO_145_G_FRITO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000013" trl="Y">
+  <value column="Name" original="COXINHA_FRANGO_100_G_FRITO">COXINHA_FRANGO_100_G_FRITO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000014" trl="Y">
+  <value column="Name" original="PAO_FRANGO COM CATUPIRY_190_G_FORNO">PAO_FRANGO COM CATUPIRY_190_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000015" trl="Y">
+  <value column="Name" original="PAO_FRANGO COM CALABRESA_200_G_FORNO">PAO_FRANGO COM CALABRESA_200_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000016" trl="Y">
+  <value column="Name" original="PAO_SALSICHA_220_G_FORNO">PAO_SALSICHA_220_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000017" trl="Y">
+  <value column="Name" original="PAO_MISTO_250_G_FORNO">PAO_MISTO_250_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000018" trl="Y">
+  <value column="Name" original="PAO PIZZA_PRESUNTO QUEIJO_180_G_INTEGRAL">PAO PIZZA_PRESUNTO QUEIJO_180_G_INTEGRAL</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000019" trl="Y">
+  <value column="Name" original="PAO_TRES QUEIJOS_200_G_INTEGRAL">PAO_TRES QUEIJOS_200_G_INTEGRAL</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000020" trl="Y">
+  <value column="Name" original="PAO_TRES QUEIJOS_200_G_FORNO">PAO_TRES QUEIJOS_200_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000021" trl="Y">
+  <value column="Name" original="PAO_PIZZA PRESUNTO DE PERU QUEIJO_180_G_FORNO">PAO_PIZZA PRESUNTO DE PERU QUEIJO_180_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000022" trl="Y">
+  <value column="Name" original="PASTEL_CARNE_100_G_FRITO">PASTEL_CARNE_100_G_FRITO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000023" trl="Y">
+  <value column="Name" original="PIZZA_MUSSARELA_1200_G_FORNO">PIZZA_MUSSARELA_1200_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000024" trl="Y">
+  <value column="Name" original="PIZZA_CALABRESA_1200_G_FORNO">PIZZA_CALABRESA_1200_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000025" trl="Y">
+  <value column="Name" original="PAO_FRANGO COM CALABRESA_100_G_FORNO">PAO_FRANGO COM CALABRESA_100_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000026" trl="Y">
+  <value column="Name" original="PAO_FRANGO COM CATUPIRY_100_G_FORNO">PAO_FRANGO COM CATUPIRY_100_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000027" trl="Y">
+  <value column="Name" original="PAO_MISTO_110_G_FORNO">PAO_MISTO_110_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000028" trl="Y">
+  <value column="Name" original="PAO_TRES QUEIJOS_100_G_FORNO">PAO_TRES QUEIJOS_100_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000029" trl="Y">
+  <value column="Name" original="PAO_PIZZA PRESUNTO QUEIJO_90_G_FORNO">PAO_PIZZA PRESUNTO QUEIJO_90_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000030" trl="Y">
+  <value column="Name" original="PAO_SALSICHA_100_G_FORNO">PAO_SALSICHA_100_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000031" trl="Y">
+  <value column="Name" original="PIZZA_MUSSARELA_100_G_FORNO">PIZZA_MUSSARELA_100_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000032" trl="Y">
+  <value column="Name" original="PIZZA_CALABRESA_100_G_FORNO">PIZZA_CALABRESA_100_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000033" trl="Y">
+  <value column="Name" original="TORTA_FRANGO_150_G_FORNO">TORTA_FRANGO_150_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000034" trl="Y">
+  <value column="Name" original="TORTA_FRANGO_500_G*">TORTA_FRANGO_500_G*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000035" trl="Y">
+  <value column="Name" original="QUICHE_MISTO_130_G_FORNO">QUICHE_MISTO_130_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000036" trl="Y">
+  <value column="Name" original="PAO DE FORMA_QUEIJO_115_G_FRIO">PAO DE FORMA_QUEIJO_115_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000037" trl="Y">
+  <value column="Name" original="PAO DE FORMA_MISTO_115_G_FRIO">PAO DE FORMA_MISTO_115_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000038" trl="Y">
+  <value column="Name" original="SANDUICHE_FRANGO COM CENOURA_45_G*">SANDUICHE_FRANGO COM CENOURA_45_G*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000039" trl="Y">
+  <value column="Name" original="CROISSANT_SEM RECHEIO_20_G_FORNO">CROISSANT_SEM RECHEIO_20_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000040" trl="Y">
+  <value column="Name" original="CROISSANT_FRANGO COM MILHO_260_G_LIGHT">CROISSANT_FRANGO COM MILHO_260_G_LIGHT</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000041" trl="Y">
+  <value column="Name" original="SANDUICHE_ATUM_175_G*">SANDUICHE_ATUM_175_G*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000042" trl="Y">
+  <value column="Name" original="SANDUICHE_SALPICAO_200_G*">SANDUICHE_SALPICAO_200_G*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000043" trl="Y">
+  <value column="Name" original="SANDUICHE_ESPECIAL_175_G_LIGHT">SANDUICHE_ESPECIAL_175_G_LIGHT</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000044" trl="Y">
+  <value column="Name" original="WRAP_FRANGO_180_G_FRIO">WRAP_FRANGO_180_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000045" trl="Y">
+  <value column="Name" original="WRAP_PRESUNTO_180_G_FRIO">WRAP_PRESUNTO_180_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000046" trl="Y">
+  <value column="Name" original="WRAP_PEITO DE PERU_180_G_FRIO">WRAP_PEITO DE PERU_180_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000047" trl="Y">
+  <value column="Name" original="BOLO_COLORIDO_90_G_ASSADO">BOLO_COLORIDO_90_G_ASSADO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000048" trl="Y">
+  <value column="Name" original="BOLO_CHOCOLATE_70_G_ASSADO">BOLO_CHOCOLATE_70_G_ASSADO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000049" trl="Y">
+  <value column="Name" original="MORANGUINHO*_15_G*">MORANGUINHO*_15_G*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000050" trl="Y">
+  <value column="Name" original="BEIJINHO*_15_G*">BEIJINHO*_15_G*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000051" trl="Y">
+  <value column="Name" original="BRIGADEIRO_CHOCOLATE_100_G_FRIO">BRIGADEIRO_CHOCOLATE_100_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000052" trl="Y">
+  <value column="Name" original="CASADINHO*_100_G*">CASADINHO*_100_G*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000053" trl="Y">
+  <value column="Name" original="DOCE_CASADINHO_15_G*">DOCE_CASADINHO_15_G*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000054" trl="Y">
+  <value column="Name" original="BRIGADEIRO_CHOCOLATE_30_G_FRIO">BRIGADEIRO_CHOCOLATE_30_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000055" trl="Y">
+  <value column="Name" original="CASADINHO*_30_G*">CASADINHO*_30_G*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000056" trl="Y">
+  <value column="Name" original="PUDIM_LEITE_140_G_FRIO">PUDIM_LEITE_140_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000057" trl="Y">
+  <value column="Name" original="GELATINA_MORANGO_110_G_FRIO">GELATINA_MORANGO_110_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000058" trl="Y">
+  <value column="Name" original="LASANHA_CARNE_500_G*">LASANHA_CARNE_500_G*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000059" trl="Y">
+  <value column="Name" original="LASANHA_FRANGO_500_G*">LASANHA_FRANGO_500_G*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000060" trl="Y">
+  <value column="Name" original="SALADA DE FRUTAS_DIVERSOS SABORES_120_G*">SALADA DE FRUTAS_DIVERSOS SABORES_120_G*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000061" trl="Y">
+  <value column="Name" original="BISCOITO SALGADO_ACEBOLADO_10_G_FORNO">BISCOITO SALGADO_ACEBOLADO_10_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000062" trl="Y">
+  <value column="Name" original="CROISSANT_MISTO QUEIJO PRESUNTO_30_G_FORNO">CROISSANT_MISTO QUEIJO PRESUNTO_30_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000063" trl="Y">
+  <value column="Name" original="CROISSANT_QUEIJO E CEBOLA_30_G_FORNO">CROISSANT_QUEIJO E CEBOLA_30_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000064" trl="Y">
+  <value column="Name" original="CROISSANT_SALPICAO FRANGO MILHO_30_G_FORNO">CROISSANT_SALPICAO FRANGO MILHO_30_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000065" trl="Y">
+  <value column="Name" original="CROQUE MONSEIUR_PRESUNTO E QUEIJO_25_G_FORNO">CROQUE MONSEIUR_PRESUNTO E QUEIJO_25_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000067" trl="Y">
+  <value column="Name" original="PAO DE FORMA_FRANGO COM MILHO_120_G_FRIO">PAO DE FORMA_FRANGO COM MILHO_120_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000068" trl="Y">
+  <value column="Name" original="FOLHEADO_CARNE DE SOL_50_G_FORNO">FOLHEADO_CARNE DE SOL_50_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000069" trl="Y">
+  <value column="Name" original="QUICHE_MISTO QUEIJO PRESUNTO_30_G_FORNO">QUICHE_MISTO QUEIJO PRESUNTO_30_G_FORNO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000070" trl="Y">
+  <value column="Name" original="PAO CANAPE_RICOTA_10_G_FRIO">PAO CANAPE_RICOTA_10_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000071" trl="Y">
+  <value column="Name" original="PAO CANAPE_PEITO DE PERU_10_G_FRIO">PAO CANAPE_PEITO DE PERU_10_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000072" trl="Y">
+  <value column="Name" original="PAO ARABE_SALPICAO FRANGO MILHO_45_G_FRIO">PAO ARABE_SALPICAO FRANGO MILHO_45_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000073" trl="Y">
+  <value column="Name" original="PAO ARABE_FRANGO_45_G_FRIO">PAO ARABE_FRANGO_45_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000074" trl="Y">
+  <value column="Name" original="PAO ARABE_MISTO QUEIJO PRESUNTO_45_G_FRIO">PAO ARABE_MISTO QUEIJO PRESUNTO_45_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000075" trl="Y">
+  <value column="Name" original="BROWNIE_CHOCOLATE_30_G_ASSADO">BROWNIE_CHOCOLATE_30_G_ASSADO</value>
+  <value column="Description" original="BROWNIE CHOCOLATE">BROWNIE CHOCOLATE</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000076" trl="Y">
+  <value column="Name" original="SALADA DE FRUTAS_DIVERSOS SABORES_1_L*">SALADA DE FRUTAS_DIVERSOS SABORES_1_L*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000077" trl="Y">
+  <value column="Name" original="BOLO_CHOCOLATE_30_G_ASSADO">BOLO_CHOCOLATE_30_G_ASSADO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000078" trl="Y">
+  <value column="Name" original="BOLO_MESCLADO_30_G_ASSADO">BOLO_MESCLADO_30_G_ASSADO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000079" trl="Y">
+  <value column="Name" original="BOLO_MILHO_30_G*">BOLO_MILHO_30_G*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000080" trl="Y">
+  <value column="Name" original="PAO HOT DOG_GALO QUENTE SALSICHA DE FRANGO_40_G_COMUM">PAO HOT DOG_GALO QUENTE SALSICHA DE FRANGO_40_G_COMUM</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000081" trl="Y">
+  <value column="Name" original="LANCHE INFRA****">LANCHE INFRA****</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000084" trl="Y">
+  <value column="Name" original="FITA_ROTULADORA_8_M/DISTANCIA*_P-TOUCH M231_BROTHER">FITA_ROTULADORA_8_M/DISTANCIA*_P-TOUCH M231_BROTHER</value>
+  <value column="Description" original="FITA ROTULADORA PARA ETIQUETADORA BROTHER PT-70">FITA ROTULADORA PARA ETIQUETADORA BROTHER PT-70</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000086" trl="Y">
+  <value column="Name" original="GELATINA_UVA_110_G_FRIO">GELATINA_UVA_110_G_FRIO</value>
+  <value column="Description" original="GELATINA DE UVA">GELATINA DE UVA</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000088" trl="Y">
+  <value column="Name" original="LASANHA_QUEIJO E PRESUNTO_500_G*">LASANHA_QUEIJO E PRESUNTO_500_G*</value>
+  <value column="Description" original="LASANHA MISTA">LASANHA MISTA</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000089" trl="Y">
+  <value column="Name" original="TORTA_FRANGO_1500_G_FORNO">TORTA_FRANGO_1500_G_FORNO</value>
+  <value column="Description" original="TORTA DE FRANGO">TORTA DE FRANGO</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000090" trl="Y">
+  <value column="Name" original="CALDO_LEGUMES_300_ML*">CALDO_LEGUMES_300_ML*</value>
+  <value column="Description" original="CALDO DE LEGUMES">CALDO DE LEGUMES</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000091" trl="Y">
+  <value column="Name" original="PAO INTEGRAL_FRANGO SEM AZEITONA_175_G_LIGHT">PAO INTEGRAL_FRANGO SEM AZEITONA_175_G_LIGHT</value>
+  <value column="Description" original="PAO INTEGRAL SEM AZEITONA">PAO INTEGRAL SEM AZEITONA</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000094" trl="Y">
+  <value column="Name" original="CALDO_CARNE_300_ML*">CALDO_CARNE_300_ML*</value>
+  <value column="Description" original="CALDO DE CARNE">CALDO DE CARNE</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000095" trl="Y">
+  <value column="Name" original="CALDO_CARNE_1_L*">CALDO_CARNE_1_L*</value>
+  <value column="Description" original="CALDO DE CARNE">CALDO DE CARNE</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000096" trl="Y">
+  <value column="Name" original="CALDO_LEGUMES_1_L*">CALDO_LEGUMES_1_L*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000097" trl="Y">
+  <value column="Name" original="CALDO_FRANGO_1_L*">CALDO_FRANGO_1_L*</value>
+  <value column="Description" original="CALDO DE FRANGO">CALDO DE FRANGO</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000098" trl="Y">
+  <value column="Name" original="CAFE_SEM ACUCA_1_L*">CAFE_SEM ACUCA_1_L*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000099" trl="Y">
+  <value column="Name" original="CAFE_COM ACUCA_1_L*">CAFE_COM ACUCA_1_L*</value>
+  <value column="Description" original="CAFE COM ACUCAR">CAFE COM ACUCAR</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000100" trl="Y">
+  <value column="Name" original="PAO DE FORMA_SANDUICHE FRANGO AZEITONA_175_G">PAO DE FORMA_SANDUICHE FRANGO AZEITONA_175_G</value>
+  <value column="Description" original="SANDUICHE INTEGRAL">SANDUICHE INTEGRAL</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000101" trl="Y">
+  <value column="Name" original="CALDO_FRANGO_300_ML*">CALDO_FRANGO_300_ML*</value>
+  <value column="Description" original="CALDO DE FRANGO">CALDO DE FRANGO</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000102" trl="Y">
+  <value column="Name" original="PAO INTEGRAL_FRANGO COM CENOURA_175_G_LIGHT">PAO INTEGRAL_FRANGO COM CENOURA_175_G_LIGHT</value>
+  <value column="Description" original="PAO INTEGRAL COM CENOURA">PAO INTEGRAL COM CENOURA</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000103" trl="Y">
+  <value column="Name" original="ALCOOL_GEL*_P/ SUPERFICIE">ALCOOL_GEL*_P/ SUPERFICIE</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000104" trl="Y">
+  <value column="Name" original="PIZZA_CALABRESA_150_G_PEDACO">PIZZA_CALABRESA_150_G_PEDACO</value>
+  <value column="Description" original="PIZZA CALABRESA PEDAÇO">PIZZA CALABRESA PEDAÇO</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000105" trl="Y">
+  <value column="Name" original="PIZZA_MUSSARELA_150_G_PEDACO">PIZZA_MUSSARELA_150_G_PEDACO</value>
+  <value column="Description" original="PIZZA MUSSARELA">PIZZA MUSSARELA</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000106" trl="Y">
+  <value column="Name" original="TORTA_FRANGO_150_G_PEDACO">TORTA_FRANGO_150_G_PEDACO</value>
+  <value column="Description" original="TORTA FRANGO PEDAÇO">TORTA FRANGO PEDAÇO</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000107" trl="Y">
+  <value column="Name" original="TORTA_PRESTIGIO_1100_G_FRIO">TORTA_PRESTIGIO_1100_G_FRIO</value>
+  <value column="Description" original="TORTA PRESTIGIO">TORTA PRESTIGIO</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000108" trl="Y">
+  <value column="Name" original="TORTA_PRESTIGIO_150_G_PEDACO">TORTA_PRESTIGIO_150_G_PEDACO</value>
+  <value column="Description" original="TORTA PRESTIGIO PEDAÇO">TORTA PRESTIGIO PEDAÇO</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000109" trl="Y">
+  <value column="Name" original="TORTA_SERENATA DE AMOR_150_G_PEDACO">TORTA_SERENATA DE AMOR_150_G_PEDACO</value>
+  <value column="Description" original="TORTA SERENATA DE AMOR">TORTA SERENATA DE AMOR</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000110" trl="Y">
+  <value column="Name" original="PIZZA_MUSSARELA_100_G_INTEGRAL">PIZZA_MUSSARELA_100_G_INTEGRAL</value>
+  <value column="Description" original="PIZZA MUSSARELA">PIZZA MUSSARELA</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000111" trl="Y">
+  <value column="Name" original="PIZZA_CALABRESA_100_G_INTEGRAL">PIZZA_CALABRESA_100_G_INTEGRAL</value>
+  <value column="Description" original="PIZZA INTEGRAL">PIZZA INTEGRAL</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000112" trl="Y">
+  <value column="Name" original="PAO PIZZA_PRESUNTO QUEIJO_100_G_INTEGRAL">PAO PIZZA_PRESUNTO QUEIJO_100_G_INTEGRAL</value>
+  <value column="Description" original="PAO PIZZA INTEGRAL">PAO PIZZA INTEGRAL</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000113" trl="Y">
+  <value column="Name" original="PAO INTEGRAL_ATUM_175_G_FRIO">PAO INTEGRAL_ATUM_175_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000114" trl="Y">
+  <value column="Name" original="PAO_TRES QUEIJOS_100_G_INTEGRAL">PAO_TRES QUEIJOS_100_G_INTEGRAL</value>
+  <value column="Description" original="PAO TRES QUEIJOS">PAO TRES QUEIJOS</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000115" trl="Y">
+  <value column="Name" original="DOCE_DIVERSOS*_KIT_90_G">DOCE_DIVERSOS*_KIT_90_G</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000116" trl="Y">
+  <value column="Name" original="SUCO_DE POLPA PASTOSA_CAJA*_1_L">SUCO_DE POLPA PASTOSA_CAJA*_1_L</value>
+  <value column="Description" original="SUCO CAJA">SUCO CAJA</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000117" trl="Y">
+  <value column="Name" original="PAO INTEGRAL_FRANGO COM MILHO_120_G_LIGHT">PAO INTEGRAL_FRANGO COM MILHO_120_G_LIGHT</value>
+  <value column="Description" original="SANDUICHE FRANGO COM MILHO LIGHT">SANDUICHE FRANGO COM MILHO LIGHT</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000119" trl="Y">
+  <value column="Name" original="CAROLINAS_SABORES DIVERSOS_30_G*">CAROLINAS_SABORES DIVERSOS_30_G*</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000120" trl="Y">
+  <value column="Name" original="WRAP_PEITO DE PERU_20_G_LIGHT">WRAP_PEITO DE PERU_20_G_LIGHT</value>
+  <value column="Description" original="WRAP PEITO DE PERU">WRAP PEITO DE PERU</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000121" trl="Y">
+  <value column="Name" original="PAO DE LEITE_MISTO QUEIJO PRESUNTO_30_G_FRIO">PAO DE LEITE_MISTO QUEIJO PRESUNTO_30_G_FRIO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000122" trl="Y">
+  <value column="Name" original="SALADA DE FRUTAS_COM LEITE CONDENSADO_300_ML*">SALADA DE FRUTAS_COM LEITE CONDENSADO_300_ML*</value>
+  <value column="Description" original="SALADA DE FRUTAS COM LEITE CONDENSADO">SALADA DE FRUTAS COM LEITE CONDENSADO</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000123" trl="Y">
+  <value column="Name" original="BANANA_PRATA****">BANANA_PRATA****</value>
+  <value column="Description" original="BANANA PRATA">BANANA PRATA</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="1000124" trl="Y">
+  <value column="Name" original="BALAO DE SOPRAR-COMUM_AZUL_N.7 IMPERIAL_50 UNIDADES_ART-LATE">BALAO DE SOPRAR-COMUM_AZUL_N.7 IMPERIAL_50 UNIDADES_ART-LATE</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="2000000" trl="Y">
+  <value column="Name" original="DEMOLICAO DE ALVENARIA DE TIJOLO COMUM COM REAPROVEITAMENTO">DEMOLICAO DE ALVENARIA DE TIJOLO COMUM COM REAPROVEITAMENTO</value>
+  <value column="Description" original="/tmp/adempiere_4115684869537878373_TCPO14.xls">/tmp/adempiere_4115684869537878373_TCPO14.xls</value>
+  <value column="Help" original="DEMOLIÇÃO DE ALVENARIA DE TIJOLO COMUM, COM REAPROVEITAMENTO">DEMOLIÇÃO DE ALVENARIA DE TIJOLO COMUM, COM REAPROVEITAMENTO</value>
+ </row>
+</idempiereTrl>

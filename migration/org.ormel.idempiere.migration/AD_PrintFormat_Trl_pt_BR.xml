@@ -1,0 +1,2447 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Release 6.2_2019-01-06 -Smart Suite ERP, CRM and SCM- (c) 1999-2019 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community--><!--<!DOCTYPE idempiereTrl PUBLIC "-//ComPiere, Inc.//DTD iDempiere Translation 1.0//EN" "http://www.idempiere.com/dtd/idempiereTrl.dtd">--><idempiereTrl language="pt_BR" table="AD_PrintFormat">
+ <row id="100" trl="N">
+  <value column="Name" original="Order_Header  ** TEMPLATE **">Order_Header  ** TEMPLATE **</value>
+  <value column="Description" original="Standard Order Header">Standard Order Header</value>
+ </row>
+ <row id="101" trl="N">
+  <value column="Name" original="Order_LineTax  ** TEMPLATE **">Order_LineTax  ** TEMPLATE **</value>
+  <value column="Description" original="Standard Order Line&amp;Tax" xml:space="preserve"><![CDATA[Standard Order Line&Tax]]></value>
+ </row>
+ <row id="102" trl="N">
+  <value column="Name" original="Invoice_Header  ** TEMPLATE **">Invoice_Header  ** TEMPLATE **</value>
+  <value column="Description" original="Standard Invoice Header">Standard Invoice Header</value>
+ </row>
+ <row id="103" trl="N">
+  <value column="Name" original="Invoice_LineTax  ** TEMPLATE **">Invoice_LineTax  ** TEMPLATE **</value>
+  <value column="Description" original="Standard Invoice Line&amp;Tax Lines" xml:space="preserve"><![CDATA[Standard Invoice Line&Tax Lines]]></value>
+ </row>
+ <row id="104" trl="N">
+  <value column="Name" original="InOut_Header ** TEMPLATE **">InOut_Header ** TEMPLATE **</value>
+  <value column="Description" original="Standard Shipment Header">Standard Shipment Header</value>
+ </row>
+ <row id="105" trl="N">
+  <value column="Name" original="InOut_Line  ** TEMPLATE **">InOut_Line  ** TEMPLATE **</value>
+  <value column="Description" original="Standard Shipment Lines">Standard Shipment Lines</value>
+ </row>
+ <row id="106" trl="N">
+  <value column="Name" original="PaySelection_Check  ** TEMPLATE **">PaySelection_Check  ** TEMPLATE **</value>
+  <value column="Description" original="Standard Check with Remittance Info">Standard Check with Remittance Info</value>
+ </row>
+ <row id="107" trl="N">
+  <value column="Name" original="PaySelection_Remittance_Lines  ** TEMPLATE **">PaySelection_Remittance_Lines  ** TEMPLATE **</value>
+  <value column="Description" original="Standard Check/Remittance Lines">Standard Check/Remittance Lines</value>
+ </row>
+ <row id="108" trl="N">
+  <value column="Name" original="PaySelection_Remittance  ** TEMPLATE **">PaySelection_Remittance  ** TEMPLATE **</value>
+  <value column="Description" original="Standard Remittance Header">Standard Remittance Header</value>
+ </row>
+ <row id="118" trl="N">
+  <value column="Name" original="Order Header">Order Header</value>
+  <value column="Description" original="Standard Order Header">Standard Order Header</value>
+ </row>
+ <row id="119" trl="N">
+  <value column="Name" original="Order LineTax">Order LineTax</value>
+  <value column="Description" original="Standard Order Line&amp;Tax" xml:space="preserve"><![CDATA[Standard Order Line&Tax]]></value>
+ </row>
+ <row id="120" trl="N">
+  <value column="Name" original="Invoice Header">Invoice Header</value>
+  <value column="Description" original="Standard Invoice Header">Standard Invoice Header</value>
+ </row>
+ <row id="121" trl="N">
+  <value column="Name" original="Invoice LineTax">Invoice LineTax</value>
+  <value column="Description" original="Standard Invoice Line&amp;Tax Lines" xml:space="preserve"><![CDATA[Standard Invoice Line&Tax Lines]]></value>
+ </row>
+ <row id="122" trl="N">
+  <value column="Name" original="Shipment Header">Shipment Header</value>
+  <value column="Description" original="Standard Shipment Header">Standard Shipment Header</value>
+ </row>
+ <row id="123" trl="N">
+  <value column="Name" original="Shipment Line">Shipment Line</value>
+  <value column="Description" original="Standard Shipment Lines">Standard Shipment Lines</value>
+ </row>
+ <row id="124" trl="N">
+  <value column="Name" original="Check">Check</value>
+  <value column="Description" original="Standard Check with Remittance Info">Standard Check with Remittance Info</value>
+ </row>
+ <row id="125" trl="N">
+  <value column="Name" original="Remittance Lines">Remittance Lines</value>
+  <value column="Description" original="Standard Check/Remittance Lines">Standard Check/Remittance Lines</value>
+ </row>
+ <row id="126" trl="N">
+  <value column="Name" original="Remittance">Remittance</value>
+  <value column="Description" original="Standard Remittance Header">Standard Remittance Header</value>
+ </row>
+ <row id="134" trl="N">
+  <value column="Name" original="Extrato de Contas">Extrato de Contas</value>
+  <value column="Description" original="Extrato de Contas">Extrato de Contas</value>
+ </row>
+ <row id="139" trl="N">
+  <value column="Name" original="Project_Header ** TEMPLATE **">Project_Header ** TEMPLATE **</value>
+  <value column="Description" original="Standard Project">Standard Project</value>
+ </row>
+ <row id="140" trl="N">
+  <value column="Name" original="Project_Details ** TEMPLATE **">Project_Details ** TEMPLATE **</value>
+  <value column="Description" original="Standard Project Detail">Standard Project Detail</value>
+ </row>
+ <row id="142" trl="N">
+  <value column="Name" original="Test Report">Test Report</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="143" trl="N">
+  <value column="Name" original="Test Form">Test Form</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="148" trl="N">
+  <value column="Name" original="RfQResponseLine ** TEMPLATE **">RfQResponseLine ** TEMPLATE **</value>
+  <value column="Description" original="Standard RfQ Response Line">Standard RfQ Response Line</value>
+ </row>
+ <row id="149" trl="N">
+  <value column="Name" original="RfQResponse ** TEMPLATE **">RfQResponse ** TEMPLATE **</value>
+  <value column="Description" original="Standard RfQ Response">Standard RfQ Response</value>
+ </row>
+ <row id="151" trl="N">
+  <value column="Name" original="Dunning_Header ** TEMPLATE **">Dunning_Header ** TEMPLATE **</value>
+  <value column="Description" original="Standard Dunning Letter">Standard Dunning Letter</value>
+ </row>
+ <row id="152" trl="N">
+  <value column="Name" original="Dunning_Line ** TEMPLATE **">Dunning_Line ** TEMPLATE **</value>
+  <value column="Description" original="Standard Dunning Letter Lines">Standard Dunning Letter Lines</value>
+ </row>
+ <row id="153" trl="N">
+  <value column="Name" original="Inventory Move Hdr (Example)">Inventory Move Hdr (Example)</value>
+  <value column="Description" original="Example">Example</value>
+ </row>
+ <row id="154" trl="N">
+  <value column="Name" original="Inventory Move Line (Example)">Inventory Move Line (Example)</value>
+  <value column="Description" original="Example">Example</value>
+ </row>
+ <row id="155" trl="N">
+  <value column="Name" original="Inventory Physical Line (Example)">Inventory Physical Line (Example)</value>
+  <value column="Description" original="Example">Example</value>
+ </row>
+ <row id="156" trl="N">
+  <value column="Name" original="Inventory Physical Hdr (Example)">Inventory Physical Hdr (Example)</value>
+  <value column="Description" original="Example">Example</value>
+ </row>
+ <row id="161" trl="N">
+  <value column="Name" original="Reference List">Reference List</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="162" trl="N">
+  <value column="Name" original="Message">Message</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="163" trl="N">
+  <value column="Name" original="Report Line">Report Line</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="164" trl="N">
+  <value column="Name" original="Report Source">Report Source</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="167" trl="N">
+  <value column="Name" original="Process">Process</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50000" trl="N">
+  <value column="Name" original="MRP Review">MRP Review</value>
+  <value column="Description" original="MRP Detail">MRP Detail</value>
+ </row>
+ <row id="50001" trl="N">
+  <value column="Name" original="Manufacturing_Order_Header ** TEMPLATE **">Manufacturing_Order_Header ** TEMPLATE **</value>
+  <value column="Description" original="Manufacturing Order">Manufacturing Order</value>
+ </row>
+ <row id="50002" trl="N">
+  <value column="Name" original="Manufacturing_Order_BOMLine ** TEMPLATE **">Manufacturing_Order_BOMLine ** TEMPLATE **</value>
+  <value column="Description" original="Manufacturing Order BOM Line">Manufacturing Order BOM Line</value>
+ </row>
+ <row id="50003" trl="N">
+  <value column="Name" original="Manufacturing Orders Review  ">Manufacturing Orders Review  </value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50004" trl="N">
+  <value column="Name" original="Manufacturing Orders Review   Copiar registro 4082309">Manufacturing Orders Review   Copiar registro 4082309</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50005" trl="N">
+  <value column="Name" original="Component Check">Component Check</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50006" trl="N">
+  <value column="Name" original="Order Transactions">Order Transactions</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50007" trl="N">
+  <value column="Name" original="Order Transactions Copiar registro 14306576">Order Transactions Copiar registro 14306576</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50008" trl="N">
+  <value column="Name" original="RV_PP_Operation_Activity &amp;Copy Record 4622012" xml:space="preserve"><![CDATA[RV_PP_Operation_Activity &Copy Record 4622012]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50009" trl="N">
+  <value column="Name" original="Operation Activity ** TEMPLATE **">Operation Activity ** TEMPLATE **</value>
+  <value column="Description" original="Operation Activity ** TEMPLATE **">Operation Activity ** TEMPLATE **</value>
+ </row>
+ <row id="50010" trl="N">
+  <value column="Name" original="DistributionOrder_Line  ** TEMPLATE **">DistributionOrder_Line  ** TEMPLATE **</value>
+  <value column="Description" original="Standard Order Line">Standard Order Line</value>
+ </row>
+ <row id="50011" trl="N">
+  <value column="Name" original="DistributionOrder_Header  ** TEMPLATE **">DistributionOrder_Header  ** TEMPLATE **</value>
+  <value column="Description" original="Standard Order Header">Standard Order Header</value>
+ </row>
+ <row id="50012" trl="N">
+  <value column="Name" original="Product Costing">Product Costing</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50013" trl="N">
+  <value column="Name" original="Multi Level BOM &amp; Formula Detail" xml:space="preserve"><![CDATA[Multi Level BOM & Formula Detail]]></value>
+  <value column="Description" original="Multi Level BOM &amp; Formula Detail" xml:space="preserve"><![CDATA[Multi Level BOM & Formula Detail]]></value>
+ </row>
+ <row id="50014" trl="N">
+  <value column="Name" original="Asset Disposal Expense Entry Rpt &amp;Copy Record 1500673861" xml:space="preserve"><![CDATA[Asset Disposal Expense Entry Rpt &Copy Record 1500673861]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50015" trl="N">
+  <value column="Name" original="Asset Disposal Expense Entry Rpt">Asset Disposal Expense Entry Rpt</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50016" trl="N">
+  <value column="Name" original="Asset Transfer Entry">Asset Transfer Entry</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50017" trl="N">
+  <value column="Name" original="Asset Transfer Entry &amp;Copy Record 733003674" xml:space="preserve"><![CDATA[Asset Transfer Entry &Copy Record 733003674]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50018" trl="N">
+  <value column="Name" original="Asset Split Entry &amp;Copy Record 895559168" xml:space="preserve"><![CDATA[Asset Split Entry &Copy Record 895559168]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50019" trl="N">
+  <value column="Name" original="Asset Split Entry">Asset Split Entry</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50020" trl="N">
+  <value column="Name" original="Depreciation Expense Entry &amp;Copy Record 1166440766" xml:space="preserve"><![CDATA[Depreciation Expense Entry &Copy Record 1166440766]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50021" trl="N">
+  <value column="Name" original="Depreciation Expense Entry">Depreciation Expense Entry</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50022" trl="N">
+  <value column="Name" original="Asset Depreciation Forecast &amp;Copy Record 1622765813" xml:space="preserve"><![CDATA[Asset Depreciation Forecast &Copy Record 1622765813]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50023" trl="N">
+  <value column="Name" original="Asset Depreciation Forecast">Asset Depreciation Forecast</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50024" trl="N">
+  <value column="Name" original="RV_Asset_Parent_Report">RV_Asset_Parent_Report</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50025" trl="N">
+  <value column="Name" original="RV_Depreciation_Table">RV_Depreciation_Table</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50026" trl="N">
+  <value column="Name" original="Spread Report">Spread Report</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50027" trl="N">
+  <value column="Name" original="RV_Asset_Depreciation_Method">RV_Asset_Depreciation_Method</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50028" trl="N">
+  <value column="Name" original="RV_Asset_Convention_Rpt">RV_Asset_Convention_Rpt</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50029" trl="N">
+  <value column="Name" original="RV_Depreciation_Calculation_Methods">RV_Depreciation_Calculation_Methods</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50030" trl="N">
+  <value column="Name" original="RV_Asset_Group_Defaults">RV_Asset_Group_Defaults</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50031" trl="N">
+  <value column="Name" original="Inbound Charge Entry Report">Inbound Charge Entry Report</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50032" trl="N">
+  <value column="Name" original="Forecast Report">Forecast Report</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50033" trl="N">
+  <value column="Name" original="Forecast Report by Period">Forecast Report by Period</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50035" trl="N">
+  <value column="Name" original="Multi Level BOM &amp; Formula Detail &amp;Copy Record 1746519845" xml:space="preserve"><![CDATA[Multi Level BOM & Formula Detail &Copy Record 1746519845]]></value>
+  <value column="Description" original="Multi Level BOM &amp; Formula Detail" xml:space="preserve"><![CDATA[Multi Level BOM & Formula Detail]]></value>
+ </row>
+ <row id="50036" trl="N">
+  <value column="Name" original="Forecast Report &amp;Copy Record 1630346308" xml:space="preserve"><![CDATA[Forecast Report &Copy Record 1630346308]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50037" trl="N">
+  <value column="Name" original="Manufacturing_Order_Node ** TEMPLATE **">Manufacturing_Order_Node ** TEMPLATE **</value>
+  <value column="Description" original="Manufacturing Order Node">Manufacturing Order Node</value>
+ </row>
+ <row id="50038" trl="N">
+  <value column="Name" original="Cost BOM Multi Level Review">Cost BOM Multi Level Review</value>
+  <value column="Description" original="Cost BOM Multi Level Review">Cost BOM Multi Level Review</value>
+ </row>
+ <row id="50040" trl="N">
+  <value column="Name" original="Manufacturing_Order_BOMLine_Component ** TEMPLATE **">Manufacturing_Order_BOMLine_Component ** TEMPLATE **</value>
+  <value column="Description" original="Manufacturing Order BOM Line">Manufacturing Order BOM Line</value>
+ </row>
+ <row id="50041" trl="N">
+  <value column="Name" original="Manufacturing_Order_BOM_Header ** TEMPLATE **">Manufacturing_Order_BOM_Header ** TEMPLATE **</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50042" trl="N">
+  <value column="Name" original="Manufacturing_Order_Workflow_Header ** TEMPLATE **">Manufacturing_Order_Workflow_Header ** TEMPLATE **</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50043" trl="N">
+  <value column="Name" original="Manufacturing_Order_Node_Product ** TEMPLATE **">Manufacturing_Order_Node_Product ** TEMPLATE **</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50044" trl="N">
+  <value column="Name" original="Manufacturing_Order_BOMLine_Packing** TEMPLATE **">Manufacturing_Order_BOMLine_Packing** TEMPLATE **</value>
+  <value column="Description" original="Manufacturing Order BOM Line">Manufacturing Order BOM Line</value>
+ </row>
+ <row id="50045" trl="N">
+  <value column="Name" original="Manufacturing_Order_BOM_Header_Packing ** TEMPLATE **">Manufacturing_Order_BOM_Header_Packing ** TEMPLATE **</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50051" trl="N">
+  <value column="Name" original="Accounting Fact Reconciliation">Accounting Fact Reconciliation</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="50057" trl="N">
+  <value column="Name" original="Indented Bill of Material">Indented Bill of Material</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="200000" trl="N">
+  <value column="Name" original="BOM Line">BOM Line</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="200001" trl="N">
+  <value column="Name" original="Single Level BOM">Single Level BOM</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="200002" trl="N">
+  <value column="Name" original="1099 Extract">1099 Extract</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="200005" trl="N">
+  <value column="Name" original="Bank Register Report">Bank Register Report</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="200006" trl="N">
+  <value column="Name" original="Product/Component Where Used">Product/Component Where Used</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="200007" trl="N">
+  <value column="Name" original="Simple Fact View">Simple Fact View</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="200008" trl="N">
+  <value column="Name" original="Complex Fact View">Complex Fact View</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="N" uuid="d26b0752-dd3b-4c22-bd23-4e4873d8c072">
+  <value column="Name" original="Production Report">Production Report</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="N" uuid="ae30f5f8-4e50-4315-bd5e-04fff4030b32">
+  <value column="Name" original="Quote Report Format">Quote Report Format</value>
+  <value column="Description" original="Quote Report Format">Quote Report Format</value>
+ </row>
+ <row trl="N" uuid="a42f815f-d448-495d-874a-386441794f9e">
+  <value column="Name" original="RV_LBR_InvoicePayschedule">RV_LBR_InvoicePayschedule</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="N" uuid="8d58bdd5-2b5c-45ba-a52e-52c5cded839a">
+  <value column="Name" original="RV_LBR_Boleto">RV_LBR_Boleto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="N" uuid="a8801a62-152b-4f89-8a93-d1e3b35e19e8">
+  <value column="Name" original="Requisition Print">Requisition Print</value>
+  <value column="Description" original="Requisition Print">Requisition Print</value>
+ </row>
+ <row trl="N" uuid="226a3ae2-0048-487c-86d4-3316b23827c5">
+  <value column="Name" original="RequisitionLine">RequisitionLine</value>
+  <value column="Description" original="Requisition Line Print">Requisition Line Print</value>
+ </row>
+ <row id="2000011" trl="N">
+  <value column="Name" original="Requisições em Aberto">Requisições em Aberto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000012" trl="N">
+  <value column="Name" original="Valor da Transação de Produto">Valor da Transação de Produto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000013" trl="N">
+  <value column="Name" original="Listagem de Produtos por Categoria">Listagem de Produtos por Categoria</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000014" trl="N">
+  <value column="Name" original="Listagem de Parceiro de Negócios">Listagem de Parceiro de Negócios</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000015" trl="N">
+  <value column="Name" original="Pedido">Pedido</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000016" trl="N">
+  <value column="Name" original="Detalhe do Livro Caixa">Detalhe do Livro Caixa</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000017" trl="N">
+  <value column="Name" original="Itens em Aberto">Itens em Aberto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000019" trl="N">
+  <value column="Name" original="Detalhe de Formato de Impressão">Detalhe de Formato de Impressão</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000021" trl="N">
+  <value column="Name" original="Detalhes de Armazenagem">Detalhes de Armazenagem</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000032" trl="N">
+  <value column="Name" original="Listagem de elemento de contas">Listagem de elemento de contas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000033" trl="N">
+  <value column="Name" original="Relatório de Reabastecimento">Relatório de Reabastecimento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000034" trl="N">
+  <value column="Name" original="Elemento de Contas">Elemento de Contas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000036" trl="N">
+  <value column="Name" original="Classificação por Vencimento">Classificação por Vencimento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000037" trl="N">
+  <value column="Name" original="Relatório de Avaliação de Estoques">Relatório de Avaliação de Estoques</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000038" trl="N">
+  <value column="Name" original="Detalhes de Transação">Detalhes de Transação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000039" trl="N">
+  <value column="Name" original="Detalhes de Confirmações em Aberto">Detalhes de Confirmações em Aberto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000040" trl="N">
+  <value column="Name" original="UDM">UDM</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000041" trl="N">
+  <value column="Name" original="Resumo das Transações de Produtos">Resumo das Transações de Produtos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000042" trl="N">
+  <value column="Name" original="Confirmações em Aberto">Confirmações em Aberto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000044" trl="N">
+  <value column="Name" original="Impostos de Fatura">Impostos de Fatura</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000045" trl="N">
+  <value column="Name" original="Detalhes de Pagamentos">Detalhes de Pagamentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000046" trl="N">
+  <value column="Name" original="Fatura">Fatura</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000047" trl="N">
+  <value column="Name" original="Remessa/Recebimento">Remessa/Recebimento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000049" trl="N">
+  <value column="Name" original="Pagamento">Pagamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000051" trl="N">
+  <value column="Name" original="Balancete de Verificação">Balancete de Verificação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000052" trl="N">
+  <value column="Name" original="Detalhes de Fatos Contábeis">Detalhes de Fatos Contábeis</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000054" trl="N">
+  <value column="Name" original="Nota Fiscal">Nota Fiscal</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000055" trl="N">
+  <value column="Name" original="Parceiro de Negócios Aberto">Parceiro de Negócios Aberto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000058" trl="N">
+  <value column="Name" original="Faturar Ganhos Não Realizados/Perdas">Faturar Ganhos Não Realizados/Perdas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000059" trl="N">
+  <value column="Name" original="Transações de Pedidos">Transações de Pedidos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000060" trl="N">
+  <value column="Name" original="Detalhes do Parceiro de Negócios">Detalhes do Parceiro de Negócios</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000067" trl="N">
+  <value column="Name" original="Seleção de Fornecedor">Seleção de Fornecedor</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000069" trl="N">
+  <value column="Name" original="Cliques Mensais">Cliques Mensais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000070" trl="N">
+  <value column="Name" original="Cliques não Processados">Cliques não Processados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000071" trl="N">
+  <value column="Name" original="Detalhe de Cálculo de Comissão">Detalhe de Cálculo de Comissão</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000072" trl="N">
+  <value column="Name" original="Transações de Faturamento (Contábil)">Transações de Faturamento (Contábil)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000073" trl="N">
+  <value column="Name" original="Detalhes de Faturamento &amp; Margem" xml:space="preserve"><![CDATA[Detalhes de Faturamento & Margem]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000074" trl="N">
+  <value column="Name" original="Fatura Diária">Fatura Diária</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000075" trl="N">
+  <value column="Name" original="Faturas Semanais">Faturas Semanais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000076" trl="N">
+  <value column="Name" original="Fat. Semanal p/ Categ. Prod.">Fat. Semanal p/ Categ. Prod.</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000077" trl="N">
+  <value column="Name" original="Faturas Mensais">Faturas Mensais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000078" trl="N">
+  <value column="Name" original="Fat. Mensal p/ Categ. Prod.">Fat. Mensal p/ Categ. Prod.</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000079" trl="N">
+  <value column="Name" original="Fatura Mensal de Fornecedor">Fatura Mensal de Fornecedor</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000080" trl="N">
+  <value column="Name" original="Fatura Mensal de Produtos">Fatura Mensal de Produtos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000081" trl="N">
+  <value column="Name" original="Fatura Trimestral por Cliente e por Fornecedor">Fatura Trimestral por Cliente e por Fornecedor</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000082" trl="N">
+  <value column="Name" original="Fatura Trimestral por Cliente e por Produto">Fatura Trimestral por Cliente e por Produto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000083" trl="N">
+  <value column="Name" original="Quarter Invoice Product">Quarter Invoice Product</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000084" trl="N">
+  <value column="Name" original="SdC não respondida">SdC não respondida</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000085" trl="N">
+  <value column="Name" original="Resposta de SdC">Resposta de SdC</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000086" trl="N">
+  <value column="Name" original="Alocação">Alocação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000087" trl="N">
+  <value column="Name" original="Faturas Não Alocadas">Faturas Não Alocadas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000088" trl="N">
+  <value column="Name" original="Pagamentos Não Alocado">Pagamentos Não Alocado</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000089" trl="N">
+  <value column="Name" original="Pagamentos Não Conciliados">Pagamentos Não Conciliados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000090" trl="N">
+  <value column="Name" original="Referência de Material">Referência de Material</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000091" trl="N">
+  <value column="Name" original="Margem de Projeto (Ordem de Trabalho)">Margem de Projeto (Ordem de Trabalho)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000092" trl="N">
+  <value column="Name" original="Relatório de Ciclo de Projeto">Relatório de Ciclo de Projeto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000094" trl="N">
+  <value column="Name" original="Resumo de Custo de Produto">Resumo de Custo de Produto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000095" trl="N">
+  <value column="Name" original="Custeio de Produto">Custeio de Produto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000096" trl="N">
+  <value column="Name" original="Detalhe de Custo de Produto">Detalhe de Custo de Produto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000097" trl="N">
+  <value column="Name" original="Períodos de Fatos Contábeis">Períodos de Fatos Contábeis</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000098" trl="N">
+  <value column="Name" original="Ativos de Clientes">Ativos de Clientes</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000099" trl="N">
+  <value column="Name" original="Detalhes de Entrega de Ativos">Detalhes de Entrega de Ativos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000100" trl="N">
+  <value column="Name" original="Fornecimento de Ativos Mensal">Fornecimento de Ativos Mensal</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000101" trl="N">
+  <value column="Name" original="Detalhes de Transação">Detalhes de Transação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000102" trl="N">
+  <value column="Name" original="Conjunto de Atributos">Conjunto de Atributos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000103" trl="N">
+  <value column="Name" original="Linha Nota Fiscal">Linha Nota Fiscal</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000104" trl="N">
+  <value column="Name" original="Organização">Organização</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000105" trl="N">
+  <value column="Name" original="AD_OrgInfo">AD_OrgInfo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000106" trl="N">
+  <value column="Name" original="M_ProductPrice">M_ProductPrice</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000107" trl="N">
+  <value column="Name" original="Categoria de Produto">Categoria de Produto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000108" trl="N">
+  <value column="Name" original="Relatório de Categoria de Produtos">Relatório de Categoria de Produtos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000109" trl="N">
+  <value column="Name" original="Esquema Contábil">Esquema Contábil</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000110" trl="N">
+  <value column="Name" original="Elemento">Elemento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000111" trl="N">
+  <value column="Name" original="Instância do Conjunto de Atributos">Instância do Conjunto de Atributos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000112" trl="N">
+  <value column="Name" original="Valor de Atributo">Valor de Atributo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000113" trl="N">
+  <value column="Name" original="Grupo de Parceiros">Grupo de Parceiros</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000114" trl="N">
+  <value column="Name" original="C_Invoice_Header_v">C_Invoice_Header_v</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000115" trl="N">
+  <value column="Name" original="Relatório Produção Diário">Relatório Produção Diário</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000117" trl="N">
+  <value column="Name" original="Linha de Remessa/Recebimento">Linha de Remessa/Recebimento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000119" trl="N">
+  <value column="Name" original="Localização do Parceiro">Localização do Parceiro</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000122" trl="N">
+  <value column="Name" original="Relatório Titular/Dependente">Relatório Titular/Dependente</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000127" trl="N">
+  <value column="Name" original="M_InOut_Header_v">M_InOut_Header_v</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000128" trl="N">
+  <value column="Name" original="Inventory Physical Line (Example) &amp;Copiar Registro 16031246" xml:space="preserve"><![CDATA[Inventory Physical Line (Example) &Copiar Registro 16031246]]></value>
+  <value column="Description" original="Example">Example</value>
+ </row>
+ <row id="2000129" trl="N">
+  <value column="Name" original="Inventory Physical Hdr (Example) &amp;Copiar Registro 1579775" xml:space="preserve"><![CDATA[Inventory Physical Hdr (Example) &Copiar Registro 1579775]]></value>
+  <value column="Description" original="Example">Example</value>
+ </row>
+ <row id="2000130" trl="N">
+  <value column="Name" original="Armazém">Armazém</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000133" trl="N">
+  <value column="Name" original="Linha de Ordem de Vendas">Linha de Ordem de Vendas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000134" trl="N">
+  <value column="Name" original="Movimentação de Estoque">Movimentação de Estoque</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000135" trl="N">
+  <value column="Name" original="Fatos Contábeis Diários">Fatos Contábeis Diários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000136" trl="N">
+  <value column="Name" original="Relatório de Sugestão de Compras">Relatório de Sugestão de Compras</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000137" trl="N">
+  <value column="Name" original="Localizador">Localizador</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000138" trl="N">
+  <value column="Name" original="Relatório de Armazenagem">Relatório de Armazenagem</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000143" trl="N">
+  <value column="Name" original="Detalhes de Entrega">Detalhes de Entrega</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000145" trl="N">
+  <value column="Name" original="Detalhes do Recebimento de Material">Detalhes do Recebimento de Material</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000147" trl="N">
+  <value column="Name" original="Relatório de Ordens">Relatório de Ordens</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000148" trl="N">
+  <value column="Name" original="Relatório de Composição de Bens">Relatório de Composição de Bens</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000149" trl="N">
+  <value column="Name" original="Relatório de Quantidade de Bens por Sede">Relatório de Quantidade de Bens por Sede</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000150" trl="N">
+  <value column="Name" original="Relatório Cadastro Produtos">Relatório Cadastro Produtos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000152" trl="N">
+  <value column="Name" original="Usuário/Contato">Usuário/Contato</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000157" trl="N">
+  <value column="Name" original="Detalhes do Pedido">Detalhes do Pedido</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000158" trl="N">
+  <value column="Name" original="Pedidos em Aberto">Pedidos em Aberto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000162" trl="N">
+  <value column="Name" original="Linha de Produção">Linha de Produção</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000164" trl="N">
+  <value column="Name" original="Linha de Ordem de Vendas_2">Linha de Ordem de Vendas_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000165" trl="N">
+  <value column="Name" original="Produção">Produção</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000166" trl="N">
+  <value column="Name" original="Relatório de Duplicidade">Relatório de Duplicidade</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000170" trl="N">
+  <value column="Name" original="Relatório de Utilização de Componentes">Relatório de Utilização de Componentes</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000172" trl="N">
+  <value column="Name" original="Relatório de Informações do Lote">Relatório de Informações do Lote</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000173" trl="N">
+  <value column="Name" original="Item de Formato de Impressão">Item de Formato de Impressão</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000179" trl="N">
+  <value column="Name" original="Relatório de Entradas e Saídas">Relatório de Entradas e Saídas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000180" trl="N">
+  <value column="Name" original="Relatorio de Alunos Matriculados">Relatorio de Alunos Matriculados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000181" trl="N">
+  <value column="Name" original="Relatorio de Baias">Relatorio de Baias</value>
+  <value column="Description" original="Relatorio de Baias">Relatorio de Baias</value>
+ </row>
+ <row id="2000183" trl="N">
+  <value column="Name" original="Relatório de Proprietários">Relatório de Proprietários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000185" trl="N">
+  <value column="Name" original="lcr_daf">lcr_daf</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000188" trl="N">
+  <value column="Name" original="Relatório de Despesas">Relatório de Despesas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000190" trl="N">
+  <value column="Name" original="Relatório de Garantia do Produto">Relatório de Garantia do Produto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000191" trl="N">
+  <value column="Name" original="Relatório de Vida Útil">Relatório de Vida Útil</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000192" trl="N">
+  <value column="Name" original="Relatório de Entradas e Saídas Sintético">Relatório de Entradas e Saídas Sintético</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000194" trl="N">
+  <value column="Name" original="Relatório de Responsáveis">Relatório de Responsáveis</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000195" trl="N">
+  <value column="Name" original="Relatório de Movimentação Atual">Relatório de Movimentação Atual</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000197" trl="N">
+  <value column="Name" original="lcr_product_v">lcr_product_v</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000200" trl="N">
+  <value column="Name" original="C_Order_Header_v">C_Order_Header_v</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000204" trl="N">
+  <value column="Name" original="Relatório de Detalhes do Estoque">Relatório de Detalhes do Estoque</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000208" trl="N">
+  <value column="Name" original="Detalhes das Compras Mensais">Detalhes das Compras Mensais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000209" trl="N">
+  <value column="Name" original="Detalhes das Entradas Diárias">Detalhes das Entradas Diárias</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000210" trl="N">
+  <value column="Name" original="Relatório Daf a Pagar">Relatório Daf a Pagar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000212" trl="N">
+  <value column="Name" original="C_OrderTax">C_OrderTax</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000215" trl="N">
+  <value column="Name" original="Pedido_3">Pedido_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000216" trl="N">
+  <value column="Name" original="Linha de Ordem de Vendas_3">Linha de Ordem de Vendas_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000218" trl="N">
+  <value column="Name" original="Detalhes das Saídas Diárias">Detalhes das Saídas Diárias</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000219" trl="N">
+  <value column="Name" original="Detalhes das Saídas Mensais">Detalhes das Saídas Mensais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000220" trl="N">
+  <value column="Name" original="Resumo das Saídas Mensais">Resumo das Saídas Mensais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000221" trl="N">
+  <value column="Name" original="Contas à Receber Hipismo">Contas à Receber Hipismo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000223" trl="N">
+  <value column="Name" original="Relatório de Aniversariantes">Relatório de Aniversariantes</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000224" trl="N">
+  <value column="Name" original="Contas à Pagar/Pagas">Contas à Pagar/Pagas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000225" trl="N">
+  <value column="Name" original="Demonstrativo Financeiro">Demonstrativo Financeiro</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000226" trl="N">
+  <value column="Name" original="Contas à Receber Cantina">Contas à Receber Cantina</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000227" trl="N">
+  <value column="Name" original="Contas Recebidas Cantina">Contas Recebidas Cantina</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000228" trl="N">
+  <value column="Name" original="Contas Recebidas Hipismo">Contas Recebidas Hipismo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000231" trl="N">
+  <value column="Name" original="Contas Recebidas Estabulação">Contas Recebidas Estabulação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000232" trl="N">
+  <value column="Name" original="Contas à Receber Estabulação">Contas à Receber Estabulação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000233" trl="N">
+  <value column="Name" original="Relatório Movimentação de Bens">Relatório Movimentação de Bens</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000234" trl="N">
+  <value column="Name" original="Relatório de Aprovação de Documentos">Relatório de Aprovação de Documentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000235" trl="N">
+  <value column="Name" original="Contas à Receber">Contas à Receber</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000236" trl="N">
+  <value column="Name" original="Contas Recebidas">Contas Recebidas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000237" trl="N">
+  <value column="Name" original="Relatório de Pedidos Aprovados e Pagos">Relatório de Pedidos Aprovados e Pagos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000238" trl="N">
+  <value column="Name" original="Transação de Estoque">Transação de Estoque</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="N" uuid="e54e9736-27c8-429c-9768-a7eb78ba1665">
+  <value column="Name" original="Production Line Report">Production Line Report</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000241" trl="N">
+  <value column="Name" original="Solicitação de Compras">Solicitação de Compras</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000245" trl="N">
+  <value column="Name" original="Storage per Product">Storage per Product</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000247" trl="N">
+  <value column="Name" original="Order Detail Mobile">Order Detail Mobile</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000248" trl="N">
+  <value column="Name" original="Campo de Formato">Campo de Formato</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000264" trl="N">
+  <value column="Name" original="Histórico de Bens">Histórico de Bens</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000266" trl="N">
+  <value column="Name" original="Relatório Bens Aguardando Confirmação">Relatório Bens Aguardando Confirmação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000267" trl="N">
+  <value column="Name" original="Relatório Controle de Garantias dos Bens">Relatório Controle de Garantias dos Bens</value>
+  <value column="Description" original="Relatório Controle de Garantias dos Bens">Relatório Controle de Garantias dos Bens</value>
+ </row>
+ <row id="2000268" trl="N">
+  <value column="Name" original="Contas à pagar/pagas Analítico">Contas à pagar/pagas Analítico</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000270" trl="N">
+  <value column="Name" original="Relatório de Bens e Composições">Relatório de Bens e Composições</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000271" trl="N">
+  <value column="Name" original="Contas à Pagar/Pagas">Contas à Pagar/Pagas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000272" trl="N">
+  <value column="Name" original="Relatório Produção Diário_1">Relatório Produção Diário_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000274" trl="N">
+  <value column="Name" original="Relatório de Confirmação de Recebimento">Relatório de Confirmação de Recebimento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000276" trl="N">
+  <value column="Name" original="Bem Tombado">Bem Tombado</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000277" trl="N">
+  <value column="Name" original="Relatório de Descarte de Ativos">Relatório de Descarte de Ativos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000278" trl="N">
+  <value column="Name" original="Relatório de Aprovação de Produtos">Relatório de Aprovação de Produtos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000281" trl="N">
+  <value column="Name" original="Localização Atual de Bens">Localização Atual de Bens</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000282" trl="N">
+  <value column="Name" original="Localizador_2">Localizador_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000283" trl="N">
+  <value column="Name" original="Aluno">Aluno</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000284" trl="N">
+  <value column="Name" original="Remessa de Ativo">Remessa de Ativo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000285" trl="N">
+  <value column="Name" original="Pagamento_2">Pagamento_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000286" trl="N">
+  <value column="Name" original="Controle de Número de Série">Controle de Número de Série</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000287" trl="N">
+  <value column="Name" original="M_AttributeUse">M_AttributeUse</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000288" trl="N">
+  <value column="Name" original="Relatório de Responsáveis">Relatório de Responsáveis</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000289" trl="N">
+  <value column="Name" original="A_Asset_Use">A_Asset_Use</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000290" trl="N">
+  <value column="Name" original="Relatório de Auditoria de Ativos">Relatório de Auditoria de Ativos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000306" trl="N">
+  <value column="Name" original="Relatório de Código de Barras Cadastrados">Relatório de Código de Barras Cadastrados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000307" trl="N">
+  <value column="Name" original="Aprovação de Documentos Analítico">Aprovação de Documentos Analítico</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000309" trl="N">
+  <value column="Name" original="Invoice_Header  ** -1 ** &amp;Copiar Registro 30870750" xml:space="preserve"><![CDATA[Invoice_Header  ** -1 ** &Copiar Registro 30870750]]></value>
+  <value column="Description" original="Standard Invoice Header">Standard Invoice Header</value>
+ </row>
+ <row id="2000310" trl="N">
+  <value column="Name" original="Localização Atual de Bens_1">Localização Atual de Bens_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000311" trl="N">
+  <value column="Name" original="Localização Atual de Bens_2">Localização Atual de Bens_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000312" trl="N">
+  <value column="Name" original="Relatório Consumo Interno/Bonificação">Relatório Consumo Interno/Bonificação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000313" trl="N">
+  <value column="Name" original="Verbas Projeto">Verbas Projeto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000314" trl="N">
+  <value column="Name" original="Projeto">Projeto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000315" trl="N">
+  <value column="Name" original="Projeto_2">Projeto_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000316" trl="N">
+  <value column="Name" original="Linha de Requisição">Linha de Requisição</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000317" trl="N">
+  <value column="Name" original="Transações de Pedidos_1">Transações de Pedidos_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000318" trl="N">
+  <value column="Name" original="Linha de Ordem de Vendas_4">Linha de Ordem de Vendas_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000319" trl="N">
+  <value column="Name" original="Cavalo">Cavalo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000320" trl="N">
+  <value column="Name" original="Linha de Remessa/Recebimento_2">Linha de Remessa/Recebimento_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000322" trl="N">
+  <value column="Name" original="C_OrderTax_2">C_OrderTax_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000323" trl="N">
+  <value column="Name" original="Remessa/Recebimento_2">Remessa/Recebimento_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000324" trl="N">
+  <value column="Name" original="Localização Atual de Bens_3">Localização Atual de Bens_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000325" trl="N">
+  <value column="Name" original="Localização Atual de Bens_4">Localização Atual de Bens_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000328" trl="N">
+  <value column="Name" original="Linha de Ordem de Vendas_5">Linha de Ordem de Vendas_5</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000329" trl="N">
+  <value column="Name" original="Linha de Ordem de Vendas_6">Linha de Ordem de Vendas_6</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000332" trl="N">
+  <value column="Name" original="lcr_dafproject">lcr_dafproject</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000333" trl="N">
+  <value column="Name" original="Projeto_3">Projeto_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000336" trl="N">
+  <value column="Name" original="lcr_dafproject_v">lcr_dafproject_v</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000337" trl="N">
+  <value column="Name" original="Relatório de Bens e Composições_1">Relatório de Bens e Composições_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000338" trl="N">
+  <value column="Name" original="Remessa/Recebimento_3">Remessa/Recebimento_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000339" trl="N">
+  <value column="Name" original="Remessa/Recebimento_4">Remessa/Recebimento_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000340" trl="N">
+  <value column="Name" original="M_InOut_Header_v_2">M_InOut_Header_v_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000342" trl="N">
+  <value column="Name" original="Pedido_5">Pedido_5</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000343" trl="N">
+  <value column="Name" original="lcr_dafproject_v_2">lcr_dafproject_v_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000344" trl="N">
+  <value column="Name" original="lcr_dafproject_v_3">lcr_dafproject_v_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000345" trl="N">
+  <value column="Name" original="Remessa/Recebimento_5">Remessa/Recebimento_5</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000346" trl="N">
+  <value column="Name" original="Remessa/Recebimento_6">Remessa/Recebimento_6</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000347" trl="N">
+  <value column="Name" original="Linha de Ordem de Vendas_7">Linha de Ordem de Vendas_7</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000348" trl="N">
+  <value column="Name" original="M_InOut_Header_v_3">M_InOut_Header_v_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000349" trl="N">
+  <value column="Name" original="Relatório de Bens e Composições_2">Relatório de Bens e Composições_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000350" trl="N">
+  <value column="Name" original="M_InOut_Header_v_4">M_InOut_Header_v_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000351" trl="N">
+  <value column="Name" original="Ciclo de Projeto">Ciclo de Projeto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000352" trl="N">
+  <value column="Name" original="M_InOut_Header_v_5">M_InOut_Header_v_5</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000353" trl="N">
+  <value column="Name" original="Localização Atual de Bens_5">Localização Atual de Bens_5</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000354" trl="N">
+  <value column="Name" original="Localização Atual de Bens_6">Localização Atual de Bens_6</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000355" trl="N">
+  <value column="Name" original="C_Order_Header_v_2">C_Order_Header_v_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000356" trl="N">
+  <value column="Name" original="M_InOut_Header_v_6">M_InOut_Header_v_6</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000357" trl="N">
+  <value column="Name" original="Linha de Remessa/Recebimento_3">Linha de Remessa/Recebimento_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000358" trl="N">
+  <value column="Name" original="C_OrderTax_3">C_OrderTax_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000359" trl="N">
+  <value column="Name" original="M_InOut_Header_v_7">M_InOut_Header_v_7</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000360" trl="N">
+  <value column="Name" original="AD_Document_Action_Access">AD_Document_Action_Access</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000361" trl="N">
+  <value column="Name" original="Localização Atual de Bens_7">Localização Atual de Bens_7</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000362" trl="N">
+  <value column="Name" original="lcr_agendamento">lcr_agendamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000363" trl="N">
+  <value column="Name" original="Localização Atual de Bens_8">Localização Atual de Bens_8</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000364" trl="N">
+  <value column="Name" original="lcr_product_info">lcr_product_info</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000366" trl="N">
+  <value column="Name" original="Listagem de Produtos por Categoria_1">Listagem de Produtos por Categoria_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000367" trl="N">
+  <value column="Name" original="Relatório Alteração de Serial do Ativo">Relatório Alteração de Serial do Ativo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000368" trl="N">
+  <value column="Name" original="Projeto_4">Projeto_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000369" trl="N">
+  <value column="Name" original="Pedido_6">Pedido_6</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000370" trl="N">
+  <value column="Name" original="Relatório de DAS por Conta">Relatório de DAS por Conta</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000372" trl="N">
+  <value column="Name" original="C_Order_Header_v_3">C_Order_Header_v_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000373" trl="N">
+  <value column="Name" original="Pagamento_3">Pagamento_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000374" trl="N">
+  <value column="Name" original="Relatório de Confirmação de Ativos">Relatório de Confirmação de Ativos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000375" trl="N">
+  <value column="Name" original="Verbas Projeto_2">Verbas Projeto_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000376" trl="N">
+  <value column="Name" original="Listagem de Usuários por papel">Listagem de Usuários por papel</value>
+  <value column="Description" original="Listagem de Usuários por papel">Listagem de Usuários por papel</value>
+ </row>
+ <row id="2000377" trl="N">
+  <value column="Name" original="Papel (Função)">Papel (Função)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000378" trl="N">
+  <value column="Name" original="Usuário/Contato_2">Usuário/Contato_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000379" trl="N">
+  <value column="Name" original="AD_Process_Trl">AD_Process_Trl</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000382" trl="N">
+  <value column="Name" original="Relatório Consumo Interno/Bonificação_1">Relatório Consumo Interno/Bonificação_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000383" trl="N">
+  <value column="Name" original="Listagem de Parceiro de Negócios_1">Listagem de Parceiro de Negócios_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000384" trl="N">
+  <value column="Name" original="Fatura_2">Fatura_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000385" trl="N">
+  <value column="Name" original="Fatura_3">Fatura_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000386" trl="N">
+  <value column="Name" original="Informações de Contato do Usuário">Informações de Contato do Usuário</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000387" trl="N">
+  <value column="Name" original="Requisições em Aberto_1">Requisições em Aberto_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000388" trl="N">
+  <value column="Name" original="Relatório de Bens e Composições_3">Relatório de Bens e Composições_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000389" trl="N">
+  <value column="Name" original="Requisição">Requisição</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000390" trl="N">
+  <value column="Name" original="Resposta de SdC">Resposta de SdC</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000391" trl="N">
+  <value column="Name" original="SdC">SdC</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000392" trl="N">
+  <value column="Name" original="Linha de Fatura">Linha de Fatura</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000393" trl="N">
+  <value column="Name" original="Contas à Pagar/Pagas_1">Contas à Pagar/Pagas_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000394" trl="N">
+  <value column="Name" original="Pedido_7">Pedido_7</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000395" trl="N">
+  <value column="Name" original="Lote DAF">Lote DAF</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000396" trl="N">
+  <value column="Name" original="Controle de Serviços - Hipica">Controle de Serviços - Hipica</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000397" trl="N">
+  <value column="Name" original="lcr_daforder">lcr_daforder</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000398" trl="N">
+  <value column="Name" original="Requisições em Aberto_2">Requisições em Aberto_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000399" trl="N">
+  <value column="Name" original="Histórico de Bens_1">Histórico de Bens_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000400" trl="N">
+  <value column="Name" original="Linha de Resposta da SdC">Linha de Resposta da SdC</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000401" trl="N">
+  <value column="Name" original="Solicitação">Solicitação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000402" trl="N">
+  <value column="Name" original="Requisições em Aberto_3">Requisições em Aberto_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000403" trl="N">
+  <value column="Name" original="Requisições em Aberto_4">Requisições em Aberto_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000404" trl="N">
+  <value column="Name" original="Relatório Andamento de Requisição">Relatório Andamento de Requisição</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000405" trl="N">
+  <value column="Name" original="Andamento da Requisição de Compra">Andamento da Requisição de Compra</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000406" trl="N">
+  <value column="Name" original="Relatório de Avaliação de Estoques_1">Relatório de Avaliação de Estoques_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000407" trl="N">
+  <value column="Name" original="Pedido_8">Pedido_8</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000408" trl="N">
+  <value column="Name" original="Relatório Agrupamento de Daf">Relatório Agrupamento de Daf</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000409" trl="N">
+  <value column="Name" original="Relatório Estado Daf">Relatório Estado Daf</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000411" trl="N">
+  <value column="Name" original="Relatório Ativos Não Confirmados">Relatório Ativos Não Confirmados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000412" trl="N">
+  <value column="Name" original="Relatório de Produtos a Vencer">Relatório de Produtos a Vencer</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000413" trl="N">
+  <value column="Name" original="Relatório Ativos Não Confirmados">Relatório Ativos Não Confirmados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000414" trl="N">
+  <value column="Name" original="SdC_2">SdC_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000415" trl="N">
+  <value column="Name" original="Pedido_9">Pedido_9</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000416" trl="N">
+  <value column="Name" original="Pedido_10">Pedido_10</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000419" trl="N">
+  <value column="Name" original="Contas à pagar/pagas Analítico_2">Contas à pagar/pagas Analítico_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000420" trl="N">
+  <value column="Name" original="Contas à pagar/pagas Analítico_3">Contas à pagar/pagas Analítico_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000421" trl="N">
+  <value column="Name" original="Fatura_4">Fatura_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000423" trl="N">
+  <value column="Name" original="Linha de Ordem de Vendas_8">Linha de Ordem de Vendas_8</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000425" trl="N">
+  <value column="Name" original="Linha de Requisição_2">Linha de Requisição_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000426" trl="N">
+  <value column="Name" original="Linha de Requisição_3">Linha de Requisição_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000427" trl="N">
+  <value column="Name" original="Transações de Pedidos_2">Transações de Pedidos_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000428" trl="N">
+  <value column="Name" original="Fatura_5">Fatura_5</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000430" trl="N">
+  <value column="Name" original="Histórico de Bens_2">Histórico de Bens_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000432" trl="N">
+  <value column="Name" original="Requisição_2">Requisição_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000433" trl="N">
+  <value column="Name" original="Solicitação_2">Solicitação_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000435" trl="N">
+  <value column="Name" original="Listagem de Produtos por Categoria_2">Listagem de Produtos por Categoria_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000436" trl="N">
+  <value column="Name" original="M_ProductPrice_2">M_ProductPrice_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000437" trl="N">
+  <value column="Name" original="Transação de Estoque_2">Transação de Estoque_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000438" trl="N">
+  <value column="Name" original="Relatório de Avaliação de Estoques_2">Relatório de Avaliação de Estoques_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000439" trl="N">
+  <value column="Name" original="Pedido_12">Pedido_12</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000440" trl="N">
+  <value column="Name" original="Requisições em Aberto_5">Requisições em Aberto_5</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000441" trl="N">
+  <value column="Name" original="Listagem de Produtos por Categoria_3">Listagem de Produtos por Categoria_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000442" trl="N">
+  <value column="Name" original="Linha de Requisição_4">Linha de Requisição_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000445" trl="N">
+  <value column="Name" original="Relatório de Aprovação de Documentos_1">Relatório de Aprovação de Documentos_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000448" trl="N">
+  <value column="Name" original="Linha de Requisição_5">Linha de Requisição_5</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000450" trl="N">
+  <value column="Name" original="Relatório de Agendamento/Horário">Relatório de Agendamento/Horário</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000452" trl="N">
+  <value column="Name" original="Andamento da Requisição de Venda">Andamento da Requisição de Venda</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000453" trl="N">
+  <value column="Name" original="Detalhes do Pedido em Aberto">Detalhes do Pedido em Aberto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000454" trl="N">
+  <value column="Name" original="Detalhes do Pedido em Aberto - Produto">Detalhes do Pedido em Aberto - Produto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000455" trl="N">
+  <value column="Name" original="C_RfQResponse_v">C_RfQResponse_v</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000456" trl="N">
+  <value column="Name" original="C_Order_Header_v_4">C_Order_Header_v_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000457" trl="N">
+  <value column="Name" original="Lote">Lote</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000458" trl="N">
+  <value column="Name" original="Andamento da Solicitação de Serviço">Andamento da Solicitação de Serviço</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000459" trl="N">
+  <value column="Name" original="Pedidos de Compra sem Fatura">Pedidos de Compra sem Fatura</value>
+  <value column="Description" original="Pedidos de Compra sem Fatura">Pedidos de Compra sem Fatura</value>
+ </row>
+ <row id="2000460" trl="N">
+  <value column="Name" original="Pedidos sem Fatura - Lembrete">Pedidos sem Fatura - Lembrete</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000461" trl="N">
+  <value column="Name" original="Relatório de Produtividade Diária (Usuário)_1">Relatório de Produtividade Diária (Usuário)_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000462" trl="N">
+  <value column="Name" original="Pedidos de Venda sem Fatura">Pedidos de Venda sem Fatura</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000463" trl="N">
+  <value column="Name" original="Relatório de Produtividade Diária (Usuário)">Relatório de Produtividade Diária (Usuário)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000464" trl="N">
+  <value column="Name" original="SdC_3">SdC_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000469" trl="N">
+  <value column="Name" original="C_Order_Header_v_6">C_Order_Header_v_6</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000471" trl="N">
+  <value column="Name" original="Relatório de Ordem de Serviço">Relatório de Ordem de Serviço</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000473" trl="N">
+  <value column="Name" original="M_Storage">M_Storage</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000474" trl="N">
+  <value column="Name" original="Relatório de Faturas por Pedido">Relatório de Faturas por Pedido</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000475" trl="N">
+  <value column="Name" original="Aprovação de Documentos">Aprovação de Documentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000676" trl="N">
+  <value column="Name" original="Requisition_Header  ** TEMPLATE **">Requisition_Header  ** TEMPLATE **</value>
+  <value column="Description" original="Standard Requisition Header">Standard Requisition Header</value>
+ </row>
+ <row id="2000677" trl="N">
+  <value column="Name" original="RequisitionLine_LineTax  ** TEMPLATE **">RequisitionLine_LineTax  ** TEMPLATE **</value>
+  <value column="Description" original="Standard Requisition&amp;Tax RequisitionLines" xml:space="preserve"><![CDATA[Standard Requisition&Tax RequisitionLines]]></value>
+ </row>
+ <row id="2000678" trl="N">
+  <value column="Name" original="Requisição_3">Requisição_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000679" trl="N">
+  <value column="Name" original="Controle de Serviços Pendentes - Hípica">Controle de Serviços Pendentes - Hípica</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000680" trl="N">
+  <value column="Name" original="Relatório de Controle de Manutenção - Analítico">Relatório de Controle de Manutenção - Analítico</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000682" trl="N">
+  <value column="Name" original="Solicitação_3">Solicitação_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000683" trl="N">
+  <value column="Name" original="M_Product_Trl">M_Product_Trl</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000684" trl="N">
+  <value column="Name" original="C_OrderTax_4">C_OrderTax_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000685" trl="N">
+  <value column="Name" original="Lote_2">Lote_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000686" trl="N">
+  <value column="Name" original="Armazém_2">Armazém_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000687" trl="N">
+  <value column="Name" original="Serviço do Cavalo">Serviço do Cavalo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000688" trl="N">
+  <value column="Name" original="Linha de Ordem de Vendas_9">Linha de Ordem de Vendas_9</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000689" trl="N">
+  <value column="Name" original="Aba">Aba</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000690" trl="N">
+  <value column="Name" original="Assinaturas dos Tópicos de SDC Desativadas">Assinaturas dos Tópicos de SDC Desativadas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000691" trl="N">
+  <value column="Name" original="RV_Unprocessed_2">RV_Unprocessed_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000692" trl="N">
+  <value column="Name" original="Ativos Recebidos nos Últimos 7 Dias">Ativos Recebidos nos Últimos 7 Dias</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000693" trl="N">
+  <value column="Name" original="RV_Unprocessed_4">RV_Unprocessed_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000694" trl="N">
+  <value column="Name" original="Detalhes do Pedido em Aberto ACEF">Detalhes do Pedido em Aberto ACEF</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000695" trl="N">
+  <value column="Name" original="Contas à Receber/Recebidas">Contas à Receber/Recebidas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000697" trl="N">
+  <value column="Name" original="Andamento da Requisição de Venda_1">Andamento da Requisição de Venda_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000698" trl="N">
+  <value column="Name" original="AD_Process_Access">AD_Process_Access</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000699" trl="N">
+  <value column="Name" original="BOM &amp; Formaula" xml:space="preserve"><![CDATA[BOM & Formaula]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000700" trl="N">
+  <value column="Name" original="Lista de Preço">Lista de Preço</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000701" trl="N">
+  <value column="Name" original="Versão da Lista de Preço">Versão da Lista de Preço</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000702" trl="N">
+  <value column="Name" original="Lote DAF_2">Lote DAF_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000703" trl="N">
+  <value column="Name" original="lcr_LoteDafUnion">lcr_LoteDafUnion</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000704" trl="N">
+  <value column="Name" original="Order">Order</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000705" trl="N">
+  <value column="Name" original="Relatório Processamento de DAFS">Relatório Processamento de DAFS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000706" trl="N">
+  <value column="Name" original="Projeto_5">Projeto_5</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000707" trl="N">
+  <value column="Name" original="Verbas Projeto_3">Verbas Projeto_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000708" trl="N">
+  <value column="Name" original="Acompanhamento das Solicitações">Acompanhamento das Solicitações</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000711" trl="N">
+  <value column="Name" original="Listagem de plaquetas usadas">Listagem de plaquetas usadas</value>
+  <value column="Description" original="Listagem de plaquetas usadas">Listagem de plaquetas usadas</value>
+ </row>
+ <row id="2000712" trl="N">
+  <value column="Name" original="Seqüência">Seqüência</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000713" trl="N">
+  <value column="Name" original="Diário de Caixa (Cash Journal)">Diário de Caixa (Cash Journal)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000715" trl="N">
+  <value column="Name" original="Verbas Projeto_4">Verbas Projeto_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000716" trl="N">
+  <value column="Name" original="Andamento das Requisições de Compra (Aguardando Requisição)">Andamento das Requisições de Compra (Aguardando Requisição)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000717" trl="N">
+  <value column="Name" original="Projeto_7">Projeto_7</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000718" trl="N">
+  <value column="Name" original="Daf_3">Daf_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000719" trl="N">
+  <value column="Name" original="Tópico de SdC">Tópico de SdC</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000720" trl="N">
+  <value column="Name" original="Produção_2">Produção_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000721" trl="N">
+  <value column="Name" original="Plano de Produção">Plano de Produção</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000723" trl="N">
+  <value column="Name" original="M_Storage_2">M_Storage_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000724" trl="N">
+  <value column="Name" original="Relatório de Sistemas/Serviços Por Usuário">Relatório de Sistemas/Serviços Por Usuário</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000725" trl="N">
+  <value column="Name" original="Resposta de SdC_2">Resposta de SdC_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000726" trl="N">
+  <value column="Name" original="Relatório Controle de Plaquetas">Relatório Controle de Plaquetas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000727" trl="N">
+  <value column="Name" original="Daf_5">Daf_5</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000728" trl="N">
+  <value column="Name" original="Lote DAF_3">Lote DAF_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000729" trl="N">
+  <value column="Name" original="Relatório de Reabastecimento Pendente">Relatório de Reabastecimento Pendente</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000730" trl="N">
+  <value column="Name" original="Relatório Daf Diário">Relatório Daf Diário</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000731" trl="N">
+  <value column="Name" original="Relatório Lote de Daf Diário">Relatório Lote de Daf Diário</value>
+  <value column="Description" original="Relatório Lote de Daf Diário">Relatório Lote de Daf Diário</value>
+ </row>
+ <row id="2000732" trl="N">
+  <value column="Name" original="Relatório Produtos não Aprovados">Relatório Produtos não Aprovados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000733" trl="N">
+  <value column="Name" original="lcr_LoteDafUnion_2">lcr_LoteDafUnion_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000734" trl="N">
+  <value column="Name" original="Linha de Projeto">Linha de Projeto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000735" trl="N">
+  <value column="Name" original="Serviços de cavalo Pendentes">Serviços de cavalo Pendentes</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000736" trl="N">
+  <value column="Name" original="lcr_ProjectTypeAmt">lcr_ProjectTypeAmt</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000737" trl="N">
+  <value column="Name" original="rv_lcr_OpenOrderDetails">rv_lcr_OpenOrderDetails</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000738" trl="N">
+  <value column="Name" original="Relatório de Produção">Relatório de Produção</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000740" trl="N">
+  <value column="Name" original="lcr_dafproject_2">lcr_dafproject_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000741" trl="N">
+  <value column="Name" original="Região de Vendas">Região de Vendas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000745" trl="N">
+  <value column="Name" original="rv_lcr_das_balance">rv_lcr_das_balance</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000749" trl="N">
+  <value column="Name" original="Linha de Requisição_6">Linha de Requisição_6</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000750" trl="N">
+  <value column="Name" original="Relatório Data Prometida da compra excedida - ACEF">Relatório Data Prometida da compra excedida - ACEF</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000751" trl="N">
+  <value column="Name" original="Formato de Impressão">Formato de Impressão</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000752" trl="N">
+  <value column="Name" original="Relatório Daf a Pagar">Relatório Daf a Pagar</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000753" trl="N">
+  <value column="Name" original="Linha de Fatura_2">Linha de Fatura_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000754" trl="N">
+  <value column="Name" original="Requisição_4">Requisição_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000757" trl="N">
+  <value column="Name" original="Assinante de SdC">Assinante de SdC</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000758" trl="N">
+  <value column="Name" original="Relatório Ativos Aguardando Confirmação">Relatório Ativos Aguardando Confirmação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000759" trl="N">
+  <value column="Name" original="PP_Product_BOMLine">PP_Product_BOMLine</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000761" trl="N">
+  <value column="Name" original="Relatório Detalhes de Estoque (Negativo)">Relatório Detalhes de Estoque (Negativo)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000762" trl="N">
+  <value column="Name" original="Linha de Remessa/Recebimento_4">Linha de Remessa/Recebimento_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000763" trl="N">
+  <value column="Name" original="Aprovação de Documento">Aprovação de Documento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000764" trl="N">
+  <value column="Name" original="Detalhes do Pedido em Aberto (Almox Alimentacao)">Detalhes do Pedido em Aberto (Almox Alimentacao)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000766" trl="N">
+  <value column="Name" original="lcr_dafproject_3">lcr_dafproject_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000768" trl="N">
+  <value column="Name" original="Tipo de Projeto">Tipo de Projeto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000769" trl="N">
+  <value column="Name" original="rv_lcr_das_balance_2">rv_lcr_das_balance_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000770" trl="N">
+  <value column="Name" original="lcr_LoteDafUnion_3">lcr_LoteDafUnion_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000771" trl="N">
+  <value column="Name" original="lcr_printlist_item">lcr_printlist_item</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000772" trl="N">
+  <value column="Name" original="Remessa/Recebimento_7">Remessa/Recebimento_7</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000773" trl="N">
+  <value column="Name" original="Verbas Projeto_5">Verbas Projeto_5</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000774" trl="N">
+  <value column="Name" original="Listagem de Produtos por Categoria_4">Listagem de Produtos por Categoria_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000775" trl="N">
+  <value column="Name" original="Fase de Projeto">Fase de Projeto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000776" trl="N">
+  <value column="Name" original="Dafs pagos por Tipo de Verba">Dafs pagos por Tipo de Verba</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000777" trl="N">
+  <value column="Name" original="Relatório 01 (Quantidade entregue maior do que a da Ordem)">Relatório 01 (Quantidade entregue maior do que a da Ordem)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000778" trl="N">
+  <value column="Name" original="Relatório 02 (qtyreserved &gt;  (qtyordered - qtydelivered))" xml:space="preserve"><![CDATA[Relatório 02 (qtyreserved >  (qtyordered - qtydelivered))]]></value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000779" trl="N">
+  <value column="Name" original="Relatório 03 (Ajuste da quantidade reservada em estoque)">Relatório 03 (Ajuste da quantidade reservada em estoque)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000780" trl="N">
+  <value column="Name" original="rv_lcr_das_balance_3">rv_lcr_das_balance_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000781" trl="N">
+  <value column="Name" original="Relatório de Estado da Solicitação">Relatório de Estado da Solicitação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000782" trl="N">
+  <value column="Name" original="lcr_dafproject_4">lcr_dafproject_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000783" trl="N">
+  <value column="Name" original="lcr_daforder_2">lcr_daforder_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000784" trl="N">
+  <value column="Name" original="Relatório Ordens em Aberto por Armazém">Relatório Ordens em Aberto por Armazém</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000785" trl="N">
+  <value column="Name" original="Relatório Ordens em Aberto por Armazém (Total)">Relatório Ordens em Aberto por Armazém (Total)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000786" trl="N">
+  <value column="Name" original="lcr_MeasurementPackage">lcr_MeasurementPackage</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000787" trl="N">
+  <value column="Name" original="Coluna">Coluna</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000788" trl="N">
+  <value column="Name" original="lcr_PaymentPackage">lcr_PaymentPackage</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000790" trl="N">
+  <value column="Name" original="Tarefa de Projeto">Tarefa de Projeto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000791" trl="N">
+  <value column="Name" original="Histórico de Solicitações">Histórico de Solicitações</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000804" trl="N">
+  <value column="Name" original="Aprovação de Documento_2">Aprovação de Documento_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000805" trl="N">
+  <value column="Name" original="M_Replenish">M_Replenish</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000808" trl="N">
+  <value column="Name" original="Importar Pedido">Importar Pedido</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000809" trl="N">
+  <value column="Name" original="Relatório Gerencial Almox Geral">Relatório Gerencial Almox Geral</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000810" trl="N">
+  <value column="Name" original="Transação de Estoque_3">Transação de Estoque_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000812" trl="N">
+  <value column="Name" original="lcr_printlist">lcr_printlist</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000818" trl="N">
+  <value column="Name" original="lcr_printlist_item_2">lcr_printlist_item_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000819" trl="N">
+  <value column="Name" original="Linha de Fatura_3">Linha de Fatura_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000820" trl="N">
+  <value column="Name" original="BPartner BPGroup">BPartner BPGroup</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000821" trl="N">
+  <value column="Name" original="Tipo de Projeto_2">Tipo de Projeto_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000822" trl="N">
+  <value column="Name" original="lcr_ProjectTypeAmt_2">lcr_ProjectTypeAmt_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000825" trl="N">
+  <value column="Name" original="Relatório - Incidência de Produto Por Competência">Relatório - Incidência de Produto Por Competência</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000830" trl="N">
+  <value column="Name" original="lcr_printlist_2">lcr_printlist_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000831" trl="N">
+  <value column="Name" original="Armazém_3">Armazém_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000832" trl="N">
+  <value column="Name" original="Andamento da Requisição de Venda_2">Andamento da Requisição de Venda_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000833" trl="N">
+  <value column="Name" original="Linha de Fatura_4">Linha de Fatura_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000834" trl="N">
+  <value column="Name" original="Linha de Remessa/Recebimento_5">Linha de Remessa/Recebimento_5</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000835" trl="N">
+  <value column="Name" original="Confrontar PC (Pedido de Compra)">Confrontar PC (Pedido de Compra)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000838" trl="N">
+  <value column="Name" original="lcr_OrcaItens">lcr_OrcaItens</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000839" trl="N">
+  <value column="Name" original="Linha de SdC">Linha de SdC</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000840" trl="N">
+  <value column="Name" original="lcr_scheduleInstructor">lcr_scheduleInstructor</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000841" trl="N">
+  <value column="Name" original="SdC_4">SdC_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000842" trl="N">
+  <value column="Name" original="Nível da Aprovação">Nível da Aprovação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000843" trl="N">
+  <value column="Name" original="lcr_LoteDafUnion_4">lcr_LoteDafUnion_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000844" trl="N">
+  <value column="Name" original="C_BPartner_Product">C_BPartner_Product</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000845" trl="N">
+  <value column="Name" original="Relatório de entrega de EPI">Relatório de entrega de EPI</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000847" trl="N">
+  <value column="Name" original="lcr_ProjectLine_Rate">lcr_ProjectLine_Rate</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000849" trl="N">
+  <value column="Name" original="Relatório de Valores Comprometidos do DAS">Relatório de Valores Comprometidos do DAS</value>
+  <value column="Description" original="lcr_das_balance">lcr_das_balance</value>
+ </row>
+ <row id="2000850" trl="N">
+  <value column="Name" original="Resposta de SdC_3">Resposta de SdC_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000853" trl="N">
+  <value column="Name" original="Relatório DAFs sem Vínculo">Relatório DAFs sem Vínculo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000856" trl="N">
+  <value column="Name" original="lcr_MeasurementPackageLine">lcr_MeasurementPackageLine</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000857" trl="N">
+  <value column="Name" original="Resposta de SdC_4">Resposta de SdC_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000858" trl="N">
+  <value column="Name" original="Solicitação de Atualização">Solicitação de Atualização</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000862" trl="N">
+  <value column="Name" original="lcr_bpDoc">lcr_bpDoc</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000863" trl="N">
+  <value column="Name" original="Relatório de Detalhes do Estoque_1">Relatório de Detalhes do Estoque_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000864" trl="N">
+  <value column="Name" original="Lote DAF_4">Lote DAF_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000865" trl="N">
+  <value column="Name" original="Dafs Construtora">Dafs Construtora</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000866" trl="N">
+  <value column="Name" original="Resumo de Vendas">Resumo de Vendas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000867" trl="N">
+  <value column="Name" original="Detalhe Produtos Vendidos">Detalhe Produtos Vendidos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000868" trl="N">
+  <value column="Name" original="Enviar mensagem para usuário">Enviar mensagem para usuário</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000869" trl="N">
+  <value column="Name" original="Verbas Projeto_6">Verbas Projeto_6</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000870" trl="N">
+  <value column="Name" original="Grupo de Parceiros_2">Grupo de Parceiros_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000871" trl="N">
+  <value column="Name" original="Relatório de Descarte de Ativos">Relatório de Descarte de Ativos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000872" trl="N">
+  <value column="Name" original="Pagamento_4">Pagamento_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000873" trl="N">
+  <value column="Name" original="Quote Report Format &amp;Copiar Registro 2055802684" xml:space="preserve"><![CDATA[Quote Report Format &Copiar Registro 2055802684]]></value>
+  <value column="Description" original="Quote Report Format">Quote Report Format</value>
+ </row>
+ <row id="2000874" trl="N">
+  <value column="Name" original="Adição de Ativo">Adição de Ativo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000875" trl="N">
+  <value column="Name" original="lcr_employee_dependent">lcr_employee_dependent</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000876" trl="N">
+  <value column="Name" original="Relatório de Entradas e Saídas_1">Relatório de Entradas e Saídas_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000877" trl="N">
+  <value column="Name" original="lcr_BPartner_locacao">lcr_BPartner_locacao</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000878" trl="N">
+  <value column="Name" original="Remessa/Recebimento_8">Remessa/Recebimento_8</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000879" trl="N">
+  <value column="Name" original="lcr_Indicate">lcr_Indicate</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000880" trl="N">
+  <value column="Name" original="Turma de Frequência">Turma de Frequência</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000881" trl="N">
+  <value column="Name" original="lcr_Salary">lcr_Salary</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000882" trl="N">
+  <value column="Name" original="lcr_orderlimitcredit">lcr_orderlimitcredit</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000883" trl="N">
+  <value column="Name" original="Aprovação de Documento_3">Aprovação de Documento_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000884" trl="N">
+  <value column="Name" original="Folha de Pagamento de Empregados">Folha de Pagamento de Empregados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000885" trl="N">
+  <value column="Name" original="lcr_BPGroup_User">lcr_BPGroup_User</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000886" trl="N">
+  <value column="Name" original="Relatório de Entradas e Saídas_2">Relatório de Entradas e Saídas_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000887" trl="N">
+  <value column="Name" original="Linha de LDM">Linha de LDM</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000888" trl="N">
+  <value column="Name" original="Detalhes do Pedido_1">Detalhes do Pedido_1</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000889" trl="N">
+  <value column="Name" original="Categoria de Produto_3">Categoria de Produto_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000891" trl="N">
+  <value column="Name" original="Relatório Pedido sem Requisição de Material">Relatório Pedido sem Requisição de Material</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000892" trl="N">
+  <value column="Name" original="lcr_dafproject_5">lcr_dafproject_5</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000896" trl="N">
+  <value column="Name" original="lcr_bpartner_hourlywage">lcr_bpartner_hourlywage</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000897" trl="N">
+  <value column="Name" original="Solicitação_4">Solicitação_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000898" trl="N">
+  <value column="Name" original="lcr_ProjectLine_Rate_2">lcr_ProjectLine_Rate_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000900" trl="N">
+  <value column="Name" original="Linha de Projeto_2">Linha de Projeto_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000902" trl="N">
+  <value column="Name" original="Usuário/Contato_3">Usuário/Contato_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000903" trl="N">
+  <value column="Name" original="Relatório de Entradas e Saídas - CPA">Relatório de Entradas e Saídas - CPA</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000904" trl="N">
+  <value column="Name" original="Lote DAF_5">Lote DAF_5</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000905" trl="N">
+  <value column="Name" original="lcr_projectlinemeasure">lcr_projectlinemeasure</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000906" trl="N">
+  <value column="Name" original="Tipo de Documento">Tipo de Documento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000907" trl="N">
+  <value column="Name" original="lcr_infoNF">lcr_infoNF</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000910" trl="N">
+  <value column="Name" original="M_ProductPrice_3">M_ProductPrice_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000915" trl="N">
+  <value column="Name" original="Tipo de Aprovação">Tipo de Aprovação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000916" trl="N">
+  <value column="Name" original="lcr_lack">lcr_lack</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000919" trl="N">
+  <value column="Name" original="lcr_extra">lcr_extra</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000920" trl="N">
+  <value column="Name" original="Localização do Parceiro_2">Localização do Parceiro_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000921" trl="N">
+  <value column="Name" original="Folha de Pagamento de Empregados_2">Folha de Pagamento de Empregados_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000922" trl="N">
+  <value column="Name" original="rv_lcr_DafProcessing">rv_lcr_DafProcessing</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000923" trl="N">
+  <value column="Name" original="lcr_extra_2">lcr_extra_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000924" trl="N">
+  <value column="Name" original="lcr_tolerance">lcr_tolerance</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000926" trl="N">
+  <value column="Name" original="M_ProductPrice_4">M_ProductPrice_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000927" trl="N">
+  <value column="Name" original="Relatório Nota Fiscal">Relatório Nota Fiscal</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000928" trl="N">
+  <value column="Name" original="Folha de Pagamento de Empregados_3">Folha de Pagamento de Empregados_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000929" trl="N">
+  <value column="Name" original="Folha de Pagamento de Empregados_4">Folha de Pagamento de Empregados_4</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000930" trl="N">
+  <value column="Name" original="PaidBills">PaidBills</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000932" trl="N">
+  <value column="Name" original="PaidBills_2">PaidBills_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000933" trl="N">
+  <value column="Name" original="rv_lcr_historicalAsset">rv_lcr_historicalAsset</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000934" trl="N">
+  <value column="Name" original="Open Requisitions">Open Requisitions</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000935" trl="N">
+  <value column="Name" original="Linha de Requisição_7">Linha de Requisição_7</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000936" trl="N">
+  <value column="Name" original="lcr_customValues">lcr_customValues</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000938" trl="N">
+  <value column="Name" original="Linha de Remessa/Recebimento_6">Linha de Remessa/Recebimento_6</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000939" trl="N">
+  <value column="Name" original="lcr_lack_2">lcr_lack_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000940" trl="N">
+  <value column="Name" original="Linha de Projeto_3">Linha de Projeto_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000941" trl="N">
+  <value column="Name" original="Typing Expense">Typing Expense</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000942" trl="N">
+  <value column="Name" original="rv_lcr_InfoRequisitionSO_User">rv_lcr_InfoRequisitionSO_User</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000943" trl="N">
+  <value column="Name" original="Linha de Ordem de Vendas_10">Linha de Ordem de Vendas_10</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000944" trl="N">
+  <value column="Name" original="lcr_product_info_2">lcr_product_info_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000945" trl="N">
+  <value column="Name" original="Expenditure Box">Expenditure Box</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000946" trl="N">
+  <value column="Name" original="Expense Link Box">Expense Link Box</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000947" trl="N">
+  <value column="Name" original="Remessa/Recebimento_9">Remessa/Recebimento_9</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000948" trl="N">
+  <value column="Name" original="Verbas Projeto_7">Verbas Projeto_7</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000949" trl="N">
+  <value column="Name" original="lcr_dafproject_6">lcr_dafproject_6</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000950" trl="N">
+  <value column="Name" original="lcr_daforder_3">lcr_daforder_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000951" trl="N">
+  <value column="Name" original="Atributo">Atributo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000953" trl="N">
+  <value column="Name" original="lcr_extra_3">lcr_extra_3</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000954" trl="N">
+  <value column="Name" original="lcr_LoteDafUnion_5">lcr_LoteDafUnion_5</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000955" trl="N">
+  <value column="Name" original="lcr_das_balance">lcr_das_balance</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000957" trl="N">
+  <value column="Name" original="lcr_infoNF_2">lcr_infoNF_2</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000958" trl="N">
+  <value column="Name" original="Controle de Períodos">Controle de Períodos</value>
+  <value column="Description" original=""/>
+ </row>
+</idempiereTrl>

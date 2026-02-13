@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Release 6.2_2019-01-06 -Smart Suite ERP, CRM and SCM- (c) 1999-2019 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community--><!--<!DOCTYPE idempiereTrl PUBLIC "-//ComPiere, Inc.//DTD iDempiere Translation 1.0//EN" "http://www.idempiere.com/dtd/idempiereTrl.dtd">--><idempiereTrl language="pt_BR" table="W_MailMsg">
+ <row id="2000000" trl="N">
+  <value column="Message" original="Dear ">Dear </value>
+  <value column="Subject" original="EMail Verification ">EMail Verification </value>
+  <value column="Message2" original="&#10;You requested the Verification Code: ">
+You requested the Verification Code: </value>
+  <value column="Message3" original="&#10;Please enter the verification code to get access.">
+Please enter the verification code to get access.</value>
+ </row>
+ <row id="2000001" trl="N">
+  <value column="Message" original="Dear ">Dear </value>
+  <value column="Subject" original="Password Request ">Password Request </value>
+  <value column="Message2" original="&#10;We received a 'Send Password' request from: ">
+We received a 'Send Password' request from: </value>
+  <value column="Message3" original="&#10;Your password is: ">
+Your password is: </value>
+ </row>
+ <row id="2000002" trl="N">
+  <value column="Message" original="Dear ">Dear </value>
+  <value column="Subject" original="New Subscription ">New Subscription </value>
+  <value column="Message2" original="&#10;You requested to be added to the list: ">
+You requested to be added to the list: </value>
+  <value column="Message3" original="&#10;Thanks for your interest.">
+Thanks for your interest.</value>
+ </row>
+ <row id="2000003" trl="N">
+  <value column="Message" original="Dear ">Dear </value>
+  <value column="Subject" original="Remove Subscription ">Remove Subscription </value>
+  <value column="Message2" original="&#10;You requested to be removed from the list: ">
+You requested to be removed from the list: </value>
+  <value column="Message3" original="&#10;Sorry to see you go.  This is effictive immediately.">
+Sorry to see you go.  This is effictive immediately.</value>
+ </row>
+ <row id="2000004" trl="N">
+  <value column="Message" original="Dear ">Dear </value>
+  <value column="Subject" original="Adempiere Web - Order ">Adempiere Web - Order </value>
+  <value column="Message2" original="&#10;Thank you for your purchase: ">
+Thank you for your purchase: </value>
+  <value column="Message3" original="&#10;You can view your Orders, Invoices, Payments in the Web Store.&#10;From there, you also download your Assets (Documentation, etc.)">
+You can view your Orders, Invoices, Payments in the Web Store.
+From there, you also download your Assets (Documentation, etc.)</value>
+ </row>
+ <row id="2000005" trl="N">
+  <value column="Message" original="Dear ">Dear </value>
+  <value column="Subject" original="Adempiere Web - Payment ">Adempiere Web - Payment </value>
+  <value column="Message2" original="&#10;Thank you for your payment of ">
+Thank you for your payment of </value>
+  <value column="Message3" original="&#10;You can view your Orders, Invoices, Payments in the Web Store.&#10;From there you also download your Assets (Documentation, etc.)">
+You can view your Orders, Invoices, Payments in the Web Store.
+From there you also download your Assets (Documentation, etc.)</value>
+ </row>
+ <row id="2000006" trl="N">
+  <value column="Message" original="Dear ">Dear </value>
+  <value column="Subject" original="Adempiere Web - Declined Payment ">Adempiere Web - Declined Payment </value>
+  <value column="Message2" original="&#10;Unfortunately your payment was declined: ">
+Unfortunately your payment was declined: </value>
+  <value column="Message3" original="&#10;Please check and try again. You can pay later by going to 'My Orders' or 'My Invoices' - or by directly creating a payment in 'My Payments'">
+Please check and try again. You can pay later by going to 'My Orders' or 'My Invoices' - or by directly creating a payment in 'My Payments'</value>
+ </row>
+ <row id="2000007" trl="N">
+  <value column="Message" original="Dear ">Dear </value>
+  <value column="Subject" original="Request ">Request </value>
+  <value column="Message2" original="&#10;Thank you for your request: &#10;---------.----------.----------.----------.----------.----------&#10;">
+Thank you for your request: 
+---------.----------.----------.----------.----------.----------
+</value>
+  <value column="Message3" original="&#10;---------.----------.----------.----------.----------.----------&#10;&#10;Please check back for updates.">
+---------.----------.----------.----------.----------.----------
+
+Please check back for updates.</value>
+ </row>
+ <row id="2000008" trl="N">
+  <value column="Message" original="Welcome to our Web Store">Welcome to our Web Store</value>
+  <value column="Subject" original="Welcome">Welcome</value>
+  <value column="Message2" original="This is the Validation Code to access information:">This is the Validation Code to access information:</value>
+  <value column="Message3" original=""/>
+ </row>
+</idempiereTrl>

@@ -1,0 +1,1851 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Release 6.2_2019-01-06 -Smart Suite ERP, CRM and SCM- (c) 1999-2019 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community--><!--<!DOCTYPE idempiereTrl PUBLIC "-//ComPiere, Inc.//DTD iDempiere Translation 1.0//EN" "http://www.idempiere.com/dtd/idempiereTrl.dtd">--><idempiereTrl language="pt_BR" table="C_Charge">
+ <row id="100" trl="Y">
+  <value column="Name" original="Bank Charge">Tarifas Bancárias</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="101" trl="Y">
+  <value column="Name" original="Commissions Paid">Comissões Pagas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000000" trl="Y">
+  <value column="Name" original="Salários">Salários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000001" trl="Y">
+  <value column="Name" original="Horas Extras">Horas Extras</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000002" trl="Y">
+  <value column="Name" original="Salário Variavel">Salário Variavel</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000003" trl="Y">
+  <value column="Name" original="Participação Resultado/Lucro">Participação Resultado/Lucro</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000004" trl="Y">
+  <value column="Name" original="INSS_">INSS_</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000005" trl="Y">
+  <value column="Name" original="FGTS_">FGTS_</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000006" trl="Y">
+  <value column="Name" original="Férias">Férias</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000007" trl="Y">
+  <value column="Name" original="13 Salário">13 Salário</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000008" trl="Y">
+  <value column="Name" original="Seguro de Vida Em Grupo">Seguro de Vida Em Grupo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000009" trl="Y">
+  <value column="Name" original="Cesta Básica">Cesta Básica</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000010" trl="Y">
+  <value column="Name" original="Vale Refeição">Vale Refeição</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000011" trl="Y">
+  <value column="Name" original="Assistência Medica">Assistência Medica</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000012" trl="Y">
+  <value column="Name" original="Vale Transporte">Vale Transporte</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000023" trl="Y">
+  <value column="Name" original="Assistência Médica">Assistência Médica</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000025" trl="Y">
+  <value column="Name" original="Previdência Privada">Previdência Privada</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000026" trl="Y">
+  <value column="Name" original="Treinamento">Treinamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000027" trl="Y">
+  <value column="Name" original="Festas e Recreações">Festas e Recreações</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000028" trl="Y">
+  <value column="Name" original="Despesas de Colaboradores">Despesas de Colaboradores</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000029" trl="Y">
+  <value column="Name" original="Passagens Aéreas">Passagens Aéreas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000030" trl="Y">
+  <value column="Name" original="Despesas Legais Aduaneiras">Despesas Legais Aduaneiras</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000031" trl="Y">
+  <value column="Name" original="Comissões">Comissões</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000032" trl="Y">
+  <value column="Name" original="Diferença de Câmbio - Contas Em Moeda Estrangeira">Diferença de Câmbio - Contas Em Moeda Estrangeira</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000033" trl="Y">
+  <value column="Name" original="Outras Despesas do Caixa">Outras Despesas do Caixa</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000034" trl="Y">
+  <value column="Name" original="ISS">ISS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000035" trl="Y">
+  <value column="Name" original="Receitas Eventuais">Receitas Eventuais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000040" trl="Y">
+  <value column="Name" original="Energia Elétrica">Energia Elétrica</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000041" trl="Y">
+  <value column="Name" original="ENERGIA">ENERGIA</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000042" trl="Y">
+  <value column="Name" original="ENERGIA ELETRICA">ENERGIA ELETRICA</value>
+  <value column="Description" original="ENERGIA ELETRICA">ENERGIA ELETRICA</value>
+ </row>
+ <row id="1000043" trl="Y">
+  <value column="Name" original="AGUA E ESGOTO">AGUA E ESGOTO</value>
+  <value column="Description" original="AGUA E ESGOTO">AGUA E ESGOTO</value>
+ </row>
+ <row id="1000044" trl="Y">
+  <value column="Name" original="TELEFONE">TELEFONE</value>
+  <value column="Description" original="TELEFONE">TELEFONE</value>
+ </row>
+ <row id="1000045" trl="Y">
+  <value column="Name" original="SERVIÇOS">SERVIÇOS</value>
+  <value column="Description" original="SERVIÇOS">SERVIÇOS</value>
+ </row>
+ <row id="1000046" trl="Y">
+  <value column="Name" original="IMPOSTO">IMPOSTO</value>
+  <value column="Description" original="IMPOSTO">IMPOSTO</value>
+ </row>
+ <row id="1000047" trl="Y">
+  <value column="Name" original="COMPRA DE MATERIAL">COMPRA DE MATERIAL</value>
+  <value column="Description" original="COMPRA DE MATERIAL">COMPRA DE MATERIAL</value>
+ </row>
+ <row id="1000048" trl="Y">
+  <value column="Name" original="CAIXA">CAIXA</value>
+  <value column="Description" original="CAIXA">CAIXA</value>
+ </row>
+ <row id="1000049" trl="Y">
+  <value column="Name" original="SERVICOS DIVERSOS">SERVICOS DIVERSOS</value>
+  <value column="Description" original="SERVICOS DIVERSOS">SERVICOS DIVERSOS</value>
+ </row>
+ <row id="1000050" trl="Y">
+  <value column="Name" original="FOLHA PAGAMENTO">FOLHA PAGAMENTO</value>
+  <value column="Description" original="FOLHA PAGAMENTO">FOLHA PAGAMENTO</value>
+ </row>
+ <row id="1000051" trl="Y">
+  <value column="Name" original="REMANEJAMENTO DE FORRO PVC">REMANEJAMENTO DE FORRO PVC</value>
+  <value column="Description" original="REMANEJAMENTO DE FORRO PVC">REMANEJAMENTO DE FORRO PVC</value>
+ </row>
+ <row id="1000052" trl="Y">
+  <value column="Name" original="RETIRADA DEJETOS">RETIRADA DEJETOS</value>
+  <value column="Description" original="RETIRADA DEJETOS">RETIRADA DEJETOS</value>
+ </row>
+ <row id="1000053" trl="Y">
+  <value column="Name" original="RE">RE</value>
+  <value column="Description" original="DESENTUPIMENTO">DESENTUPIMENTO</value>
+ </row>
+ <row id="1000054" trl="Y">
+  <value column="Name" original="COMPRA MATERIAL ELETRICO">COMPRA MATERIAL ELETRICO</value>
+  <value column="Description" original="COMPRA MATERIAL ELETRICO">COMPRA MATERIAL ELETRICO</value>
+ </row>
+ <row id="1000055" trl="Y">
+  <value column="Name" original="COMPRA TELHAS">COMPRA TELHAS</value>
+  <value column="Description" original="COMPRA TELHAS">COMPRA TELHAS</value>
+ </row>
+ <row id="1000056" trl="Y">
+  <value column="Name" original="CONCERTO AQUECEDOR">CONCERTO AQUECEDOR</value>
+  <value column="Description" original="CONCERTO AQUECEDOR">CONCERTO AQUECEDOR</value>
+ </row>
+ <row id="1000057" trl="Y">
+  <value column="Name" original="COMPRA PORTOES">COMPRA PORTOES</value>
+  <value column="Description" original="COMPRA PORTOES">COMPRA PORTOES</value>
+ </row>
+ <row id="1000058" trl="Y">
+  <value column="Name" original="FABRICACAO PORTA">FABRICACAO PORTA</value>
+  <value column="Description" original="FABRICACAO PORTA">FABRICACAO PORTA</value>
+ </row>
+ <row id="1000059" trl="Y">
+  <value column="Name" original="RETIRADA CACHO DE ABELHA">RETIRADA CACHO DE ABELHA</value>
+  <value column="Description" original="RETIRADA CACHO DE ABELHA">RETIRADA CACHO DE ABELHA</value>
+ </row>
+ <row id="1000060" trl="Y">
+  <value column="Name" original="SERVIÇO PODA">SERVIÇO PODA</value>
+  <value column="Description" original="SERVIÇO PODA">SERVIÇO PODA</value>
+ </row>
+ <row id="1000061" trl="Y">
+  <value column="Name" original="COMPRA CERCAMENTOS">COMPRA CERCAMENTOS</value>
+  <value column="Description" original="COMPRA CERCAMENTOS">COMPRA CERCAMENTOS</value>
+ </row>
+ <row id="1000062" trl="Y">
+  <value column="Name" original="COMPRA DE TINTAS">COMPRA DE TINTAS</value>
+  <value column="Description" original="COMPRA DE TINTAS">COMPRA DE TINTAS</value>
+ </row>
+ <row id="1000063" trl="Y">
+  <value column="Name" original="COMPRA GRANITO">COMPRA GRANITO</value>
+  <value column="Description" original="COMPRA GRANITO">COMPRA GRANITO</value>
+ </row>
+ <row id="1000065" trl="Y">
+  <value column="Name" original="CONCERTOS PORTOES">CONCERTOS PORTOES</value>
+  <value column="Description" original="CONCERTOS PORTOES">CONCERTOS PORTOES</value>
+ </row>
+ <row id="1000066" trl="Y">
+  <value column="Name" original="CONCERTOS EM GRADIS">CONCERTOS EM GRADIS</value>
+  <value column="Description" original="CONCERTOS EM GRADIS">CONCERTOS EM GRADIS</value>
+ </row>
+ <row id="1000067" trl="Y">
+  <value column="Name" original="CONCERTO NEON">CONCERTO NEON</value>
+  <value column="Description" original="CONCERTO NEON">CONCERTO NEON</value>
+ </row>
+ <row id="1000068" trl="Y">
+  <value column="Name" original="SERVICO GESSO">SERVICO GESSO</value>
+  <value column="Description" original="SERVICO GESSO">SERVICO GESSO</value>
+ </row>
+ <row id="1000069" trl="Y">
+  <value column="Name" original="COMPRA TOLDOS">COMPRA TOLDOS</value>
+  <value column="Description" original="COMPRA TOLDOS">COMPRA TOLDOS</value>
+ </row>
+ <row id="1000070" trl="Y">
+  <value column="Name" original="COMPRA MATERIAL DIVERSOS">COMPRA MATERIAL DIVERSOS</value>
+  <value column="Description" original="COMPRA MATERIAL DIVERSOS">COMPRA MATERIAL DIVERSOS</value>
+ </row>
+ <row id="1000071" trl="Y">
+  <value column="Name" original="SERVICO PELICULA">SERVICO PELICULA</value>
+  <value column="Description" original="SERVICO PELICULA">SERVICO PELICULA</value>
+ </row>
+ <row id="1000073" trl="Y">
+  <value column="Name" original="REVISAO PULVERIZADORA">REVISAO PULVERIZADORA</value>
+  <value column="Description" original="REVISAO PULVERIZADORA">REVISAO PULVERIZADORA</value>
+ </row>
+ <row id="1000074" trl="Y">
+  <value column="Name" original="REVISAO BOMBA CENTRIFUGA">REVISAO BOMBA CENTRIFUGA</value>
+  <value column="Description" original="REVISAO BOMBA CENTRIFUGA">REVISAO BOMBA CENTRIFUGA</value>
+ </row>
+ <row id="1000075" trl="Y">
+  <value column="Name" original="REVISAO EM COMPRESSOR">REVISAO EM COMPRESSOR</value>
+  <value column="Description" original="REVISAO EM COMPRESSOR">REVISAO EM COMPRESSOR</value>
+ </row>
+ <row id="1000076" trl="Y">
+  <value column="Name" original="REVISAO EM COMPRESSOR POCO">REVISAO EM COMPRESSOR POCO</value>
+  <value column="Description" original="REVISAO EM COMPRESSOR POCO">REVISAO EM COMPRESSOR POCO</value>
+ </row>
+ <row id="1000077" trl="Y">
+  <value column="Name" original="COMPRA CUBAS">COMPRA CUBAS</value>
+  <value column="Description" original="COMPRA CUBAS">COMPRA CUBAS</value>
+ </row>
+ <row id="1000078" trl="Y">
+  <value column="Name" original="RECUPERACAO PORTOES E GRADIS">RECUPERACAO PORTOES E GRADIS</value>
+  <value column="Description" original="RECUPERACAO PORTOES E GRADIS">RECUPERACAO PORTOES E GRADIS</value>
+ </row>
+ <row id="1000082" trl="Y">
+  <value column="Name" original="COMPRA GRADIS">COMPRA GRADIS</value>
+  <value column="Description" original="COMPRA GRADIS">COMPRA GRADIS</value>
+ </row>
+ <row id="1000083" trl="Y">
+  <value column="Name" original="SERVICO MAO DE OBRA">SERVICO MAO DE OBRA</value>
+  <value column="Description" original="SERVICO MAO DE OBRA">SERVICO MAO DE OBRA</value>
+ </row>
+ <row id="1000085" trl="Y">
+  <value column="Name" original="LOCACAO DE RADIOS">LOCACAO DE RADIOS</value>
+  <value column="Description" original="LOCACAO DE RADIOS">LOCACAO DE RADIOS</value>
+ </row>
+ <row id="1000092" trl="Y">
+  <value column="Name" original="MANUTENCAO DE PECAS">MANUTENCAO DE PECAS</value>
+  <value column="Description" original="MANUTENCAO DE PECAS">MANUTENCAO DE PECAS</value>
+ </row>
+ <row id="1000093" trl="Y">
+  <value column="Name" original="FABRICACAO DE PECAS">FABRICACAO DE PECAS</value>
+  <value column="Description" original="FABRICACAO DE PECAS">FABRICACAO DE PECAS</value>
+ </row>
+ <row id="1000094" trl="Y">
+  <value column="Name" original="SERVICO SOLDA">SERVICO SOLDA</value>
+  <value column="Description" original="SERVICO SOLDA">SERVICO SOLDA</value>
+ </row>
+ <row id="1000095" trl="Y">
+  <value column="Name" original="CONTROLE DE PRAGAS">CONTROLE DE PRAGAS</value>
+  <value column="Description" original="CONTROLE DE PRAGAS">CONTROLE DE PRAGAS</value>
+ </row>
+ <row id="1000096" trl="Y">
+  <value column="Name" original="SERVICO PINTURA">SERVICO PINTURA</value>
+  <value column="Description" original="SERVICO PINTURA">SERVICO PINTURA</value>
+ </row>
+ <row id="1000097" trl="Y">
+  <value column="Name" original="SERVICO PODA">SERVICO PODA</value>
+  <value column="Description" original="SERVICO PODA">SERVICO PODA</value>
+ </row>
+ <row id="1000098" trl="Y">
+  <value column="Name" original="OUTRAS DESPESAS">OUTRAS DESPESAS</value>
+  <value column="Description" original="OUTRAS DESPESAS">OUTRAS DESPESAS</value>
+ </row>
+ <row id="1000099" trl="Y">
+  <value column="Name" original="REDE DE PROTECAO">REDE DE PROTECAO</value>
+  <value column="Description" original="REDE DE PROTECAO">REDE DE PROTECAO</value>
+ </row>
+ <row id="1000100" trl="Y">
+  <value column="Name" original="CONCERTO PORTA VIDRO">CONCERTO PORTA VIDRO</value>
+  <value column="Description" original="CONCERTO PORTA VIDRO">CONCERTO PORTA VIDRO</value>
+ </row>
+ <row id="1000101" trl="Y">
+  <value column="Name" original="COMPRA MATERIAL HIDRAULICO">COMPRA MATERIAL HIDRAULICO</value>
+  <value column="Description" original="COMPRA MATERIAL HIDRAULICO">COMPRA MATERIAL HIDRAULICO</value>
+ </row>
+ <row id="1000102" trl="Y">
+  <value column="Name" original="COMPRA PECAS">COMPRA PECAS</value>
+  <value column="Description" original="COMPRA PECAS">COMPRA PECAS</value>
+ </row>
+ <row id="1000103" trl="Y">
+  <value column="Name" original="ANALISE AGUA">ANALISE AGUA</value>
+  <value column="Description" original="ANALISE AGUA">ANALISE AGUA</value>
+ </row>
+ <row id="1000105" trl="Y">
+  <value column="Name" original="IMPERMEABILIZACAO">IMPERMEABILIZACAO</value>
+  <value column="Description" original="IMPERMEABILIZACAO">IMPERMEABILIZACAO</value>
+ </row>
+ <row id="1000106" trl="Y">
+  <value column="Name" original="CRACHAS">CRACHAS</value>
+  <value column="Description" original="CRACHAS">CRACHAS</value>
+ </row>
+ <row id="1000107" trl="Y">
+  <value column="Name" original="COMPRA DE BOMBA DOSADORA">COMPRA DE BOMBA DOSADORA</value>
+  <value column="Description" original="COMPRA DE BOMBA DOSADORA">COMPRA DE BOMBA DOSADORA</value>
+ </row>
+ <row id="1000108" trl="Y">
+  <value column="Name" original="COMPRA DE BOMBA">COMPRA DE BOMBA</value>
+  <value column="Description" original="COMPRA DE BOMBA">COMPRA DE BOMBA</value>
+ </row>
+ <row id="1000109" trl="Y">
+  <value column="Name" original="PECAS HIDRAULICAS">PECAS HIDRAULICAS</value>
+  <value column="Description" original="PECAS HIDRAULICAS">PECAS HIDRAULICAS</value>
+ </row>
+ <row id="1000110" trl="Y">
+  <value column="Name" original="COMPRA PULVERIZADORA">COMPRA PULVERIZADORA</value>
+  <value column="Description" original="COMPRA PULVERIZADORA">COMPRA PULVERIZADORA</value>
+ </row>
+ <row id="1000111" trl="Y">
+  <value column="Name" original="MONTAGEM PISO">MONTAGEM PISO</value>
+  <value column="Description" original="MONTAGEM PISO">MONTAGEM PISO</value>
+ </row>
+ <row id="1000112" trl="Y">
+  <value column="Name" original="COMPRA E MONTAGEM DIVISORIA">COMPRA E MONTAGEM DIVISORIA</value>
+  <value column="Description" original="COMPRA E MONTAGEM DIVISORIA">COMPRA E MONTAGEM DIVISORIA</value>
+ </row>
+ <row id="1000114" trl="Y">
+  <value column="Name" original="COBERTA">COBERTA</value>
+  <value column="Description" original="COBERTA">COBERTA</value>
+ </row>
+ <row id="1000115" trl="Y">
+  <value column="Name" original="CONFECCAO LIXEIRA">CONFECCAO LIXEIRA</value>
+  <value column="Description" original="CONFECCAO LIXEIRA">CONFECCAO LIXEIRA</value>
+ </row>
+ <row id="1000116" trl="Y">
+  <value column="Name" original="TUBO E CHAPA INOX">TUBO E CHAPA INOX</value>
+  <value column="Description" original="TUBO E CHAPA INOX">TUBO E CHAPA INOX</value>
+ </row>
+ <row id="1000117" trl="Y">
+  <value column="Name" original="POSTES SINALIZACAO">POSTES SINALIZACAO</value>
+  <value column="Description" original="POSTES SINALIZACAO">POSTES SINALIZACAO</value>
+ </row>
+ <row id="1000118" trl="Y">
+  <value column="Name" original="PINTURA PORTOES">PINTURA PORTOES</value>
+  <value column="Description" original="PINTURA PORTOES">PINTURA PORTOES</value>
+ </row>
+ <row id="1000126" trl="Y">
+  <value column="Name" original="CONCERTOS DIVERSOS">CONCERTOS DIVERSOS</value>
+  <value column="Description" original="CONCERTOS DIVERSOS">CONCERTOS DIVERSOS</value>
+ </row>
+ <row id="1000127" trl="Y">
+  <value column="Name" original="TELAS EM METAL">TELAS EM METAL</value>
+  <value column="Description" original="TELAS EM METAL">TELAS EM METAL</value>
+ </row>
+ <row id="1000128" trl="Y">
+  <value column="Name" original="CAIXA METALICA">CAIXA METALICA</value>
+  <value column="Description" original="CAIXA METALICA">CAIXA METALICA</value>
+ </row>
+ <row id="1000129" trl="Y">
+  <value column="Name" original="LIMPEZA GALPAO">LIMPEZA GALPAO</value>
+  <value column="Description" original="LIMPEZA GALPAO">LIMPEZA GALPAO</value>
+ </row>
+ <row id="1000131" trl="Y">
+  <value column="Name" original="COMPRA ANDAIMES">COMPRA ANDAIMES</value>
+  <value column="Description" original="COMPRA ANDAIMES">COMPRA ANDAIMES</value>
+ </row>
+ <row id="1000132" trl="Y">
+  <value column="Name" original="DIVISORIAS">DIVISORIAS</value>
+  <value column="Description" original="DIVISORIAS">DIVISORIAS</value>
+ </row>
+ <row id="1000133" trl="Y">
+  <value column="Name" original="GERADOR">GERADOR</value>
+  <value column="Description" original="GERADOR">GERADOR</value>
+ </row>
+ <row id="1000134" trl="Y">
+  <value column="Name" original="CONTACTOR ELETROMAGNETICO">CONTACTOR ELETROMAGNETICO</value>
+  <value column="Description" original="CONTACTOR ELETROMAGNETICO">CONTACTOR ELETROMAGNETICO</value>
+ </row>
+ <row id="1000135" trl="Y">
+  <value column="Name" original="FILTRO 20&quot;">FILTRO 20"</value>
+  <value column="Description" original="FILTRO 20&quot;">FILTRO 20"</value>
+ </row>
+ <row id="1000136" trl="Y">
+  <value column="Name" original="FILTRO 10&quot;">FILTRO 10"</value>
+  <value column="Description" original="FILTRO 10&quot;">FILTRO 10"</value>
+ </row>
+ <row id="1000137" trl="Y">
+  <value column="Name" original="COMPRA ELETROUDOS">COMPRA ELETROUDOS</value>
+  <value column="Description" original="COMPRA ELETROUDOS">COMPRA ELETROUDOS</value>
+ </row>
+ <row id="1000138" trl="Y">
+  <value column="Name" original="REVISÃO MAQ. CORTAR GRAMA">REVISÃO MAQ. CORTAR GRAMA</value>
+  <value column="Description" original="REVISÃO MAQ. CORTAR GRAMA">REVISÃO MAQ. CORTAR GRAMA</value>
+ </row>
+ <row id="1000139" trl="Y">
+  <value column="Name" original="REVISAO BOMBA DACON">REVISAO BOMBA DACON</value>
+  <value column="Description" original="REVISAO BOMBA DACON">REVISAO BOMBA DACON</value>
+ </row>
+ <row id="1000140" trl="Y">
+  <value column="Name" original="REVISÃO BOMBA-PISCINA">REVISÃO BOMBA-PISCINA</value>
+  <value column="Description" original="REVISÃO BOMBA-PISCINA">REVISÃO BOMBA-PISCINA</value>
+ </row>
+ <row id="1000141" trl="Y">
+  <value column="Name" original="REVISAO BOMBA WEG">REVISAO BOMBA WEG</value>
+  <value column="Description" original="REVISAO BOMBA WEG">REVISAO BOMBA WEG</value>
+ </row>
+ <row id="1000142" trl="Y">
+  <value column="Name" original="REVISAO BOMBA SUBMERSA">REVISAO BOMBA SUBMERSA</value>
+  <value column="Description" original="REVISAO BOMBA SUBMERSA">REVISAO BOMBA SUBMERSA</value>
+ </row>
+ <row id="1000143" trl="Y">
+  <value column="Name" original="REVISAO BOMBA INGETORA">REVISAO BOMBA INGETORA</value>
+  <value column="Description" original="REVISAO BOMBA INGETORA">REVISAO BOMBA INGETORA</value>
+ </row>
+ <row id="1000144" trl="Y">
+  <value column="Name" original="KIT AUTOMACAO">KIT AUTOMACAO</value>
+  <value column="Description" original="KIT AUTOMACAO">KIT AUTOMACAO</value>
+ </row>
+ <row id="1000146" trl="Y">
+  <value column="Name" original="AREIA">AREIA</value>
+  <value column="Description" original="AREIA">AREIA</value>
+ </row>
+ <row id="1000147" trl="Y">
+  <value column="Name" original="FABRICAÇAO DE DUAS CESTA DE BASQUETE">FABRICAÇAO DE DUAS CESTA DE BASQUETE</value>
+  <value column="Description" original="FABRICAÇAO DE DUAS CESTA DE BASQUETE">FABRICAÇAO DE DUAS CESTA DE BASQUETE</value>
+ </row>
+ <row id="1000148" trl="Y">
+  <value column="Name" original="CONSERTO RELOGIO CIRENE">CONSERTO RELOGIO CIRENE</value>
+  <value column="Description" original="CONSERTO RELOGIO CIRENE">CONSERTO RELOGIO CIRENE</value>
+ </row>
+ <row id="1000149" trl="Y">
+  <value column="Name" original="CONCERTO BOMBA DOSADORA">CONCERTO BOMBA DOSADORA</value>
+  <value column="Description" original="CONCERTO BOMBA DOSADORA">CONCERTO BOMBA DOSADORA</value>
+ </row>
+ <row id="1000150" trl="Y">
+  <value column="Name" original="SERVIÇO PINTURA">SERVIÇO PINTURA</value>
+  <value column="Description" original="SERVIÇO PINTURA">SERVIÇO PINTURA</value>
+ </row>
+ <row id="1000151" trl="Y">
+  <value column="Name" original="COMPRA EXTINTORES">COMPRA EXTINTORES</value>
+  <value column="Description" original="COMPRA EXTINTORES">COMPRA EXTINTORES</value>
+ </row>
+ <row id="1000152" trl="Y">
+  <value column="Name" original="FECHADURAS">FECHADURAS</value>
+  <value column="Description" original="FECHADURAS">FECHADURAS</value>
+ </row>
+ <row id="1000153" trl="Y">
+  <value column="Name" original="POLIMENTO PISO">POLIMENTO PISO</value>
+  <value column="Description" original="POLIMENTO PISO">POLIMENTO PISO</value>
+ </row>
+ <row id="1000154" trl="Y">
+  <value column="Name" original="COMPRA MATERIAL DE LIMPEZA">COMPRA MATERIAL DE LIMPEZA</value>
+  <value column="Description" original="COMPRA MATERIAL DE LIMPEZA">COMPRA MATERIAL DE LIMPEZA</value>
+ </row>
+ <row id="1000155" trl="Y">
+  <value column="Name" original="COMPRA COMPRESSOR HERMETICO">COMPRA COMPRESSOR HERMETICO</value>
+  <value column="Description" original="COMPRA COMPRESSOR HERMETICO">COMPRA COMPRESSOR HERMETICO</value>
+ </row>
+ <row id="1000156" trl="Y">
+  <value column="Name" original="COMPRA DEJUNTOR">COMPRA DEJUNTOR</value>
+  <value column="Description" original="COMPRA DEJUNTOR">COMPRA DEJUNTOR</value>
+ </row>
+ <row id="1000157" trl="Y">
+  <value column="Name" original="MANUTENÇÃO PERSIANAS">MANUTENÇÃO PERSIANAS</value>
+  <value column="Description" original="MANUTENÇÃO PERSIANAS">MANUTENÇÃO PERSIANAS</value>
+ </row>
+ <row id="1000158" trl="Y">
+  <value column="Name" original="TCC'S GERADOR">TCC'S GERADOR</value>
+  <value column="Description" original="TCC'S GERADOR">TCC'S GERADOR</value>
+ </row>
+ <row id="1000159" trl="Y">
+  <value column="Name" original="MANUTENCAO CORRETIVA">MANUTENCAO CORRETIVA</value>
+  <value column="Description" original="MANUTENCAO CORRETIVA">MANUTENCAO CORRETIVA</value>
+ </row>
+ <row id="1000160" trl="Y">
+  <value column="Name" original="MANUTENCAO PREVENTIVA">MANUTENCAO PREVENTIVA</value>
+  <value column="Description" original="MANUTENCAO PREVENTIVA">MANUTENCAO PREVENTIVA</value>
+ </row>
+ <row id="1000161" trl="Y">
+  <value column="Name" original="APLICACAO MANTA ASFALTICA">APLICACAO MANTA ASFALTICA</value>
+  <value column="Description" original="APLICACAO MANTA ASFALTICA">APLICACAO MANTA ASFALTICA</value>
+ </row>
+ <row id="1000163" trl="Y">
+  <value column="Name" original="CONFECCAO POSTES SINALIZACAO">CONFECCAO POSTES SINALIZACAO</value>
+  <value column="Description" original="CONFECCAO POSTES SINALIZACAO">CONFECCAO POSTES SINALIZACAO</value>
+ </row>
+ <row id="1000164" trl="Y">
+  <value column="Name" original="COLETA DE LIXO">COLETA DE LIXO</value>
+  <value column="Description" original="COLETA DE LIXO">COLETA DE LIXO</value>
+ </row>
+ <row id="1000165" trl="Y">
+  <value column="Name" original="PINTURA CORRIMOES">PINTURA CORRIMOES</value>
+  <value column="Description" original="PINTURA CORRIMOES">PINTURA CORRIMOES</value>
+ </row>
+ <row id="1000166" trl="Y">
+  <value column="Name" original="MANUTENCAO SUBESTACAO">MANUTENCAO SUBESTACAO</value>
+  <value column="Description" original="MANUTENCAO SUBESTACAO">MANUTENCAO SUBESTACAO</value>
+ </row>
+ <row id="1000167" trl="Y">
+  <value column="Name" original="MOTOR BOMBA - VIBRA VERTE">MOTOR BOMBA - VIBRA VERTE</value>
+  <value column="Description" original="MOTOR BOMBA - VIBRA VERTE">MOTOR BOMBA - VIBRA VERTE</value>
+ </row>
+ <row id="1000168" trl="Y">
+  <value column="Name" original="SERVIÇO GOTEIRAS">SERVIÇO GOTEIRAS</value>
+  <value column="Description" original="SERVIÇO GOTEIRAS">SERVIÇO GOTEIRAS</value>
+ </row>
+ <row id="1000169" trl="Y">
+  <value column="Name" original="LIMPEZA DE JANELAS">LIMPEZA DE JANELAS</value>
+  <value column="Description" original="LIMPEZA DE JANELAS">LIMPEZA DE JANELAS</value>
+ </row>
+ <row id="1000171" trl="Y">
+  <value column="Name" original="FGTS">FGTS</value>
+  <value column="Description" original="FGTS">FGTS</value>
+ </row>
+ <row id="1000172" trl="Y">
+  <value column="Name" original="INSS">INSS</value>
+  <value column="Description" original="INSS">INSS</value>
+ </row>
+ <row id="1000173" trl="Y">
+  <value column="Name" original="VALE TRANSPORTES">VALE TRANSPORTES</value>
+  <value column="Description" original="VALE TRANSPORTES">VALE TRANSPORTES</value>
+ </row>
+ <row id="1000174" trl="Y">
+  <value column="Name" original="LOCACAO BANHEIROSQUIMICOS">LOCACAO BANHEIROSQUIMICOS</value>
+  <value column="Description" original="LOCACAO BANHEIROS QUIMICOS">LOCACAO BANHEIROS QUIMICOS</value>
+ </row>
+ <row id="1000175" trl="Y">
+  <value column="Name" original="COMPRA DE PISO PAVIFLEX">COMPRA DE PISO PAVIFLEX</value>
+  <value column="Description" original="COMPRA DE PISO PAVIFLEX">COMPRA DE PISO PAVIFLEX</value>
+ </row>
+ <row id="1000176" trl="Y">
+  <value column="Name" original="PINTURA EM CERAMICA">PINTURA EM CERAMICA</value>
+  <value column="Description" original="PINTURA EM CERAMICA">PINTURA EM CERAMICA</value>
+ </row>
+ <row id="1000177" trl="Y">
+  <value column="Name" original="VARAS TEATRO">VARAS TEATRO</value>
+  <value column="Description" original="VARAS TEATRO">VARAS TEATRO</value>
+ </row>
+ <row id="1000178" trl="Y">
+  <value column="Name" original="REVISAO MOTOR">REVISAO MOTOR</value>
+  <value column="Description" original="REVISAO MOTOR">REVISAO MOTOR</value>
+ </row>
+ <row id="1000179" trl="Y">
+  <value column="Name" original="MATERIAL MANUTENCAO">MATERIAL MANUTENCAO</value>
+  <value column="Description" original="MATERIAL MANUTENCAO">MATERIAL MANUTENCAO</value>
+ </row>
+ <row id="1000180" trl="Y">
+  <value column="Name" original="RESCISÃO">RESCISÃO</value>
+  <value column="Description" original="RESCISÃO">RESCISÃO</value>
+ </row>
+ <row id="1000181" trl="Y">
+  <value column="Name" original="IRRF">IRRF</value>
+  <value column="Description" original="IRRF">IRRF</value>
+ </row>
+ <row id="1000183" trl="Y">
+  <value column="Name" original="ISS Ret">ISS Ret</value>
+  <value column="Description" original="ISS">ISS</value>
+ </row>
+ <row id="1000184" trl="Y">
+  <value column="Name" original="REGULADOR DE TENSÃO">REGULADOR DE TENSÃO</value>
+  <value column="Description" original="REGULADOR DE TENSÃO">REGULADOR DE TENSÃO</value>
+ </row>
+ <row id="1000185" trl="Y">
+  <value column="Name" original="CANCELAS AUTOMATICAS">CANCELAS AUTOMATICAS</value>
+  <value column="Description" original="CANCELAS AUTOMATICAS">CANCELAS AUTOMATICAS</value>
+ </row>
+ <row id="1000186" trl="Y">
+  <value column="Name" original="COMPRA MATERIAL MANUTENCAO">COMPRA MATERIAL MANUTENCAO</value>
+  <value column="Description" original="COMPRA MATERIAL MANUTENCAO">COMPRA MATERIAL MANUTENCAO</value>
+ </row>
+ <row id="1000187" trl="Y">
+  <value column="Name" original="FABRICACAO DE TAMPA DE PASSAGEM">FABRICACAO DE TAMPA DE PASSAGEM</value>
+  <value column="Description" original="FABRICACAO DE TAMPA DE PASSAGEM">FABRICACAO DE TAMPA DE PASSAGEM</value>
+ </row>
+ <row id="1000188" trl="Y">
+  <value column="Name" original="COMPRA ESGUICHO">COMPRA ESGUICHO</value>
+  <value column="Description" original="COMPRA ESGUICHO">COMPRA ESGUICHO</value>
+ </row>
+ <row id="1000189" trl="Y">
+  <value column="Name" original="REPARO EM JANELAS">REPARO EM JANELAS</value>
+  <value column="Description" original="REPARO EM JANELAS">REPARO EM JANELAS</value>
+ </row>
+ <row id="1000190" trl="Y">
+  <value column="Name" original="COLUNAS EM PVC">COLUNAS EM PVC</value>
+  <value column="Description" original="COLUNAS EM PVC">COLUNAS EM PVC</value>
+ </row>
+ <row id="1000191" trl="Y">
+  <value column="Name" original="COMPRA DE PISO">COMPRA DE PISO</value>
+  <value column="Description" original="COMPRA DE PISO">COMPRA DE PISO</value>
+ </row>
+ <row id="1000192" trl="Y">
+  <value column="Name" original="FABRICACAO DE CORRIMAO">FABRICACAO DE CORRIMAO</value>
+  <value column="Description" original="FABRICACAO DE CORRIMAO">FABRICACAO DE CORRIMAO</value>
+ </row>
+ <row id="1000193" trl="Y">
+  <value column="Name" original="PINTURA">PINTURA</value>
+  <value column="Description" original="PINTURA">PINTURA</value>
+ </row>
+ <row id="1000194" trl="Y">
+  <value column="Name" original="RETIRADA DE DEJETOS">RETIRADA DE DEJETOS</value>
+  <value column="Description" original="RETIRADA DE DEJETOS">RETIRADA DE DEJETOS</value>
+ </row>
+ <row id="1000195" trl="Y">
+  <value column="Name" original="RESSARCIMENTO DE RADIO">RESSARCIMENTO DE RADIO</value>
+  <value column="Description" original="RESSARCIMENTO DE RADIO">RESSARCIMENTO DE RADIO</value>
+ </row>
+ <row id="1000196" trl="Y">
+  <value column="Name" original="CAPACITORES">CAPACITORES</value>
+  <value column="Description" original="CAPACITORES">CAPACITORES</value>
+ </row>
+ <row id="1000197" trl="Y">
+  <value column="Name" original="LOCACAO DE MAQUINAS">LOCACAO DE MAQUINAS</value>
+  <value column="Description" original="LOCACAO DE MAQUINAS">LOCACAO DE MAQUINAS</value>
+ </row>
+ <row id="1000198" trl="Y">
+  <value column="Name" original="PROJETO DE ARQUITETURA">PROJETO DE ARQUITETURA</value>
+  <value column="Description" original="PROJETO DE ARQUITETURA">PROJETO DE ARQUITETURA</value>
+ </row>
+ <row id="1000199" trl="Y">
+  <value column="Name" original="COMPRA MATERIAL PARA CONSTRUCAO">COMPRA MATERIAL PARA CONSTRUCAO</value>
+  <value column="Description" original="COMPRA MATERIAL PARA CONSTRUCAO">COMPRA MATERIAL PARA CONSTRUCAO</value>
+ </row>
+ <row id="1000200" trl="Y">
+  <value column="Name" original="REVISAO BOMBA VACUO">REVISAO BOMBA VACUO</value>
+  <value column="Description" original="REVISAO BOMBA VACUO">REVISAO BOMBA VACUO</value>
+ </row>
+ <row id="1000201" trl="Y">
+  <value column="Name" original="CONTA TELEFONICA">CONTA TELEFONICA</value>
+  <value column="Description" original="CONTA TELEFONICA">CONTA TELEFONICA</value>
+ </row>
+ <row id="1000202" trl="Y">
+  <value column="Name" original="LOCACAO DE CAMAROTE">LOCACAO DE CAMAROTE</value>
+  <value column="Description" original="LOCACAO DE CAMAROTE">LOCACAO DE CAMAROTE</value>
+ </row>
+ <row id="1000203" trl="Y">
+  <value column="Name" original="FERIAS">FERIAS</value>
+  <value column="Description" original="FERIAS">FERIAS</value>
+ </row>
+ <row id="1000204" trl="Y">
+  <value column="Name" original="COMPRA DE QUIOSQUE ">COMPRA DE QUIOSQUE </value>
+  <value column="Description" original="COMPRA DE QUIOSQUE ">COMPRA DE QUIOSQUE </value>
+ </row>
+ <row id="1000205" trl="Y">
+  <value column="Name" original="CONSERTO DE ROLAMENTOS">CONSERTO DE ROLAMENTOS</value>
+  <value column="Description" original="CONSERTO DE ROLAMENTOS">CONSERTO DE ROLAMENTOS</value>
+ </row>
+ <row id="1000208" trl="Y">
+  <value column="Name" original="MARMORE">MARMORE</value>
+  <value column="Description" original="MARMORE">MARMORE</value>
+ </row>
+ <row id="1000211" trl="Y">
+  <value column="Name" original="SERVICO EM RADIADOR">SERVICO EM RADIADOR</value>
+  <value column="Description" original="SERVICO EM RADIADOR">SERVICO EM RADIADOR</value>
+ </row>
+ <row id="1000212" trl="Y">
+  <value column="Name" original="INTALACAO DE VENTILADORES">INTALACAO DE VENTILADORES</value>
+  <value column="Description" original="INTALACAO DE VENTILADORES">INTALACAO DE VENTILADORES</value>
+ </row>
+ <row id="1000213" trl="Y">
+  <value column="Name" original="RECUPERACAO PEDRA GRANITO">RECUPERACAO PEDRA GRANITO</value>
+  <value column="Description" original="RECUPERACAO PEDRA GRANITO">RECUPERACAO PEDRA GRANITO</value>
+ </row>
+ <row id="1000214" trl="Y">
+  <value column="Name" original="COMPRA DE PORTAO">COMPRA DE PORTAO</value>
+  <value column="Description" original="COMPRA DE PORTAO">COMPRA DE PORTAO</value>
+ </row>
+ <row id="1000215" trl="Y">
+  <value column="Name" original="COMPRA DE BOMBA SUBMERSA">COMPRA DE BOMBA SUBMERSA</value>
+  <value column="Description" original="COMPRA DE BOMBA SUBMERSA">COMPRA DE BOMBA SUBMERSA</value>
+ </row>
+ <row id="1000216" trl="Y">
+  <value column="Name" original="FABRICACAO DE SUPORTE EM METALON">FABRICACAO DE SUPORTE EM METALON</value>
+  <value column="Description" original="FABRICACAO DE SUPORTE EM METALON">FABRICACAO DE SUPORTE EM METALON</value>
+ </row>
+ <row id="1000217" trl="Y">
+  <value column="Name" original="CONSERTO EM MAQUINAS CPA">CONSERTO EM MAQUINAS CPA</value>
+  <value column="Description" original="CONSERTO EM MAQUINAS CPA">CONSERTO EM MAQUINAS CPA</value>
+ </row>
+ <row id="1000218" trl="Y">
+  <value column="Name" original="REVISAO DE EXAUSTORES">REVISAO DE EXAUSTORES</value>
+  <value column="Description" original="REVISAO DE EXAUSTORES">REVISAO DE EXAUSTORES</value>
+ </row>
+ <row id="1000219" trl="Y">
+  <value column="Name" original="CONSUMO DE AGUA">CONSUMO DE AGUA</value>
+  <value column="Description" original="CONSUMO DE AGUA">CONSUMO DE AGUA</value>
+ </row>
+ <row id="1000220" trl="Y">
+  <value column="Name" original="MONTAGEM ESTRUTURA METALICA">MONTAGEM ESTRUTURA METALICA</value>
+  <value column="Description" original="MONTAGEM ESTRUTURA METALICA">MONTAGEM ESTRUTURA METALICA</value>
+ </row>
+ <row id="1000221" trl="Y">
+  <value column="Name" original="CONFECCAO DE POSTES GALVANIZADOS">CONFECCAO DE POSTES GALVANIZADOS</value>
+  <value column="Description" original="CONFECCAO DE POSTES GALVANIZADOS">CONFECCAO DE POSTES GALVANIZADOS</value>
+ </row>
+ <row id="1000222" trl="Y">
+  <value column="Name" original="CONFECCAO DE CAIXA DE VISITA">CONFECCAO DE CAIXA DE VISITA</value>
+  <value column="Description" original="CONFECCAO DE CAIXA DE VISITA">CONFECCAO DE CAIXA DE VISITA</value>
+ </row>
+ <row id="1000223" trl="Y">
+  <value column="Name" original="pagamento de frete">pagamento de frete</value>
+  <value column="Description" original="pagamento de frete">pagamento de frete</value>
+ </row>
+ <row id="1000224" trl="Y">
+  <value column="Name" original="INSTALACAO DE CATRACAS">INSTALACAO DE CATRACAS</value>
+  <value column="Description" original="INSTALACAO DE CATRACAS">INSTALACAO DE CATRACAS</value>
+ </row>
+ <row id="1000225" trl="Y">
+  <value column="Name" original="TRANOTRANSPORTE DE AGUA">TRANOTRANSPORTE DE AGUA</value>
+  <value column="Description" original="TRANSPORTE DE AGUA">TRANSPORTE DE AGUA</value>
+ </row>
+ <row id="1000226" trl="Y">
+  <value column="Name" original="FABRICACAO DE POSTE">FABRICACAO DE POSTE</value>
+  <value column="Description" original="FABRICACAO DE POSTE">FABRICACAO DE POSTE</value>
+ </row>
+ <row id="1000227" trl="Y">
+  <value column="Name" original="MANUTENCAO ELEVADORES">MANUTENCAO ELEVADORES</value>
+  <value column="Description" original="MANUTENCAO ELEVADORES">MANUTENCAO ELEVADORES</value>
+ </row>
+ <row id="1000228" trl="Y">
+  <value column="Name" original="FABRICACAO DE TAMPAS E SOBRETAMPAS">FABRICACAO DE TAMPAS E SOBRETAMPAS</value>
+  <value column="Description" original="FABRICACAO DE TAMPAS E SOBRETAMPAS">FABRICACAO DE TAMPAS E SOBRETAMPAS</value>
+ </row>
+ <row id="1000229" trl="Y">
+  <value column="Name" original="DEDETIZACAO">DEDETIZACAO</value>
+  <value column="Description" original="DEDETIZACAO">DEDETIZACAO</value>
+ </row>
+ <row id="1000230" trl="Y">
+  <value column="Name" original="FABRICACAO DE GRELHAS">FABRICACAO DE GRELHAS</value>
+  <value column="Description" original="FABRICACAO DE GRELHAS">FABRICACAO DE GRELHAS</value>
+ </row>
+ <row id="1000231" trl="Y">
+  <value column="Name" original="COMPRA MATERIAL DOSADORAS">COMPRA MATERIAL DOSADORAS</value>
+  <value column="Description" original="COMPRA MATERIAL DOSADORAS">COMPRA MATERIAL DOSADORAS</value>
+ </row>
+ <row id="1000232" trl="Y">
+  <value column="Name" original="COMPRA DE MOVEIS">COMPRA DE MOVEIS</value>
+  <value column="Description" original="COMPRA DE MOVEIS">COMPRA DE MOVEIS</value>
+ </row>
+ <row id="1000233" trl="Y">
+  <value column="Name" original="FIXACAO MAO FRANCESA">FIXACAO MAO FRANCESA</value>
+  <value column="Description" original="FIXACAO MAO FRANCESA">FIXACAO MAO FRANCESA</value>
+ </row>
+ <row id="1000234" trl="Y">
+  <value column="Name" original="COLOCACAO TELAS">COLOCACAO TELAS</value>
+  <value column="Description" original="COLOCACAO TELAS">COLOCACAO TELAS</value>
+ </row>
+ <row id="1000235" trl="Y">
+  <value column="Name" original="FABRICAÇÃO ALAMBRADOS">FABRICAÇÃO ALAMBRADOS</value>
+  <value column="Description" original="FABRICAÇÃO ALAMBRADOS">FABRICAÇÃO ALAMBRADOS</value>
+ </row>
+ <row id="1000236" trl="Y">
+  <value column="Name" original="PARAFUSOS DE COSTURA  P/ COBERTA">PARAFUSOS DE COSTURA  P/ COBERTA</value>
+  <value column="Description" original="PARAFUSOS DE COSTURA  P/ COBERTA">PARAFUSOS DE COSTURA  P/ COBERTA</value>
+ </row>
+ <row id="1000237" trl="Y">
+  <value column="Name" original="CONFECCAO POSTE GALVANIZADO">CONFECCAO POSTE GALVANIZADO</value>
+  <value column="Description" original="CONFECCAO POSTE GALVANIZADO">CONFECCAO POSTE GALVANIZADO</value>
+ </row>
+ <row id="1000238" trl="Y">
+  <value column="Name" original="COLOCACAO DE CADEADO">COLOCACAO DE CADEADO</value>
+  <value column="Description" original="COLOCACAO DE CADEADO">COLOCACAO DE CADEADO</value>
+ </row>
+ <row id="1000239" trl="Y">
+  <value column="Name" original="TRAVAS PALCO">TRAVAS PALCO</value>
+  <value column="Description" original="TRAVAS PALCO">TRAVAS PALCO</value>
+ </row>
+ <row id="1000240" trl="Y">
+  <value column="Name" original="FABRICAÇAO DE PORTOES">FABRICAÇAO DE PORTOES</value>
+  <value column="Description" original="FABRICAÇAO DE PORTOES">FABRICAÇAO DE PORTOES</value>
+ </row>
+ <row id="1000241" trl="Y">
+  <value column="Name" original="RECUPERACAO COBERTA">RECUPERACAO COBERTA</value>
+  <value column="Description" original="RECUPERACAO COBERTA">RECUPERACAO COBERTA</value>
+ </row>
+ <row id="1000242" trl="Y">
+  <value column="Name" original="SUBSTAÇÃO">SUBSTAÇÃO</value>
+  <value column="Description" original="SUBSTAÇÃO">SUBSTAÇÃO</value>
+ </row>
+ <row id="1000243" trl="Y">
+  <value column="Name" original="REVISÃO BOMBA INJETORA">REVISÃO BOMBA INJETORA</value>
+  <value column="Description" original="REVISÃO BOMBA INJETORA">REVISÃO BOMBA INJETORA</value>
+ </row>
+ <row id="1000244" trl="Y">
+  <value column="Name" original="FORNECIMENTO RADAR MANUSA">FORNECIMENTO RADAR MANUSA</value>
+  <value column="Description" original="FORNECIMENTO RADAR MANUSA">FORNECIMENTO RADAR MANUSA</value>
+ </row>
+ <row id="1000245" trl="Y">
+  <value column="Name" original="COMPRA EXPOSITOR">COMPRA EXPOSITOR</value>
+  <value column="Description" original="COMPRA EXPOSITOR">COMPRA EXPOSITOR</value>
+ </row>
+ <row id="1000246" trl="Y">
+  <value column="Name" original="REPARO ESQUADRIA">REPARO ESQUADRIA</value>
+  <value column="Description" original="REPARO ESQUADRIA">REPARO ESQUADRIA</value>
+ </row>
+ <row id="1000247" trl="Y">
+  <value column="Name" original="MANUTENCAO EM JANELAS">MANUTENCAO EM JANELAS</value>
+  <value column="Description" original="MANUTENCAO EM JANELAS">MANUTENCAO EM JANELAS</value>
+ </row>
+ <row id="1000248" trl="Y">
+  <value column="Name" original="REVISAO BOMBA MULTI-ESTAGIOS">REVISAO BOMBA MULTI-ESTAGIOS</value>
+  <value column="Description" original="REVISAO BOMBA MULTI-ESTAGIOS">REVISAO BOMBA MULTI-ESTAGIOS</value>
+ </row>
+ <row id="1000249" trl="Y">
+  <value column="Name" original="AQUISICAO DE BOMBA">AQUISICAO DE BOMBA</value>
+  <value column="Description" original="AQUISICAO DE BOMBA">AQUISICAO DE BOMBA</value>
+ </row>
+ <row id="1000250" trl="Y">
+  <value column="Name" original="REVISAO BOMBA">REVISAO BOMBA</value>
+  <value column="Description" original="REVISAO BOMBA">REVISAO BOMBA</value>
+ </row>
+ <row id="1000251" trl="Y">
+  <value column="Name" original="INSTALACAO BOMBA">INSTALACAO BOMBA</value>
+  <value column="Description" original="INSTALACAO BOMBA">INSTALACAO BOMBA</value>
+ </row>
+ <row id="1000252" trl="Y">
+  <value column="Name" original="MATERIAL DE PINTURA">MATERIAL DE PINTURA</value>
+  <value column="Description" original="MATERIAL DE PINTURA">MATERIAL DE PINTURA</value>
+ </row>
+ <row id="1000253" trl="Y">
+  <value column="Name" original="COLETA DE LIXO - ENTULHO">COLETA DE LIXO - ENTULHO</value>
+  <value column="Description" original="COLETA DE LIXO - ENTULHO">COLETA DE LIXO - ENTULHO</value>
+ </row>
+ <row id="1000254" trl="Y">
+  <value column="Name" original="COLETA LIXO - ENTULHO">COLETA LIXO - ENTULHO</value>
+  <value column="Description" original="COLETA LIXO - ENTULHO">COLETA LIXO - ENTULHO</value>
+ </row>
+ <row id="1000255" trl="Y">
+  <value column="Name" original="SERVICO CARAMACHAO">SERVICO CARAMACHAO</value>
+  <value column="Description" original="SERVICO CARAMACHAO">SERVICO CARAMACHAO</value>
+ </row>
+ <row id="1000256" trl="Y">
+  <value column="Name" original="MATERIAL ELETRICO">MATERIAL ELETRICO</value>
+  <value column="Description" original="MATERIAL ELETRICO">MATERIAL ELETRICO</value>
+ </row>
+ <row id="1000257" trl="Y">
+  <value column="Name" original="ILUMINACAO">ILUMINACAO</value>
+  <value column="Description" original="ILUMINACAO">ILUMINACAO</value>
+ </row>
+ <row id="1000258" trl="Y">
+  <value column="Name" original="SERVICO MANUTENCAO">SERVICO MANUTENCAO</value>
+  <value column="Description" original="SERVICO MANUTENCAO">SERVICO MANUTENCAO</value>
+ </row>
+ <row id="1000259" trl="Y">
+  <value column="Name" original="CHAVE BRUTUEIRA">CHAVE BRUTUEIRA</value>
+  <value column="Description" original="CHAVE BRUTUEIRA">CHAVE BRUTUEIRA</value>
+ </row>
+ <row id="1000260" trl="Y">
+  <value column="Name" original="CONCERTO FILTRO DOSADORA">CONCERTO FILTRO DOSADORA</value>
+  <value column="Description" original="CONCERTO FILTRO DOSADORA">CONCERTO FILTRO DOSADORA</value>
+ </row>
+ <row id="1000261" trl="Y">
+  <value column="Name" original="peca p/ acompanhar compressor">peca p/ acompanhar compressor</value>
+  <value column="Description" original="peca p/ acompanhar compressor">peca p/ acompanhar compressor</value>
+ </row>
+ <row id="1000262" trl="Y">
+  <value column="Name" original="VALVULA DE SUCCAO P/ CISTERNA">VALVULA DE SUCCAO P/ CISTERNA</value>
+  <value column="Description" original="VALVULA DE SUCCAO P/ CISTERNA">VALVULA DE SUCCAO P/ CISTERNA</value>
+ </row>
+ <row id="1000263" trl="Y">
+  <value column="Name" original="POSTES P/ FIXACAO DE REFLETORES DE ILUMANACAO">POSTES P/ FIXACAO DE REFLETORES DE ILUMANACAO</value>
+  <value column="Description" original="POSTES P/ FIXACAO DE REFLETORES DE ILUMANACAO">POSTES P/ FIXACAO DE REFLETORES DE ILUMANACAO</value>
+ </row>
+ <row id="1000264" trl="Y">
+  <value column="Name" original="SERVICOS GERAIS">SERVICOS GERAIS</value>
+  <value column="Description" original="SERVICOS GERAIS">SERVICOS GERAIS</value>
+ </row>
+ <row id="1000265" trl="Y">
+  <value column="Name" original="PRESTACAO DE SERVICO ANALISTICOS">PRESTACAO DE SERVICO ANALISTICOS</value>
+  <value column="Description" original="PRESTACAO DE SERVICO ANALISTICOS">PRESTACAO DE SERVICO ANALISTICOS</value>
+ </row>
+ <row id="1000266" trl="Y">
+  <value column="Name" original="ANALISE MICROBILOGICA E FISICOQUIMICA">ANALISE MICROBILOGICA E FISICOQUIMICA</value>
+  <value column="Description" original="ANALISE MICROBILOGICA E FISICOQUIMICA">ANALISE MICROBILOGICA E FISICOQUIMICA</value>
+ </row>
+ <row id="1000267" trl="Y">
+  <value column="Name" original="ANALISE MICROBIOLOGICA">ANALISE MICROBIOLOGICA</value>
+  <value column="Description" original="ANALISE MICROBIOLOGICA">ANALISE MICROBIOLOGICA</value>
+ </row>
+ <row id="1000268" trl="Y">
+  <value column="Name" original="BLOQUEADOR SOLAR">BLOQUEADOR SOLAR</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000269" trl="Y">
+  <value column="Name" original="RECUPERAR FERRUGEM">RECUPERAR FERRUGEM</value>
+  <value column="Description" original="RECUPERAR FERRUGEM">RECUPERAR FERRUGEM</value>
+ </row>
+ <row id="1000270" trl="Y">
+  <value column="Name" original="ARGAMASSA E REJUNTE BRANCO">ARGAMASSA E REJUNTE BRANCO</value>
+  <value column="Description" original="ARGAMASSA E REJUNTE BRANCO">ARGAMASSA E REJUNTE BRANCO</value>
+ </row>
+ <row id="1000272" trl="Y">
+  <value column="Name" original="MAO DE OBRA">MAO DE OBRA</value>
+  <value column="Description" original="MAO DE OBRA">MAO DE OBRA</value>
+ </row>
+ <row id="1000273" trl="Y">
+  <value column="Name" original="CHAVE">CHAVE</value>
+  <value column="Description" original="CHAVE">CHAVE</value>
+ </row>
+ <row id="1000274" trl="Y">
+  <value column="Name" original="ADAPTADOR DE SOLDA">ADAPTADOR DE SOLDA</value>
+  <value column="Description" original="ADAPTADOR DE SOLDA">ADAPTADOR DE SOLDA</value>
+ </row>
+ <row id="1000275" trl="Y">
+  <value column="Name" original="MONTAGEM E DESMONTAGEM CAMAROTE">MONTAGEM E DESMONTAGEM CAMAROTE</value>
+  <value column="Description" original="MONTAGEM E DESMONTAGEM CAMAROTE">MONTAGEM E DESMONTAGEM CAMAROTE</value>
+ </row>
+ <row id="1000276" trl="Y">
+  <value column="Name" original="MATERIAL PARA CONSERVACAO INCENDIOS">MATERIAL PARA CONSERVACAO INCENDIOS</value>
+  <value column="Description" original="MATERIAL PARA CONSERVACAO INCENDIOS">MATERIAL PARA CONSERVACAO INCENDIOS</value>
+ </row>
+ <row id="1000277" trl="Y">
+  <value column="Name" original="SERVICO DE MATERIAL CONTRA INCÊNDIO">SERVICO DE MATERIAL CONTRA INCÊNDIO</value>
+  <value column="Description" original="SERVICO DE MATERIAL CONTRA INCÊNDIO">SERVICO DE MATERIAL CONTRA INCÊNDIO</value>
+ </row>
+ <row id="1000278" trl="Y">
+  <value column="Name" original="COMPRA DE BAMBONA">COMPRA DE BAMBONA</value>
+  <value column="Description" original="COMPRA DE BAMBONA">COMPRA DE BAMBONA</value>
+ </row>
+ <row id="1000279" trl="Y">
+  <value column="Name" original="COLOCACAO CANOS CALHAS COBERTA">COLOCACAO CANOS CALHAS COBERTA</value>
+  <value column="Description" original="COLOCACAO CANOS CALHAS COBERTA">COLOCACAO CANOS CALHAS COBERTA</value>
+ </row>
+ <row id="1000280" trl="Y">
+  <value column="Name" original="FABRICACAO MAO FRANCESA">FABRICACAO MAO FRANCESA</value>
+  <value column="Description" original="FABRICACAO MAO FRANCESA">FABRICACAO MAO FRANCESA</value>
+ </row>
+ <row id="1000281" trl="Y">
+  <value column="Name" original="TROCA DE CRUZETA">TROCA DE CRUZETA</value>
+  <value column="Description" original="TROCA DE CRUZETA">TROCA DE CRUZETA</value>
+ </row>
+ <row id="1000282" trl="Y">
+  <value column="Name" original="BOMBA MB - 119">BOMBA MB - 119</value>
+  <value column="Description" original="BOMBA MB - 119">BOMBA MB - 119</value>
+ </row>
+ <row id="1000283" trl="Y">
+  <value column="Name" original="REFORMA EM CARTEIRAS ESCOLARES">REFORMA EM CARTEIRAS ESCOLARES</value>
+  <value column="Description" original="REFORMA EM CARTEIRAS ESCOLARES">REFORMA EM CARTEIRAS ESCOLARES</value>
+ </row>
+ <row id="1000284" trl="Y">
+  <value column="Name" original="REVISAO BOMBA SUB. DANCON">REVISAO BOMBA SUB. DANCON</value>
+  <value column="Description" original="REVISAO BOMBA SUB. DANCON">REVISAO BOMBA SUB. DANCON</value>
+ </row>
+ <row id="1000285" trl="Y">
+  <value column="Name" original="VELOX E SAAC">VELOX E SAAC</value>
+  <value column="Description" original="VELOX E SAAC">VELOX E SAAC</value>
+ </row>
+ <row id="1000286" trl="Y">
+  <value column="Name" original="SAAE E VELOX">SAAE E VELOX</value>
+  <value column="Description" original="SAAE E VELOX">SAAE E VELOX</value>
+ </row>
+ <row id="1000287" trl="Y">
+  <value column="Name" original="PROJETO CONTRA INCENDIO">PROJETO CONTRA INCENDIO</value>
+  <value column="Description" original="PROJETO CONTRA INCENDIO">PROJETO CONTRA INCENDIO</value>
+ </row>
+ <row id="1000288" trl="Y">
+  <value column="Name" original="REFERENTE CONTA AGUA MARCO 2013">REFERENTE CONTA AGUA MARCO 2013</value>
+  <value column="Description" original="REFERENTE CONTA AGUA MARCO 2013">REFERENTE CONTA AGUA MARCO 2013</value>
+ </row>
+ <row id="1000289" trl="Y">
+  <value column="Name" original="CONTA VELOX">CONTA VELOX</value>
+  <value column="Description" original="CONTA VELOX">CONTA VELOX</value>
+ </row>
+ <row id="1000290" trl="Y">
+  <value column="Name" original="CONTA AGUA">CONTA AGUA</value>
+  <value column="Description" original="CONTA AGUA">CONTA AGUA</value>
+ </row>
+ <row id="1000291" trl="Y">
+  <value column="Name" original="SERVICO MANUTENCAO CORRETIVA E PREVENTIVA">SERVICO MANUTENCAO CORRETIVA E PREVENTIVA</value>
+  <value column="Description" original="SERVICO MANUTENCAO CORRETIVA E PREVENTIVA">SERVICO MANUTENCAO CORRETIVA E PREVENTIVA</value>
+ </row>
+ <row id="1000292" trl="Y">
+  <value column="Name" original="SERVICO RECUPERACAO GERADOR">SERVICO RECUPERACAO GERADOR</value>
+  <value column="Description" original="SERVICO RECUPERACAO GERADOR">SERVICO RECUPERACAO GERADOR</value>
+ </row>
+ <row id="1000293" trl="Y">
+  <value column="Name" original="RECUPERACAO GERADOR">RECUPERACAO GERADOR</value>
+  <value column="Description" original="RECUPERACAO GERADOR">RECUPERACAO GERADOR</value>
+ </row>
+ <row id="1000300" trl="Y">
+  <value column="Name" original="SERVICO DOSADORA">SERVICO DOSADORA</value>
+  <value column="Description" original="SERVICO DOSADORA">SERVICO DOSADORA</value>
+ </row>
+ <row id="1000301" trl="Y">
+  <value column="Name" original="PECAS PARA DOSADORA">PECAS PARA DOSADORA</value>
+  <value column="Description" original="PECAS PARA DOSADORA">PECAS PARA DOSADORA</value>
+ </row>
+ <row id="1000302" trl="Y">
+  <value column="Name" original="PEÇAS GRANITO">PEÇAS GRANITO</value>
+  <value column="Description" original="PEÇAS GRANITO">PEÇAS GRANITO</value>
+ </row>
+ <row id="1000303" trl="Y">
+  <value column="Name" original="PECAS GRANITO">PECAS GRANITO</value>
+  <value column="Description" original="PECAS GRANITO">PECAS GRANITO</value>
+ </row>
+ <row id="1000304" trl="Y">
+  <value column="Name" original="RECARGA EM EXTINTORES">RECARGA EM EXTINTORES</value>
+  <value column="Description" original="RECARGA EM EXTINTORES">RECARGA EM EXTINTORES</value>
+ </row>
+ <row id="1000305" trl="Y">
+  <value column="Name" original="EXTINTOR DE INCÊNDIO ">EXTINTOR DE INCÊNDIO </value>
+  <value column="Description" original="EXTINTOR DE INCÊNDIO ">EXTINTOR DE INCÊNDIO </value>
+ </row>
+ <row id="1000306" trl="Y">
+  <value column="Name" original="LOCACAO DE RADIOCOMUNICACAO">LOCACAO DE RADIOCOMUNICACAO</value>
+  <value column="Description" original="LOCACAO DE RADIOCOMUNICACAO">LOCACAO DE RADIOCOMUNICACAO</value>
+ </row>
+ <row id="1000307" trl="Y">
+  <value column="Name" original="SERVICO DIVISORIA EM GRANITO">SERVICO DIVISORIA EM GRANITO</value>
+  <value column="Description" original="SERVICO DIVISORIA EM GRANITO">SERVICO DIVISORIA EM GRANITO</value>
+ </row>
+ <row id="1000308" trl="Y">
+  <value column="Name" original="REPARACAO DE RELOGIO">REPARACAO DE RELOGIO</value>
+  <value column="Description" original="REPARACAO DE RELOGIO">REPARACAO DE RELOGIO</value>
+ </row>
+ <row id="1000309" trl="Y">
+  <value column="Name" original="SERVICO BANCADAS WC E FILETAS BANCOS">SERVICO BANCADAS WC E FILETAS BANCOS</value>
+  <value column="Description" original="SERVICO BANCADAS WC E FILETAS BANCOS">SERVICO BANCADAS WC E FILETAS BANCOS</value>
+ </row>
+ <row id="1000310" trl="Y">
+  <value column="Name" original="PICHACAO DA FACHADA">PICHACAO DA FACHADA</value>
+  <value column="Description" original="PICHACAO DA FACHADA">PICHACAO DA FACHADA</value>
+ </row>
+ <row id="1000311" trl="Y">
+  <value column="Name" original="BANCO CAPACITOR">BANCO CAPACITOR</value>
+  <value column="Description" original="BANCO CAPACITOR">BANCO CAPACITOR</value>
+ </row>
+ <row id="1000312" trl="Y">
+  <value column="Name" original="MATERIAL E SERVICO MANUTENCAO">MATERIAL E SERVICO MANUTENCAO</value>
+  <value column="Description" original="MATERIAL E SERVICO MANUTENCAO">MATERIAL E SERVICO MANUTENCAO</value>
+ </row>
+ <row id="1000313" trl="Y">
+  <value column="Name" original="SERVICO FORRO">SERVICO FORRO</value>
+  <value column="Description" original="SERVICO FORRO">SERVICO FORRO</value>
+ </row>
+ <row id="1000314" trl="Y">
+  <value column="Name" original="MENSALIDADE RASTREADORES">MENSALIDADE RASTREADORES</value>
+  <value column="Description" original="MENSALIDADE RASTREADORES">MENSALIDADE RASTREADORES</value>
+ </row>
+ <row id="1000315" trl="Y">
+  <value column="Name" original="COLOCACAO DE TELHA E MANTA">COLOCACAO DE TELHA E MANTA</value>
+  <value column="Description" original="COLOCACAO DE TELHA E MANTA">COLOCACAO DE TELHA E MANTA</value>
+ </row>
+ <row id="1000316" trl="Y">
+  <value column="Name" original="COLOCACAO DE TELHAS">COLOCACAO DE TELHAS</value>
+  <value column="Description" original="COLOCACAO DE TELHAS">COLOCACAO DE TELHAS</value>
+ </row>
+ <row id="1000317" trl="Y">
+  <value column="Name" original="REVISAO COBERTA">REVISAO COBERTA</value>
+  <value column="Description" original="REVISAO COBERTA">REVISAO COBERTA</value>
+ </row>
+ <row id="1000318" trl="Y">
+  <value column="Name" original="FABRICACAO ESCADA">FABRICACAO ESCADA</value>
+  <value column="Description" original="FABRICACAO ESCADA">FABRICACAO ESCADA</value>
+ </row>
+ <row id="1000319" trl="Y">
+  <value column="Name" original="MANUTENCAO CAIXA DE SOM ANTERA">MANUTENCAO CAIXA DE SOM ANTERA</value>
+  <value column="Description" original="MANUTENCAO CAIXA DE SOM ANTERA">MANUTENCAO CAIXA DE SOM ANTERA</value>
+ </row>
+ <row id="1000320" trl="Y">
+  <value column="Name" original="COMBOGOS">COMBOGOS</value>
+  <value column="Description" original="COMBOGOS">COMBOGOS</value>
+ </row>
+ <row id="1000321" trl="Y">
+  <value column="Name" original="PLANO ODONTOLOGICO">PLANO ODONTOLOGICO</value>
+  <value column="Description" original="PLANO ODONTOLOGICO">PLANO ODONTOLOGICO</value>
+ </row>
+ <row id="1000322" trl="Y">
+  <value column="Name" original="CARRADA DE AGUA">CARRADA DE AGUA</value>
+  <value column="Description" original="CARRADA DE AGUA">CARRADA DE AGUA</value>
+ </row>
+ <row id="1000323" trl="Y">
+  <value column="Name" original="MANUTENCAO PREVENTIVA GERADOR">MANUTENCAO PREVENTIVA GERADOR</value>
+  <value column="Description" original="MANUTENCAO PREVENTIVA GERADOR">MANUTENCAO PREVENTIVA GERADOR</value>
+ </row>
+ <row id="1000324" trl="Y">
+  <value column="Name" original="MODIFICACAO DE PORTOES">MODIFICACAO DE PORTOES</value>
+  <value column="Description" original="MODIFICACAO DE PORTOES">MODIFICACAO DE PORTOES</value>
+ </row>
+ <row id="1000325" trl="Y">
+  <value column="Name" original="CONTRIBUIÇÃO SINDICAL">CONTRIBUIÇÃO SINDICAL</value>
+  <value column="Description" original="CONTRIBUIÇÃO SINDICAL">CONTRIBUIÇÃO SINDICAL</value>
+ </row>
+ <row id="1000326" trl="Y">
+  <value column="Name" original="PLANO DE SAUDE">PLANO DE SAUDE</value>
+  <value column="Description" original="PLANO DE SAUDE">PLANO DE SAUDE</value>
+ </row>
+ <row id="1000327" trl="Y">
+  <value column="Name" original="IRPJ">IRPJ</value>
+  <value column="Description" original="IRPJ">IRPJ</value>
+ </row>
+ <row id="1000328" trl="Y">
+  <value column="Name" original="ANEL DE VEDACAO ADAPTADOR/MANGUEIRA ">ANEL DE VEDACAO ADAPTADOR/MANGUEIRA </value>
+  <value column="Description" original="ANEL DE VEDACAO ADAPTADOR/MANGUEIRA">ANEL DE VEDACAO ADAPTADOR/MANGUEIRA</value>
+ </row>
+ <row id="1000329" trl="Y">
+  <value column="Name" original="LAMINA DE SERRA">LAMINA DE SERRA</value>
+  <value column="Description" original="LAMINA DE SERRA">LAMINA DE SERRA</value>
+ </row>
+ <row id="1000330" trl="Y">
+  <value column="Name" original="MANUTENCAO PORTAS ARMARIOS">MANUTENCAO PORTAS ARMARIOS</value>
+  <value column="Description" original="MANUTENCAO PORTAS ARMARIOS">MANUTENCAO PORTAS ARMARIOS</value>
+ </row>
+ <row id="1000331" trl="Y">
+  <value column="Name" original="COMPRESSOR">COMPRESSOR</value>
+  <value column="Description" original="COMPRESSOR">COMPRESSOR</value>
+ </row>
+ <row id="1000332" trl="Y">
+  <value column="Name" original="SERVICO DE IMPERMEABILIZACAO">SERVICO DE IMPERMEABILIZACAO</value>
+  <value column="Description" original="SERVICO DE IMPERMEABILIZACAO">SERVICO DE IMPERMEABILIZACAO</value>
+ </row>
+ <row id="1000333" trl="Y">
+  <value column="Name" original="SALA DE DANCA">SALA DE DANCA</value>
+  <value column="Description" original="SALA DE DANCA">SALA DE DANCA</value>
+ </row>
+ <row id="1000334" trl="Y">
+  <value column="Name" original="REFERENTE RASPAGEM E POLIMENTO">REFERENTE RASPAGEM E POLIMENTO</value>
+  <value column="Description" original="REFERENTE RASPAGEM E POLIMENTO">REFERENTE RASPAGEM E POLIMENTO</value>
+ </row>
+ <row id="1000335" trl="Y">
+  <value column="Name" original="RETIRADA TRONCO PELA  RAIZ POR COMPLETO">RETIRADA TRONCO PELA  RAIZ POR COMPLETO</value>
+  <value column="Description" original="RETIRADA TRONCO PELA  RAIZ POR COMPLETO">RETIRADA TRONCO PELA  RAIZ POR COMPLETO</value>
+ </row>
+ <row id="1000336" trl="Y">
+  <value column="Name" original="RETIRADA SUPORTE ANTENA">RETIRADA SUPORTE ANTENA</value>
+  <value column="Description" original="RETIRADA SUPORTE ANTENA">RETIRADA SUPORTE ANTENA</value>
+ </row>
+ <row id="1000337" trl="Y">
+  <value column="Name" original="MANUTENCAO CAIXA LEACS">MANUTENCAO CAIXA LEACS</value>
+  <value column="Description" original="MANUTENCAO CAIXA LEACS">MANUTENCAO CAIXA LEACS</value>
+ </row>
+ <row id="1000338" trl="Y">
+  <value column="Name" original="REFERENTE A SERVICOS DIVERSOS">REFERENTE A SERVICOS DIVERSOS</value>
+  <value column="Description" original="REFERENTE A SERVICOS DIVERSOS">REFERENTE A SERVICOS DIVERSOS</value>
+ </row>
+ <row id="1000339" trl="Y">
+  <value column="Name" original="CORRECAO DE DEFEITO CIRCUITO GERADOR">CORRECAO DE DEFEITO CIRCUITO GERADOR</value>
+  <value column="Description" original="CORRECAO DE DEFEITO CIRCUITO GERADOR">CORRECAO DE DEFEITO CIRCUITO GERADOR</value>
+ </row>
+ <row id="1000340" trl="Y">
+  <value column="Name" original="MANUTENCAO BOMBA SUB - DANCON">MANUTENCAO BOMBA SUB - DANCON</value>
+  <value column="Description" original="MANUTENCAO BOMBA SUB - DANCON">MANUTENCAO BOMBA SUB - DANCON</value>
+ </row>
+ <row id="1000341" trl="Y">
+  <value column="Name" original="MANUTENCAO BOMBA">MANUTENCAO BOMBA</value>
+  <value column="Description" original="MANUTENCAO BOMBA">MANUTENCAO BOMBA</value>
+ </row>
+ <row id="1000342" trl="Y">
+  <value column="Name" original="TRANSPORTE DE RESIDUOS">TRANSPORTE DE RESIDUOS</value>
+  <value column="Description" original="TRANSPORTE DE RESIDUOS">TRANSPORTE DE RESIDUOS</value>
+ </row>
+ <row id="1000343" trl="Y">
+  <value column="Name" original="CONCERTO DA MASSEIRA">CONCERTO DA MASSEIRA</value>
+  <value column="Description" original="CONCERTO DA MASSEIRA">CONCERTO DA MASSEIRA</value>
+ </row>
+ <row id="1000344" trl="Y">
+  <value column="Name" original="SERVICO DE RECUPERACAO TORRE">SERVICO DE RECUPERACAO TORRE</value>
+  <value column="Description" original="SERVICO DE RECUPERACAO TORRE">SERVICO DE RECUPERACAO TORRE</value>
+ </row>
+ <row id="1000345" trl="Y">
+  <value column="Name" original="CONCERTO BALANÇA">CONCERTO BALANÇA</value>
+  <value column="Description" original="CONCERTO BALANÇA">CONCERTO BALANÇA</value>
+ </row>
+ <row id="1000346" trl="Y">
+  <value column="Name" original="CROMAGEM DE MAÇANETAS">CROMAGEM DE MAÇANETAS</value>
+  <value column="Description" original="CROMAGEM DE MAÇANETAS">CROMAGEM DE MAÇANETAS</value>
+ </row>
+ <row id="1000347" trl="Y">
+  <value column="Name" original="FIXACAO DE CORRIMAO">FIXACAO DE CORRIMAO</value>
+  <value column="Description" original="FIXACAO DE CORRIMAO">FIXACAO DE CORRIMAO</value>
+ </row>
+ <row id="1000348" trl="Y">
+  <value column="Name" original="SERVICO GRANITO">SERVICO GRANITO</value>
+  <value column="Description" original="SERVICO GRANITO">SERVICO GRANITO</value>
+ </row>
+ <row id="1000349" trl="Y">
+  <value column="Name" original="FABRICACAO MASTRO DA BANDEIRA">FABRICACAO MASTRO DA BANDEIRA</value>
+  <value column="Description" original="FABRICACAO MASTRO DA BANDEIRA">FABRICACAO MASTRO DA BANDEIRA</value>
+ </row>
+ <row id="1000350" trl="Y">
+  <value column="Name" original="CONCERTO RELOGIOS PROGRAMADORES">CONCERTO RELOGIOS PROGRAMADORES</value>
+  <value column="Description" original="CONCERTO RELOGIOS PROGRAMADORES">CONCERTO RELOGIOS PROGRAMADORES</value>
+ </row>
+ <row id="1000351" trl="Y">
+  <value column="Name" original="MANUTENCAO EM PORTÃO">MANUTENCAO EM PORTÃO</value>
+  <value column="Description" original="MANUTENCAO EM PORTÃO">MANUTENCAO EM PORTÃO</value>
+ </row>
+ <row id="1000352" trl="Y">
+  <value column="Name" original="COLOCACAO DAS REDES">COLOCACAO DAS REDES</value>
+  <value column="Description" original="COLOCACAO DAS REDES">COLOCACAO DAS REDES</value>
+ </row>
+ <row id="1000353" trl="Y">
+  <value column="Name" original="MATERIAL DE CONSTRUCAO">MATERIAL DE CONSTRUCAO</value>
+  <value column="Description" original="MATERIAL DE CONSTRUCAO">MATERIAL DE CONSTRUCAO</value>
+ </row>
+ <row id="1000354" trl="Y">
+  <value column="Name" original="SERVICO BOMBONA">SERVICO BOMBONA</value>
+  <value column="Description" original="SERVICO BOMBONA">SERVICO BOMBONA</value>
+ </row>
+ <row id="1000355" trl="Y">
+  <value column="Name" original="MODIFICACAO DE SUPORTES DE BANNERS">MODIFICACAO DE SUPORTES DE BANNERS</value>
+  <value column="Description" original="MODIFICACAO DE SUPORTES DE BANNERS">MODIFICACAO DE SUPORTES DE BANNERS</value>
+ </row>
+ <row id="1000356" trl="Y">
+  <value column="Name" original="SERVICO DE DESRATIZACAO">SERVICO DE DESRATIZACAO</value>
+  <value column="Description" original="SERVICO DE DESRATIZACAO">SERVICO DE DESRATIZACAO</value>
+ </row>
+ <row id="1000357" trl="Y">
+  <value column="Name" original="REFERENTE A SERVICO DE MANUTENCAO">REFERENTE A SERVICO DE MANUTENCAO</value>
+  <value column="Description" original="REFERENTE A SERVICO DE MANUTENCAO">REFERENTE A SERVICO DE MANUTENCAO</value>
+ </row>
+ <row id="1000358" trl="Y">
+  <value column="Name" original="INSTALACAO DE BARREIRAS DE PROTECAO ELETRONICA">INSTALACAO DE BARREIRAS DE PROTECAO ELETRONICA</value>
+  <value column="Description" original="INSTALACAO DE BARREIRAS DE PROTECAO ELETRONICA">INSTALACAO DE BARREIRAS DE PROTECAO ELETRONICA</value>
+ </row>
+ <row id="1000359" trl="Y">
+  <value column="Name" original="CARRADA DEJETOS">CARRADA DEJETOS</value>
+  <value column="Description" original="CARRADA DEJETOS">CARRADA DEJETOS</value>
+ </row>
+ <row id="1000360" trl="Y">
+  <value column="Name" original="SUBSTITUICAO DE METALON E PORTAO">SUBSTITUICAO DE METALON E PORTAO</value>
+  <value column="Description" original="SUBSTITUICAO DE METALON E PORTAO">SUBSTITUICAO DE METALON E PORTAO</value>
+ </row>
+ <row id="1000361" trl="Y">
+  <value column="Name" original="FORNECIMENTO E MONTAGEM DE TRATAMENTO ACUSTICO">FORNECIMENTO E MONTAGEM DE TRATAMENTO ACUSTICO</value>
+  <value column="Description" original="FORNECIMENTO E MONTAGEM DE TRATAMENTO ACUSTICO">FORNECIMENTO E MONTAGEM DE TRATAMENTO ACUSTICO</value>
+ </row>
+ <row id="1000362" trl="Y">
+  <value column="Name" original="MANUTENCAO EXAUSTOR">MANUTENCAO EXAUSTOR</value>
+  <value column="Description" original="MANUTENCAO EXAUSTOR">MANUTENCAO EXAUSTOR</value>
+ </row>
+ <row id="1000363" trl="Y">
+  <value column="Name" original="SOLICITACAO DE CONTAINERES">SOLICITACAO DE CONTAINERES</value>
+  <value column="Description" original="SOLICITACAO DE CONTAINERES">SOLICITACAO DE CONTAINERES</value>
+ </row>
+ <row id="1000364" trl="Y">
+  <value column="Name" original="MANUTENCAO COMPRESSOR PRESSURE">MANUTENCAO COMPRESSOR PRESSURE</value>
+  <value column="Description" original="MANUTENCAO COMPRESSOR PRESSURE">MANUTENCAO COMPRESSOR PRESSURE</value>
+ </row>
+ <row id="1000365" trl="Y">
+  <value column="Name" original="PARUFUSOS DE FIXACAO TELHAS COBERTA">PARUFUSOS DE FIXACAO TELHAS COBERTA</value>
+  <value column="Description" original="PARUFUSOS DE FIXACAO TELHAS COBERTA">PARUFUSOS DE FIXACAO TELHAS COBERTA</value>
+ </row>
+ <row id="1000366" trl="Y">
+  <value column="Name" original="CONSERTO E MANUTENCAO DE AMPLIFICADORES E ALTOFALANTE">CONSERTO E MANUTENCAO DE AMPLIFICADORES E ALTOFALANTE</value>
+  <value column="Description" original="CONSERTO E MANUTENCAO DE AMPLIFICADORES E ALTOFALANTE">CONSERTO E MANUTENCAO DE AMPLIFICADORES E ALTOFALANTE</value>
+ </row>
+ <row id="1000367" trl="Y">
+  <value column="Name" original="MANUTENCAO MICROSYSTENS">MANUTENCAO MICROSYSTENS</value>
+  <value column="Description" original="MANUTENCAO MICROSYSTENS">MANUTENCAO MICROSYSTENS</value>
+ </row>
+ <row id="1000368" trl="Y">
+  <value column="Name" original="SERVICO MANUTENCAO PREVENTIVA GRUPO GERADOR">SERVICO MANUTENCAO PREVENTIVA GRUPO GERADOR</value>
+  <value column="Description" original="SERVICO MANUTENCAO PREVENTIVA GRUPO GERADOR">SERVICO MANUTENCAO PREVENTIVA GRUPO GERADOR</value>
+ </row>
+ <row id="1000369" trl="Y">
+  <value column="Name" original="RECUPERACAO DE MARMORE">RECUPERACAO DE MARMORE</value>
+  <value column="Description" original="RECUPERACAO DE MARMORE">RECUPERACAO DE MARMORE</value>
+ </row>
+ <row id="1000370" trl="Y">
+  <value column="Name" original="SERVICO PORTAO">SERVICO PORTAO</value>
+  <value column="Description" original="SERVICO PORTAO">SERVICO PORTAO</value>
+ </row>
+ <row id="1000371" trl="Y">
+  <value column="Name" original="MANGUEIRA">MANGUEIRA</value>
+  <value column="Description" original="MANGUEIRA">MANGUEIRA</value>
+ </row>
+ <row id="1000372" trl="Y">
+  <value column="Name" original="RECUPERACAO DE PISO">RECUPERACAO DE PISO</value>
+  <value column="Description" original="RECUPERACAO DE PISO">RECUPERACAO DE PISO</value>
+ </row>
+ <row id="1000373" trl="Y">
+  <value column="Name" original="BOMBA CENTRIFICA">BOMBA CENTRIFICA</value>
+  <value column="Description" original="BOMBA CENTRIFICA">BOMBA CENTRIFICA</value>
+ </row>
+ <row id="1000374" trl="Y">
+  <value column="Name" original="LOCACAO DE PAREDAO SOM P/ DESFILE CIVICO">LOCACAO DE PAREDAO SOM P/ DESFILE CIVICO</value>
+  <value column="Description" original="LOCACAO DE PAREDAO SOM P/ DESFILE CIVICO">LOCACAO DE PAREDAO SOM P/ DESFILE CIVICO</value>
+ </row>
+ <row id="1000375" trl="Y">
+  <value column="Name" original="COLAGEM DE ESPELHO BANHEIRO">COLAGEM DE ESPELHO BANHEIRO</value>
+  <value column="Description" original="COLAGEM DE ESPELHO BANHEIRO">COLAGEM DE ESPELHO BANHEIRO</value>
+ </row>
+ <row id="1000376" trl="Y">
+  <value column="Name" original="MANUTENCAO DE CAIXAS AMPLIFICADAS">MANUTENCAO DE CAIXAS AMPLIFICADAS</value>
+  <value column="Description" original="MANUTENCAO DE CAIXAS AMPLIFICADAS">MANUTENCAO DE CAIXAS AMPLIFICADAS</value>
+ </row>
+ <row id="1000377" trl="Y">
+  <value column="Name" original="SERVICO DE FIXACAO">SERVICO DE FIXACAO</value>
+  <value column="Description" original="SERVICO DE FIXACAO">SERVICO DE FIXACAO</value>
+ </row>
+ <row id="1000378" trl="Y">
+  <value column="Name" original="CONCERTO DE RELOGIO">CONCERTO DE RELOGIO</value>
+  <value column="Description" original="CONCERTO DE RELOGIO">CONCERTO DE RELOGIO</value>
+ </row>
+ <row id="1000379" trl="Y">
+  <value column="Name" original="COLOCACAO DE FERROLHO">COLOCACAO DE FERROLHO</value>
+  <value column="Description" original="COLOCACAO DE FERROLHO">COLOCACAO DE FERROLHO</value>
+ </row>
+ <row id="1000380" trl="Y">
+  <value column="Name" original="FORNECIMENTO E MONTAGEM DE FORRO">FORNECIMENTO E MONTAGEM DE FORRO</value>
+  <value column="Description" original="FORNECIMENTO E MONTAGEM DE FORRO">FORNECIMENTO E MONTAGEM DE FORRO</value>
+ </row>
+ <row id="1000381" trl="Y">
+  <value column="Name" original="PODA DE ARVORE">PODA DE ARVORE</value>
+  <value column="Description" original="PODA DE ARVORE">PODA DE ARVORE</value>
+ </row>
+ <row id="1000382" trl="Y">
+  <value column="Name" original="SERVICO PISO">SERVICO PISO</value>
+  <value column="Description" original="SERVICO PISO">SERVICO PISO</value>
+ </row>
+ <row id="1000383" trl="Y">
+  <value column="Name" original="CONTAINERES P/ RESIDUOS CONSTRUCAO">CONTAINERES P/ RESIDUOS CONSTRUCAO</value>
+  <value column="Description" original="CONTAINERES P/ RESIDUOS CONSTRUCAO">CONTAINERES P/ RESIDUOS CONSTRUCAO</value>
+ </row>
+ <row id="1000384" trl="Y">
+  <value column="Name" original="SERVICO DE REPARO EM PORTA">SERVICO DE REPARO EM PORTA</value>
+  <value column="Description" original="SERVICO DE REPARO EM PORTA">SERVICO DE REPARO EM PORTA</value>
+ </row>
+ <row id="1000385" trl="Y">
+  <value column="Name" original="TUBO DE NEON">TUBO DE NEON</value>
+  <value column="Description" original="TUBO DE NEON">TUBO DE NEON</value>
+ </row>
+ <row id="1000386" trl="Y">
+  <value column="Name" original="COLOCACAO DE BARRA CHATA ">COLOCACAO DE BARRA CHATA </value>
+  <value column="Description" original="COLOCACAO DE BARRA CHATA ">COLOCACAO DE BARRA CHATA </value>
+ </row>
+ <row id="1000387" trl="Y">
+  <value column="Name" original="FABRICACAO DE CESTA">FABRICACAO DE CESTA</value>
+  <value column="Description" original="FABRICACAO DE CESTA">FABRICACAO DE CESTA</value>
+ </row>
+ <row id="1000388" trl="Y">
+  <value column="Name" original="TAMPAS E SOBRE TAMPAS GALVANIZADAS">TAMPAS E SOBRE TAMPAS GALVANIZADAS</value>
+  <value column="Description" original="TAMPAS E SOBRE TAMPAS GALVANIZADAS">TAMPAS E SOBRE TAMPAS GALVANIZADAS</value>
+ </row>
+ <row id="1000389" trl="Y">
+  <value column="Name" original="COLOCACAO DE BARRA">COLOCACAO DE BARRA</value>
+  <value column="Description" original="COLOCACAO DE BARRA">COLOCACAO DE BARRA</value>
+ </row>
+ <row id="1000390" trl="Y">
+  <value column="Name" original="PORTA DESLIZANTE EM ALUMINIO COM FECHAMENTO">PORTA DESLIZANTE EM ALUMINIO COM FECHAMENTO</value>
+  <value column="Description" original="PORTA DESLIZANTE EM ALUMINIO COM FECHAMENTO">PORTA DESLIZANTE EM ALUMINIO COM FECHAMENTO</value>
+ </row>
+ <row id="1000391" trl="Y">
+  <value column="Name" original="SERVICO DE DESMONTAGEM E MONTAGEM DE FORRO PVC ">SERVICO DE DESMONTAGEM E MONTAGEM DE FORRO PVC </value>
+  <value column="Description" original="SERVICO DE DESMONTAGEM E MONTAGEM DE FORRO PVC ">SERVICO DE DESMONTAGEM E MONTAGEM DE FORRO PVC </value>
+ </row>
+ <row id="1000392" trl="Y">
+  <value column="Name" original="COMPRA DE EXTINTORES">COMPRA DE EXTINTORES</value>
+  <value column="Description" original="COMPRA DE EXTINTORES">COMPRA DE EXTINTORES</value>
+ </row>
+ <row id="1000393" trl="Y">
+  <value column="Name" original="TROCA LAMPADA">TROCA LAMPADA</value>
+  <value column="Description" original="TROCA LAMPADA">TROCA LAMPADA</value>
+ </row>
+ <row id="1000394" trl="Y">
+  <value column="Name" original="PLACAS INDICATIVAS PARA EXTINTORES">PLACAS INDICATIVAS PARA EXTINTORES</value>
+  <value column="Description" original="PLACAS INDICATIVAS PARA EXTINTORES">PLACAS INDICATIVAS PARA EXTINTORES</value>
+ </row>
+ <row id="1000395" trl="Y">
+  <value column="Name" original="REPARO EM PORTÃO">REPARO EM PORTÃO</value>
+  <value column="Description" original="REPARO EM PORTÃO">REPARO EM PORTÃO</value>
+ </row>
+ <row id="1000396" trl="Y">
+  <value column="Name" original="BATERIA DE CARRO">BATERIA DE CARRO</value>
+  <value column="Description" original="BATERIA DE CARRO">BATERIA DE CARRO</value>
+ </row>
+ <row id="1000397" trl="Y">
+  <value column="Name" original="QUADRO DE COMANDO 5CV TRIFASICO">QUADRO DE COMANDO 5CV TRIFASICO</value>
+  <value column="Description" original="QUADRO DE COMANDO 5CV TRIFASICO ">QUADRO DE COMANDO 5CV TRIFASICO </value>
+ </row>
+ <row id="1000404" trl="Y">
+  <value column="Name" original="CONCERTO DE CD PLAYER`S">CONCERTO DE CD PLAYER`S</value>
+  <value column="Description" original="CONCERTO DE CD PLAYER`S">CONCERTO DE CD PLAYER`S</value>
+ </row>
+ <row id="1000405" trl="Y">
+  <value column="Name" original="FORNECIMENTO E MONTAGEM DE PAREDE GESSO">FORNECIMENTO E MONTAGEM DE PAREDE GESSO</value>
+  <value column="Description" original="FORNECIMENTO E MONTAGEM DE PAREDE GESSO">FORNECIMENTO E MONTAGEM DE PAREDE GESSO</value>
+ </row>
+ <row id="1000406" trl="Y">
+  <value column="Name" original="FABRICACAO E MÃO DE OBRA CHAMINE">FABRICACAO E MÃO DE OBRA CHAMINE</value>
+  <value column="Description" original="FABRICACAO E MÃO DE OBRA CHAMINE">FABRICACAO E MÃO DE OBRA CHAMINE</value>
+ </row>
+ <row id="1000407" trl="Y">
+  <value column="Name" original="FABRICACAO DE SUPORTE">FABRICACAO DE SUPORTE</value>
+  <value column="Description" original="FABRICACAO DE SUPORTE">FABRICACAO DE SUPORTE</value>
+ </row>
+ <row id="1000408" trl="Y">
+  <value column="Name" original="TELA FORTINET,POSTE FORTINET,ESCORA FORTINET">TELA FORTINET,POSTE FORTINET,ESCORA FORTINET</value>
+  <value column="Description" original="TELA FORTINET,POSTE FORTINET,ESCORA FORTINET">TELA FORTINET,POSTE FORTINET,ESCORA FORTINET</value>
+ </row>
+ <row id="1000409" trl="Y">
+  <value column="Name" original="SERVICO DE MONTAGEM EM CERCAMENTO">SERVICO DE MONTAGEM EM CERCAMENTO</value>
+  <value column="Description" original="SERVICO DE MONTAGEM EM CERCAMENTO">SERVICO DE MONTAGEM EM CERCAMENTO</value>
+ </row>
+ <row id="1000410" trl="Y">
+  <value column="Name" original="ANALISE CROMATOGRAFICA">ANALISE CROMATOGRAFICA</value>
+  <value column="Description" original="ANALISE CROMATOGRAFICA">ANALISE CROMATOGRAFICA</value>
+ </row>
+ <row id="1000411" trl="Y">
+  <value column="Name" original="SUBSTITUICAO DE CANOS">SUBSTITUICAO DE CANOS</value>
+  <value column="Description" original="SUBSTITUICAO DE CANOS">SUBSTITUICAO DE CANOS</value>
+ </row>
+ <row id="1000412" trl="Y">
+  <value column="Name" original="TROCA DE TELAS">TROCA DE TELAS</value>
+  <value column="Description" original="TROCA DE TELAS">TROCA DE TELAS</value>
+ </row>
+ <row id="1000413" trl="Y">
+  <value column="Name" original="RECUPERACAO DE METALON">RECUPERACAO DE METALON</value>
+  <value column="Description" original="RECUPERACAO DE METALON">RECUPERACAO DE METALON</value>
+ </row>
+ <row id="1000414" trl="Y">
+  <value column="Name" original="PECAS DE CABO">PECAS DE CABO</value>
+  <value column="Description" original="PECAS DE CABO">PECAS DE CABO</value>
+ </row>
+ <row id="1000415" trl="Y">
+  <value column="Name" original="SUBSTITUICAO TELHAS">SUBSTITUICAO TELHAS</value>
+  <value column="Description" original="SUBSTITUICAO TELHAS">SUBSTITUICAO TELHAS</value>
+ </row>
+ <row id="1000416" trl="Y">
+  <value column="Name" original="BAIXA TENSAO (CONSUMO)">BAIXA TENSAO (CONSUMO)</value>
+  <value column="Description" original="BAIXA TENSAO (CONSUMO)">BAIXA TENSAO (CONSUMO)</value>
+ </row>
+ <row id="1000417" trl="Y">
+  <value column="Name" original="CONTA DE AGUA">CONTA DE AGUA</value>
+  <value column="Description" original="CONTA DE AGUA">CONTA DE AGUA</value>
+ </row>
+ <row id="1000419" trl="Y">
+  <value column="Name" original="CONTAINER">CONTAINER</value>
+  <value column="Description" original="CONTAINER">CONTAINER</value>
+ </row>
+ <row id="1000420" trl="Y">
+  <value column="Name" original="CONFECÇÃO DE CRACHAS">CONFECÇÃO DE CRACHAS</value>
+  <value column="Description" original="CONFECÇÃO DE CRACHAS">CONFECÇÃO DE CRACHAS</value>
+ </row>
+ <row id="1000421" trl="Y">
+  <value column="Name" original="CONFECCAO DE CRACHA">CONFECCAO DE CRACHA</value>
+  <value column="Description" original="CONFECCAO DE CRACHA">CONFECCAO DE CRACHA</value>
+ </row>
+ <row id="1000423" trl="Y">
+  <value column="Name" original="SERVICO CONFECCAO TAMPA MEDINDO">SERVICO CONFECCAO TAMPA MEDINDO</value>
+  <value column="Description" original="SERVICO CONFECCAO TAMPA MEDINDO">SERVICO CONFECCAO TAMPA MEDINDO</value>
+ </row>
+ <row id="1000426" trl="Y">
+  <value column="Name" original="SERVICO DE FORRO">SERVICO DE FORRO</value>
+  <value column="Description" original="SERVICO DE FORRO">SERVICO DE FORRO</value>
+ </row>
+ <row id="1000427" trl="Y">
+  <value column="Name" original="ALTA TENSAO - FORA DE PONTA (CONTRATADO)">ALTA TENSAO - FORA DE PONTA (CONTRATADO)</value>
+  <value column="Description" original="ALTA TENSAO - FORA DE PONTA (CONTRATADO)">ALTA TENSAO - FORA DE PONTA (CONTRATADO)</value>
+ </row>
+ <row id="1000428" trl="Y">
+  <value column="Name" original="ALTA TENSAO - DENTRO DE PONTA (CONTRATADO)">ALTA TENSAO - DENTRO DE PONTA (CONTRATADO)</value>
+  <value column="Description" original="ALTA TENSAO - DENTRO DE PONTA (CONTRATADO)">ALTA TENSAO - DENTRO DE PONTA (CONTRATADO)</value>
+ </row>
+ <row id="1000429" trl="Y">
+  <value column="Name" original="ALTA TENSAO - DENTRO DE PONTA (REATIVO)">ALTA TENSAO - DENTRO DE PONTA (REATIVO)</value>
+  <value column="Description" original="ALTA TENSAO - DENTRO DE PONTA (REATIVO)">ALTA TENSAO - DENTRO DE PONTA (REATIVO)</value>
+ </row>
+ <row id="1000430" trl="Y">
+  <value column="Name" original="ALTA TENSAO - FORA DE PONTA (REATIVO)">ALTA TENSAO - FORA DE PONTA (REATIVO)</value>
+  <value column="Description" original="ALTA TENSAO - FORA DE PONTA (REATIVO)">ALTA TENSAO - FORA DE PONTA (REATIVO)</value>
+ </row>
+ <row id="1000431" trl="Y">
+  <value column="Name" original="ALTA TENSAO - FORA DE PONTA (EXCEDENTE)">ALTA TENSAO - FORA DE PONTA (EXCEDENTE)</value>
+  <value column="Description" original="ALTA TENSAO - FORA DE PONTA (EXCEDENTE)">ALTA TENSAO - FORA DE PONTA (EXCEDENTE)</value>
+ </row>
+ <row id="1000432" trl="Y">
+  <value column="Name" original="ALTA TENSAO - DENTRO DE PONTA (EXCEDENTE)">ALTA TENSAO - DENTRO DE PONTA (EXCEDENTE)</value>
+  <value column="Description" original="ALTA TENSAO - DENTRO DE PONTA (EXCEDENTE)">ALTA TENSAO - DENTRO DE PONTA (EXCEDENTE)</value>
+ </row>
+ <row id="1000433" trl="Y">
+  <value column="Name" original="TAXA - ILUMINACAO PUBLICA">TAXA - ILUMINACAO PUBLICA</value>
+  <value column="Description" original="ALTA TENSAO - DENTRO DE PONTA (EXCEDENTE)">ALTA TENSAO - DENTRO DE PONTA (EXCEDENTE)</value>
+ </row>
+ <row id="1000437" trl="Y">
+  <value column="Name" original="AGUA">AGUA</value>
+  <value column="Description" original="AGUA">AGUA</value>
+ </row>
+ <row id="1000438" trl="Y">
+  <value column="Name" original="ESGOTO">ESGOTO</value>
+  <value column="Description" original="ESGOTO">ESGOTO</value>
+ </row>
+ <row id="1000439" trl="Y">
+  <value column="Name" original="LIGACAO DE ESGOTO">LIGACAO DE ESGOTO</value>
+  <value column="Description" original="LIGACAO DE ESGOTO">LIGACAO DE ESGOTO</value>
+ </row>
+ <row id="1000440" trl="Y">
+  <value column="Name" original="LIGACAO DE AGUA C/ INST H">LIGACAO DE AGUA C/ INST H</value>
+  <value column="Description" original="LIGACAO DE AGUA C/ INST H">LIGACAO DE AGUA C/ INST H</value>
+ </row>
+ <row id="1000442" trl="Y">
+  <value column="Name" original="REPARO EM ACIONADOR DE PORTAO">REPARO EM ACIONADOR DE PORTAO</value>
+  <value column="Description" original="REPARO EM ACIONADOR DE PORTAO">REPARO EM ACIONADOR DE PORTAO</value>
+ </row>
+ <row id="1000443" trl="Y">
+  <value column="Name" original="ESTRUTURA DE FERRO">ESTRUTURA DE FERRO</value>
+  <value column="Description" original="ESTRUTURA DE FERRO">ESTRUTURA DE FERRO</value>
+ </row>
+ <row id="1000444" trl="Y">
+  <value column="Name" original="SERVICO DE MONTAGEM DE CONCERTINAS">SERVICO DE MONTAGEM DE CONCERTINAS</value>
+  <value column="Description" original="SERVICO DE MONTAGEM DE CONCERTINAS">SERVICO DE MONTAGEM DE CONCERTINAS</value>
+ </row>
+ <row id="1000445" trl="Y">
+  <value column="Name" original="SERVICO DE MONTAGEM EM CONCERTINA">SERVICO DE MONTAGEM EM CONCERTINA</value>
+  <value column="Description" original="SERVICO DE MONTAGEM EM CONCERTINA">SERVICO DE MONTAGEM EM CONCERTINA</value>
+ </row>
+ <row id="1000446" trl="Y">
+  <value column="Name" original="BOMBA DOSADORA">BOMBA DOSADORA</value>
+  <value column="Description" original="BOMBA DOSADORA">BOMBA DOSADORA</value>
+ </row>
+ <row id="1000452" trl="Y">
+  <value column="Name" original="ANALISE DE AGUA">ANALISE DE AGUA</value>
+  <value column="Description" original="ANALISE DE AGUA">ANALISE DE AGUA</value>
+ </row>
+ <row id="1000453" trl="Y">
+  <value column="Name" original="TROCA METALON">TROCA METALON</value>
+  <value column="Description" original="TROCA METALON">TROCA METALON</value>
+ </row>
+ <row id="1000454" trl="Y">
+  <value column="Name" original="REFERENTE A REAJUSTE">REFERENTE A REAJUSTE</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000455" trl="Y">
+  <value column="Name" original="SERVICO MANTA">SERVICO MANTA</value>
+  <value column="Description" original="SERVICO MANTA">SERVICO MANTA</value>
+ </row>
+ <row id="1000456" trl="Y">
+  <value column="Name" original="TRANSFORMADOR">TRANSFORMADOR</value>
+  <value column="Description" original="TRANSFORMADOR">TRANSFORMADOR</value>
+ </row>
+ <row id="1000457" trl="Y">
+  <value column="Name" original="PEÇAS DIVERSAS">PEÇAS DIVERSAS</value>
+  <value column="Description" original="PEÇAS DIVERSAS">PEÇAS DIVERSAS</value>
+ </row>
+ <row id="1000458" trl="Y">
+  <value column="Name" original="GRADIL">GRADIL</value>
+  <value column="Description" original="GRADIL">GRADIL</value>
+ </row>
+ <row id="1000459" trl="Y">
+  <value column="Name" original="SERVICOS ANALISTICOS DE AGUA">SERVICOS ANALISTICOS DE AGUA</value>
+  <value column="Description" original="SERVICOS ANALISTICOS DE AGUA">SERVICOS ANALISTICOS DE AGUA</value>
+ </row>
+ <row id="1000460" trl="Y">
+  <value column="Name" original="SERVIÇO DE LIMPEZA">SERVIÇO DE LIMPEZA</value>
+  <value column="Description" original="SERVIÇO DE LIMPEZA">SERVIÇO DE LIMPEZA</value>
+ </row>
+ <row id="1000461" trl="Y">
+  <value column="Name" original="MATERIAL DE MANUTENÇÃO SOM ">MATERIAL DE MANUTENÇÃO SOM </value>
+  <value column="Description" original="MATERIAL DE MANUTENÇÃO SOM ">MATERIAL DE MANUTENÇÃO SOM </value>
+ </row>
+ <row id="1000462" trl="Y">
+  <value column="Name" original="MATERIAL SOM">MATERIAL SOM</value>
+  <value column="Description" original="MATERIAL SOM">MATERIAL SOM</value>
+ </row>
+ <row id="1000469" trl="Y">
+  <value column="Name" original="CONSERTO FREEZER E GELADEIRA">CONSERTO FREEZER E GELADEIRA</value>
+  <value column="Description" original="CONSERTO FREEZER E GELADEIRA">CONSERTO FREEZER E GELADEIRA</value>
+ </row>
+ <row id="1000470" trl="Y">
+  <value column="Name" original="SERVIÇO COM POSTE">SERVIÇO COM POSTE</value>
+  <value column="Description" original="SERVIÇO COM POSTE">SERVIÇO COM POSTE</value>
+ </row>
+ <row id="1000471" trl="Y">
+  <value column="Name" original="MANUTENÇÃO E REPARO ">MANUTENÇÃO E REPARO </value>
+  <value column="Description" original="MANUTENÇÃO E REPARO ">MANUTENÇÃO E REPARO </value>
+ </row>
+ <row id="1000473" trl="Y">
+  <value column="Name" original="REPARO EM PORTA">REPARO EM PORTA</value>
+  <value column="Description" original="REPARO EM PORTA">REPARO EM PORTA</value>
+ </row>
+ <row id="1000474" trl="Y">
+  <value column="Name" original="COPIA DE CHAVE">COPIA DE CHAVE</value>
+  <value column="Description" original="COPIA DE CHAVE">COPIA DE CHAVE</value>
+ </row>
+ <row id="1000476" trl="Y">
+  <value column="Name" original="MANUTENÇÃO DE CALHA ">MANUTENÇÃO DE CALHA </value>
+  <value column="Description" original="MANUTENÇÃO DE CALHA ">MANUTENÇÃO DE CALHA </value>
+ </row>
+ <row id="1000477" trl="Y">
+  <value column="Name" original="AQUISIÇÃO DE VENTILADOR ">AQUISIÇÃO DE VENTILADOR </value>
+  <value column="Description" original="AQUISIÇÃO DE VENTILADOR ">AQUISIÇÃO DE VENTILADOR </value>
+ </row>
+ <row id="1000478" trl="Y">
+  <value column="Name" original="AQUISICAO DE VENTILADOR">AQUISICAO DE VENTILADOR</value>
+  <value column="Description" original="AQUISICAO DE VENTILADOR">AQUISICAO DE VENTILADOR</value>
+ </row>
+ <row id="1000482" trl="Y">
+  <value column="Name" original="VENTILADOR">VENTILADOR</value>
+  <value column="Description" original="VENTILADOR">VENTILADOR</value>
+ </row>
+ <row id="1000483" trl="Y">
+  <value column="Name" original="RECARGA EXTINTOR">RECARGA EXTINTOR</value>
+  <value column="Description" original="RECARGA EXTINTOR">RECARGA EXTINTOR</value>
+ </row>
+ <row id="1000484" trl="Y">
+  <value column="Name" original="CONFECÇÃO CRACHÁ">CONFECÇÃO CRACHÁ</value>
+  <value column="Description" original="CONFECÇÃO CRACHÁ">CONFECÇÃO CRACHÁ</value>
+ </row>
+ <row id="1000487" trl="Y">
+  <value column="Name" original="COLOCACAO DE GESSO">COLOCACAO DE GESSO</value>
+  <value column="Description" original="COLOCACAO DE GESSO">COLOCACAO DE GESSO</value>
+ </row>
+ <row id="1000488" trl="Y">
+  <value column="Name" original="CONFECÇÃO TOLDO ">CONFECÇÃO TOLDO </value>
+  <value column="Description" original="CONFECÇÃO TOLDO ">CONFECÇÃO TOLDO </value>
+ </row>
+ <row id="1000489" trl="Y">
+  <value column="Name" original="LIMPEZA RESERVATÓRIO ">LIMPEZA RESERVATÓRIO </value>
+  <value column="Description" original="LIMPEZA RESERVATÓRIO ">LIMPEZA RESERVATÓRIO </value>
+ </row>
+ <row id="1000490" trl="Y">
+  <value column="Name" original="CONSERTO EM APARELHO">CONSERTO EM APARELHO</value>
+  <value column="Description" original="CONSERTO EM APARELHO">CONSERTO EM APARELHO</value>
+ </row>
+ <row id="1000491" trl="Y">
+  <value column="Name" original="PAGAMENTOS DIVERSOS">PAGAMENTOS DIVERSOS</value>
+  <value column="Description" original="PAGAMENTOS DIVERSOS">PAGAMENTOS DIVERSOS</value>
+ </row>
+ <row id="1000492" trl="Y">
+  <value column="Name" original="CONSERTO EM VIOLAO">CONSERTO EM VIOLAO</value>
+  <value column="Description" original="CONSERTO EM VIOLAO">CONSERTO EM VIOLAO</value>
+ </row>
+ <row id="1000493" trl="Y">
+  <value column="Name" original="MANUTENCAO EQUIPAMENTO SOM ">MANUTENCAO EQUIPAMENTO SOM </value>
+  <value column="Description" original="MANUTENCAO EQUIPAMENTO SOM ">MANUTENCAO EQUIPAMENTO SOM </value>
+ </row>
+ <row id="1000495" trl="Y">
+  <value column="Name" original="SERVIÇO SIRENE ">SERVIÇO SIRENE </value>
+  <value column="Description" original="SERVIÇO SIRENE ">SERVIÇO SIRENE </value>
+ </row>
+ <row id="1000496" trl="Y">
+  <value column="Name" original="COLETA DE LIXO SEPTICO">COLETA DE LIXO SEPTICO</value>
+  <value column="Description" original="COLETA DE LIXO SEPTICO">COLETA DE LIXO SEPTICO</value>
+ </row>
+ <row id="1000497" trl="Y">
+  <value column="Name" original="CONFECÇÃO PEÇA DE GRANITO">CONFECÇÃO PEÇA DE GRANITO</value>
+  <value column="Description" original="CONFECÇÃO PEÇA DE GRANITO">CONFECÇÃO PEÇA DE GRANITO</value>
+ </row>
+ <row id="1000498" trl="Y">
+  <value column="Name" original="CONFECCAO PECA GRANITO">CONFECCAO PECA GRANITO</value>
+  <value column="Description" original="CONFECCAO PECA GRANITO">CONFECCAO PECA GRANITO</value>
+ </row>
+ <row id="1000499" trl="Y">
+  <value column="Name" original="SUBSTITUICAO PECA ACRILICO">SUBSTITUICAO PECA ACRILICO</value>
+  <value column="Description" original="SUBSTITUICAO PECA ACRILICO">SUBSTITUICAO PECA ACRILICO</value>
+ </row>
+ <row id="1000500" trl="Y">
+  <value column="Name" original="RECUPERACAO DE COLUNA">RECUPERACAO DE COLUNA</value>
+  <value column="Description" original="RECUPERACAO DE COLUNA">RECUPERACAO DE COLUNA</value>
+ </row>
+ <row id="1000501" trl="Y">
+  <value column="Name" original="MATERIAIS DIVERSOS">MATERIAIS DIVERSOS</value>
+  <value column="Description" original="MATERIAIS DIVERSOS">MATERIAIS DIVERSOS</value>
+ </row>
+ <row id="1000502" trl="Y">
+  <value column="Name" original="CONSERTO FREEZER ">CONSERTO FREEZER </value>
+  <value column="Description" original="CONSERTO FREEZER ">CONSERTO FREEZER </value>
+ </row>
+ <row id="1000503" trl="Y">
+  <value column="Name" original="CONSERTO DE EQUIPAMENTOS SOM">CONSERTO DE EQUIPAMENTOS SOM</value>
+  <value column="Description" original="CONSERTO DE EQUIPAMENTOS SOM">CONSERTO DE EQUIPAMENTOS SOM</value>
+ </row>
+ <row id="1000504" trl="Y">
+  <value column="Name" original="MANUTENÇÃO PREVENTIVA CORRETIVA GRUPO GERADOR">MANUTENÇÃO PREVENTIVA CORRETIVA GRUPO GERADOR</value>
+  <value column="Description" original="MANUTENÇÃO PREVENTIVA CORRETIVA GRUPO GERADOR">MANUTENÇÃO PREVENTIVA CORRETIVA GRUPO GERADOR</value>
+ </row>
+ <row id="1000505" trl="Y">
+  <value column="Name" original="MANUTENÇÃO CORRETIVA ANUAL GERADOR">MANUTENÇÃO CORRETIVA ANUAL GERADOR</value>
+  <value column="Description" original="MANUTENÇÃO CORRETIVA ANUAL GERADOR">MANUTENÇÃO CORRETIVA ANUAL GERADOR</value>
+ </row>
+ <row id="1000506" trl="Y">
+  <value column="Name" original="VIDRO">VIDRO</value>
+  <value column="Description" original=" VIDRO"> VIDRO</value>
+ </row>
+ <row id="1000507" trl="Y">
+  <value column="Name" original="CONSERTO MOTOR">CONSERTO MOTOR</value>
+  <value column="Description" original="CONSERTO MOTOR">CONSERTO MOTOR</value>
+ </row>
+ <row id="1000508" trl="Y">
+  <value column="Name" original="REATOR">REATOR</value>
+  <value column="Description" original="REATOR">REATOR</value>
+ </row>
+ <row id="1000509" trl="Y">
+  <value column="Name" original="ALUGUEL DIVERSOS">ALUGUEL DIVERSOS</value>
+  <value column="Description" original="ALUGUEL DIVERSOS">ALUGUEL DIVERSOS</value>
+ </row>
+ <row id="1000510" trl="Y">
+  <value column="Name" original="MANUTENCAO EQUIPAMENTOS">MANUTENCAO EQUIPAMENTOS</value>
+  <value column="Description" original="MANUTENCAO EQUIPAMENTOS">MANUTENCAO EQUIPAMENTOS</value>
+ </row>
+ <row id="1000511" trl="Y">
+  <value column="Name" original="PLACA">PLACA</value>
+  <value column="Description" original="PLACA">PLACA</value>
+ </row>
+ <row id="1000512" trl="Y">
+  <value column="Name" original="SERVIÇO DE RE-AUTOMATIZAÇÃO E MODERNIZAÇÃO">SERVIÇO DE RE-AUTOMATIZAÇÃO E MODERNIZAÇÃO</value>
+  <value column="Description" original="SERVIÇO DE RE-AUTOMATIZAÇÃO E MODERNIZAÇÃO">SERVIÇO DE RE-AUTOMATIZAÇÃO E MODERNIZAÇÃO</value>
+ </row>
+ <row id="1000513" trl="Y">
+  <value column="Name" original="VITRINE GELADA">VITRINE GELADA</value>
+  <value column="Description" original="VITRINE GELADA">VITRINE GELADA</value>
+ </row>
+ <row id="1000514" trl="Y">
+  <value column="Name" original="MANUTENÇAO FREEZER">MANUTENÇAO FREEZER</value>
+  <value column="Description" original="MANUTENÇAO FREEZER">MANUTENÇAO FREEZER</value>
+ </row>
+ <row id="1000515" trl="Y">
+  <value column="Name" original="FITA DUPLA JACE">FITA DUPLA JACE</value>
+  <value column="Description" original="FITA DUPLA JACE">FITA DUPLA JACE</value>
+ </row>
+ <row id="1000517" trl="Y">
+  <value column="Name" original="PEDRAS DE GRANITO ">PEDRAS DE GRANITO </value>
+  <value column="Description" original="PEDRAS DE GRANITO ">PEDRAS DE GRANITO </value>
+ </row>
+ <row id="1000518" trl="Y">
+  <value column="Name" original="CARPETE BEAULIEUEM MANTA">CARPETE BEAULIEUEM MANTA</value>
+  <value column="Description" original="CARPETE BEAULIEUEM MANTA">CARPETE BEAULIEUEM MANTA</value>
+ </row>
+ <row id="1000522" trl="Y">
+  <value column="Name" original="VENTILADOR DE PAREDE">VENTILADOR DE PAREDE</value>
+  <value column="Description" original="VENTILADOR DE PAREDE">VENTILADOR DE PAREDE</value>
+ </row>
+ <row id="1000523" trl="Y">
+  <value column="Name" original="BATERIA">BATERIA</value>
+  <value column="Description" original="BATERIA">BATERIA</value>
+ </row>
+ <row id="1000524" trl="Y">
+  <value column="Name" original="CONSERVADO">CONSERVADO</value>
+  <value column="Description" original="CONSERVADO">CONSERVADO</value>
+ </row>
+ <row id="1000525" trl="Y">
+  <value column="Name" original="CONFECÇAO DE PINTURA">CONFECÇAO DE PINTURA</value>
+  <value column="Description" original="CONFECÇAO DE PINTURA">CONFECÇAO DE PINTURA</value>
+ </row>
+ <row id="1000526" trl="Y">
+  <value column="Name" original="CONCERTO DE ROLAMENTO">CONCERTO DE ROLAMENTO</value>
+  <value column="Description" original="CONCERTO DE ROLAMENTO">CONCERTO DE ROLAMENTO</value>
+ </row>
+ <row id="1000527" trl="Y">
+  <value column="Name" original="FABRICAÇAO DE CESTA">FABRICAÇAO DE CESTA</value>
+  <value column="Description" original="FABRICAÇAO DE CESTA">FABRICAÇAO DE CESTA</value>
+ </row>
+ <row id="1000528" trl="Y">
+  <value column="Name" original="ROMULO FELIPE">ROMULO FELIPE</value>
+  <value column="Description" original="FORRO PVC">FORRO PVC</value>
+ </row>
+ <row id="1000532" trl="Y">
+  <value column="Name" original="MANUTENÇÃO VENTILADOR">MANUTENÇÃO VENTILADOR</value>
+  <value column="Description" original="MANUTENÇÃO VENTILADOR">MANUTENÇÃO VENTILADOR</value>
+ </row>
+ <row id="1000533" trl="Y">
+  <value column="Name" original="COMBUSTIVEL">COMBUSTIVEL</value>
+  <value column="Description" original="COMBUSTIVEL">COMBUSTIVEL</value>
+ </row>
+ <row id="1000534" trl="Y">
+  <value column="Name" original="FOLHA">FOLHA</value>
+  <value column="Description" original="FOLHA">FOLHA</value>
+ </row>
+ <row id="1000535" trl="Y">
+  <value column="Name" original="REFEICAO">REFEICAO</value>
+  <value column="Description" original="REFEICAO">REFEICAO</value>
+ </row>
+ <row id="1000536" trl="Y">
+  <value column="Name" original="TAXA">TAXA</value>
+  <value column="Description" original="TAXA">TAXA</value>
+ </row>
+ <row id="1000537" trl="Y">
+  <value column="Name" original="FRETE">FRETE</value>
+  <value column="Description" original="FRETE">FRETE</value>
+ </row>
+ <row id="1000538" trl="Y">
+  <value column="Name" original="FORNECIMENTO AGUA">FORNECIMENTO AGUA</value>
+  <value column="Description" original="FORNECIMENTO AGUA">FORNECIMENTO AGUA</value>
+ </row>
+ <row id="1000539" trl="Y">
+  <value column="Name" original="FORNECIMENTO ENERGIA">FORNECIMENTO ENERGIA</value>
+  <value column="Description" original="FORNECIMENTO ENERGIA">FORNECIMENTO ENERGIA</value>
+ </row>
+ <row id="1000540" trl="Y">
+  <value column="Name" original="MATERIAL">MATERIAL</value>
+  <value column="Description" original="MATERIAL">MATERIAL</value>
+ </row>
+ <row id="1000541" trl="Y">
+  <value column="Name" original="SERVIÇO">SERVIÇO</value>
+  <value column="Description" original="SERVIÇO">SERVIÇO</value>
+ </row>
+ <row id="1000542" trl="Y">
+  <value column="Name" original="ENCARGOS SOCIAIS">ENCARGOS SOCIAIS</value>
+  <value column="Description" original="ENCARGOS SOCIAIS">ENCARGOS SOCIAIS</value>
+ </row>
+ <row id="1000545" trl="Y">
+  <value column="Name" original="IMPOSTOS">IMPOSTOS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000546" trl="Y">
+  <value column="Name" original="SEGURO">SEGURO</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000547" trl="Y">
+  <value column="Name" original="TELEFONIA E INTERNET">TELEFONIA E INTERNET</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="1000548" trl="Y">
+  <value column="Name" original="ALUGUEL">ALUGUEL</value>
+  <value column="Description" original="ALUGUEL">ALUGUEL</value>
+ </row>
+ <row id="2000000" trl="Y">
+  <value column="Name" original="FORNECIMENTO GAS">FORNECIMENTO GAS</value>
+  <value column="Description" original="FORNECIMENTO GAS">FORNECIMENTO GAS</value>
+ </row>
+ <row id="2000001" trl="Y">
+  <value column="Name" original="DEVOLUCAO">DEVOLUCAO</value>
+  <value column="Description" original="DEVOLUCAO">DEVOLUCAO</value>
+ </row>
+ <row id="2000002" trl="Y">
+  <value column="Name" original="EQUIPAMENTO">EQUIPAMENTO</value>
+  <value column="Description" original="EQUIPAMENTO">EQUIPAMENTO</value>
+ </row>
+ <row id="2000003" trl="Y">
+  <value column="Name" original="ALIMENTACAO">ALIMENTACAO</value>
+  <value column="Description" original="ALIMENTACAO">ALIMENTACAO</value>
+ </row>
+ <row id="2000004" trl="Y">
+  <value column="Name" original="DESPESAS COM IMOVEIS">DESPESAS COM IMOVEIS</value>
+  <value column="Description" original="DESPESAS COM IMOVEIS">DESPESAS COM IMOVEIS</value>
+ </row>
+</idempiereTrl>

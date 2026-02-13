@@ -128,34 +128,34 @@ public class MProject extends X_C_Project
 	 * 	Get Project Type as Int (is Button).
 	 *	@return C_ProjectType_ID id
 	 */
-	public int getC_ProjectType_ID_Int()
-	{
-		String pj = super.getC_ProjectType_ID();
-		if (pj == null)
-			return 0;
-		int C_ProjectType_ID = 0;
-		try
-		{
-			C_ProjectType_ID = Integer.parseInt (pj);
-		}
-		catch (Exception ex)
-		{
-			log.log(Level.SEVERE, pj, ex);
-		}
-		return C_ProjectType_ID;
-	}	//	getC_ProjectType_ID_Int
+//	public int getC_ProjectType_ID_Int()
+//	{
+//		String pj = super.getC_ProjectType_ID();
+//		if (pj == null)
+//			return 0;
+//		int C_ProjectType_ID = 0;
+//		try
+//		{
+//			C_ProjectType_ID = Integer.parseInt (pj);
+//		}
+//		catch (Exception ex)
+//		{
+//			log.log(Level.SEVERE, pj, ex);
+//		}
+//		return C_ProjectType_ID;
+//	}	//	getC_ProjectType_ID_Int
 
 	/**
 	 * 	Set Project Type (overwrite r/o)
 	 *	@param C_ProjectType_ID id
 	 */
-	public void setC_ProjectType_ID (int C_ProjectType_ID)
-	{
-		if (C_ProjectType_ID == 0)
-			super.setC_ProjectType_ID (null);
-		else
-			super.set_Value("C_ProjectType_ID", C_ProjectType_ID);
-	}	//	setC_ProjectType_ID
+//	public void setC_ProjectType_ID (int C_ProjectType_ID)
+//	{
+//		if (C_ProjectType_ID == 0)
+//			super.setC_ProjectType_ID (null);
+//		else
+//			super.set_Value("C_ProjectType_ID", C_ProjectType_ID);
+//	}	//	setC_ProjectType_ID
 
 	/**
 	 *	String Representation
@@ -206,7 +206,7 @@ public class MProject extends X_C_Project
 		final String whereClause = "C_Project_ID=?";
 		List <MProjectLine> list = new Query(getCtx(), I_C_ProjectLine.Table_Name, whereClause, get_TrxName())
 			.setParameters(getC_Project_ID())
-			.setOrderBy("Line")
+			.setOrderBy("Line,C_ProjectLine_ID")
 			.list();
 		//
 		MProjectLine[] retValue = new MProjectLine[list.size()];

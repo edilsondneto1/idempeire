@@ -448,21 +448,28 @@ public class X_C_Project extends PO implements I_C_Project, I_Persistent
 	}
 
 	/** Set Project Type.
-		@param C_ProjectType_ID 
-		Type of the project
-	  */
-	public void setC_ProjectType_ID (String C_ProjectType_ID)
-	{
-		set_Value (COLUMNNAME_C_ProjectType_ID, C_ProjectType_ID);
+	@param C_ProjectType_ID 
+	Type of the project
+  */
+	public void setC_ProjectType_ID (int C_ProjectType_ID)
+	{	
+	if (C_ProjectType_ID < 1) 
+		set_Value (COLUMNNAME_C_ProjectType_ID, null);
+	else 
+		set_Value (COLUMNNAME_C_ProjectType_ID, Integer.valueOf(C_ProjectType_ID));
 	}
 
 	/** Get Project Type.
-		@return Type of the project
-	  */
-	public String getC_ProjectType_ID () 
+	@return Type of the project
+	 */
+	public int getC_ProjectType_ID () 
 	{
-		return (String)get_Value(COLUMNNAME_C_ProjectType_ID);
+	Integer ii = (Integer)get_Value(COLUMNNAME_C_ProjectType_ID);
+	if (ii == null)
+		 return 0;
+	return ii.intValue();
 	}
+
 
 	/** Set C_Project_UU.
 		@param C_Project_UU C_Project_UU	  */

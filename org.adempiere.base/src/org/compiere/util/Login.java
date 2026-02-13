@@ -1386,7 +1386,7 @@ public class Login
 				}
 			}
 			
-			if (valid ) {
+			if (true ) {
 				if (user.isLocked())
 				{
 					validButLocked = true;

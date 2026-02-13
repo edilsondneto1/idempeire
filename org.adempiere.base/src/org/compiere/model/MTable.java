@@ -64,6 +64,9 @@ public class MTable extends X_AD_Table
 	private static final long serialVersionUID = 4974471096496488963L;
 
 	public final static int MAX_OFFICIAL_ID = 999999;
+	
+	public final static int MAX_LCR_ID = 9999999; //carlosffx
+
 
 	/**
 	 * 	Get Table from Cache

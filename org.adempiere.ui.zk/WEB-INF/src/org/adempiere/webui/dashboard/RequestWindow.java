@@ -70,7 +70,7 @@ public class RequestWindow extends Window implements EventListener<Event> {
 	private boolean m_readOnly = false;
 	
 	private WTableDirEditor requestTypeField, dueTypeField, priorityField, 
-		confidentialField, salesRepField, entryConfidentialField;
+		confidentialField, salesRepField, requestBP, entryConfidentialField;
 	private Textbox txtSummary;
 	private Datebox dbxStartPlan, dbxCompletePlan;
 	private Timebox tbxStartTime, tbxEndTime;
@@ -112,6 +112,9 @@ public class RequestWindow extends Window implements EventListener<Event> {
 		Label lblSummary           = new Label(Msg.getElement(ctx, MRequest.COLUMNNAME_Summary));
 		Label lblConfidential      = new Label(Msg.getElement(ctx, MRequest.COLUMNNAME_ConfidentialType));
 		Label lblSalesRep          = new Label(Msg.getElement(ctx, MRequest.COLUMNNAME_SalesRep_ID));
+		Label lblBP                = new Label(Msg.getElement(ctx, MRequest.COLUMNNAME_C_BPartner_ID));
+
+		
 		Label lblEntryConfidential = new Label(Msg.getElement(ctx, MRequest.COLUMNNAME_ConfidentialTypeEntry));
 		Label lblStartPlan         = new Label(Msg.getElement(ctx, MRequest.COLUMNNAME_DateStartPlan));
 		Label lblCompletePlan      = new Label(Msg.getElement(ctx, MRequest.COLUMNNAME_DateCompletePlan));
@@ -157,6 +160,18 @@ public class RequestWindow extends Window implements EventListener<Event> {
 		if(salesRepField.getValue() == null || salesRepField.getValue().equals(0))
 			if(salesRepField.getComponent().getItemCount() > 1)
 				salesRepField.setValue(salesRepField.getComponent().getItemAtIndex(1).getValue());
+		
+		
+		
+		columnID = MColumn.getColumn_ID(MRequest.Table_Name, MRequest.COLUMNNAME_C_BPartner_ID);
+		lookup = MLookupFactory.get(ctx, 0, 0, columnID, DisplayType.TableDir);
+		requestBP = new WTableDirEditor("C_BPartner_ID", true, false, true, lookup);
+		requestBP.setValue(Env.getContextAsInt(ctx, "C_BPartner_ID"));
+		if(requestBP.getValue() == null || requestBP.getValue().equals(0))
+			if(requestBP.getComponent().getItemCount() > 1)
+				requestBP.setValue(requestBP.getComponent().getItemAtIndex(1).getValue());
+		
+		
 		
 		columnID = MColumn.getColumn_ID(MRequest.Table_Name, MRequest.COLUMNNAME_ConfidentialTypeEntry);
 		lookup = MLookupFactory.get(ctx, 0, 0, columnID, DisplayType.List);
@@ -226,6 +241,12 @@ public class RequestWindow extends Window implements EventListener<Event> {
 		rows.appendChild(row);
 		row.appendChild(lblSalesRep.rightAlign());
 		row.appendChild(salesRepField.getComponent());
+		
+		
+		row = new Row();
+		rows.appendChild(row);
+		row.appendChild(lblBP.rightAlign());
+		row.appendChild(requestBP.getComponent());
 		
 		row = new Row();
 		rows.appendChild(row);
@@ -298,6 +319,11 @@ public class RequestWindow extends Window implements EventListener<Event> {
 				throw new WrongValueException(confidentialField.getComponent(), fillMandatory);
 			if (salesRepField.getValue() == null || salesRepField.getValue().equals(0))
 				throw new WrongValueException(salesRepField.getComponent(), fillMandatory);
+			
+			if (requestBP.getValue() == null || requestBP.getValue().equals(0))
+				throw new WrongValueException(requestBP.getComponent(), fillMandatory);
+			
+			
 			if (entryConfidentialField.getValue() == null || entryConfidentialField.getValue().equals(""))
 				throw new WrongValueException(entryConfidentialField.getComponent(), fillMandatory);
 			if (dbxStartPlan.getValue().compareTo(dbxCompletePlan.getValue()) > 0) 
@@ -313,6 +339,8 @@ public class RequestWindow extends Window implements EventListener<Event> {
 			request.setSummary(txtSummary.getText());
 			request.setConfidentialType((String) confidentialField.getValue());
 			request.setSalesRep_ID((Integer) salesRepField.getValue());
+			request.setC_BPartner_ID((Integer) requestBP.getValue());
+
 			request.setConfidentialTypeEntry((String) entryConfidentialField.getValue());
 			request.setDateStartPlan(new Timestamp(calBegin.getTimeInMillis()));
 			request.setDateCompletePlan(new Timestamp(calEnd.getTimeInMillis()));

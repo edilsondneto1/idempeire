@@ -1,0 +1,811 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Release 6.2_2019-01-06 -Smart Suite ERP, CRM and SCM- (c) 1999-2019 iDempiere(r); Implementation: iDempiere - Supported by iDempiere community--><!--<!DOCTYPE idempiereTrl PUBLIC "-//ComPiere, Inc.//DTD iDempiere Translation 1.0//EN" "http://www.idempiere.com/dtd/idempiereTrl.dtd">--><idempiereTrl language="pt_BR" table="AD_Menu">
+ <row id="100" trl="Y">
+  <value column="Name" original="Invoice Inquiry">Consulta de Nota Fiscal</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="153" trl="Y">
+  <value column="Name" original="Application Dictionary">Dicionário de Aplicação</value>
+  <value column="Description" original="Maintain Application Dictionary">Gerenciamento do Dicionário de Aplicação</value>
+ </row>
+ <row id="155" trl="Y">
+  <value column="Name" original="General Rules">Regras Gerais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="156" trl="Y">
+  <value column="Name" original="Client Rules">Regras da Empresa</value>
+  <value column="Description" original="Maintain Client Rules">Gerenciamento das Regras da Empresa</value>
+ </row>
+ <row id="157" trl="Y">
+  <value column="Name" original="Data">Dados</value>
+  <value column="Description" original="Maintain Data">Gerenciamento de Dados</value>
+ </row>
+ <row id="158" trl="Y">
+  <value column="Name" original="Performance Measurement">Avaliação de Desempenho</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="159" trl="Y">
+  <value column="Name" original="Utility">Utilitários</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="160" trl="Y">
+  <value column="Name" original="Project Management">Administração de Projetos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="161" trl="Y">
+  <value column="Name" original="System Rules">Regras do Sistema</value>
+  <value column="Description" original="General System Rules">Regras Gerais do Sistema</value>
+ </row>
+ <row id="163" trl="Y">
+  <value column="Name" original="Data Import">Importação de Dados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="164" trl="Y">
+  <value column="Name" original="Accounting Rules">Regras Contábeis</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="165" trl="Y">
+  <value column="Name" original="Business Partner Rules">Regras de Parceiros de Negócios</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="166" trl="Y">
+  <value column="Name" original="Quote-to-Invoice">Da Cotação à Fatura</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="167" trl="Y">
+  <value column="Name" original="Material Management Rules">Regras de Administração de Materiais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="175" trl="Y">
+  <value column="Name" original="Organization Rules">Regras da Organização</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="183" trl="Y">
+  <value column="Name" original="Material Management">Administração de Materiais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="203" trl="Y">
+  <value column="Name" original="Requisition-to-Invoice">Da Requisição à Fatura</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="218" trl="Y">
+  <value column="Name" original="System Admin">Administrador do Sistema</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="236" trl="Y">
+  <value column="Name" original="Open Items">Itens em Aberto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="263" trl="Y">
+  <value column="Name" original="Partner Relations">Relacionamentos com Parceiros de Negócios</value>
+  <value column="Description" original="Customer Relations and Partner Management">Gerenciamento de Parceiros de Negócios e Relacionamento com Clientes</value>
+ </row>
+ <row id="271" trl="Y">
+  <value column="Name" original="Service">Serviços</value>
+  <value column="Description" original="Service Management">Administração de Serviços</value>
+ </row>
+ <row id="272" trl="Y">
+  <value column="Name" original="Sales and Marketing">Vendas e Marketing</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="278" trl="Y">
+  <value column="Name" original="Performance Analysis">Análise de Desempenho</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="280" trl="Y">
+  <value column="Name" original="Financial Reporting">Relatórios Financeiros</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="326" trl="Y">
+  <value column="Name" original="Printing">Imprimindo</value>
+  <value column="Description" original="Print Definition">Definição de Impressão</value>
+ </row>
+ <row id="345" trl="Y">
+  <value column="Name" original="Assets">Ativos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="357" trl="Y">
+  <value column="Name" original="Product Attributes">Atributos de Produto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="367" trl="Y">
+  <value column="Name" original="Security">Segurança</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="372" trl="Y">
+  <value column="Name" original="Web">Web</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="392" trl="Y">
+  <value column="Name" original="Knowledge Base">Base de Conhecimento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="456" trl="Y">
+  <value column="Name" original="Server">Servidor</value>
+  <value column="Description" original="iDempiere Server Maintenance">Manutenção do Servidor Adempiere</value>
+ </row>
+ <row id="457" trl="Y">
+  <value column="Name" original="Sales Orders">Pedidos de Vendas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="458" trl="Y">
+  <value column="Name" original="Sales Invoices">Faturas de Vendas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="459" trl="Y">
+  <value column="Name" original="Shipments">Entregas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="460" trl="Y">
+  <value column="Name" original="Market Place">Praça do Mercado</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="501" trl="Y">
+  <value column="Name" original="Workflow">Fluxo de Trabalho</value>
+  <value column="Description" original="iDempiere Workflow">Fluxo de Trabalho Adempiere</value>
+ </row>
+ <row id="522" trl="Y">
+  <value column="Name" original="Costing">Custeio</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="528" trl="Y">
+  <value column="Name" original="Request">Solicitação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="566" trl="Y">
+  <value column="Name" original="Collaboration">Colaboração</value>
+  <value column="Description" original="Collaboration and Content Management">Gerenciamento de Colaboração e Conteúdo</value>
+ </row>
+ <row id="50001" trl="Y">
+  <value column="Name" original="Application Packaging">Empacotamento de Aplicativos</value>
+  <value column="Description" original="Import and export packaging">Importar e exportar empacotamento</value>
+ </row>
+ <row id="52001" trl="Y">
+  <value column="Name" original="Web POS">Posterita</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="53014" trl="Y">
+  <value column="Name" original="Manufacturing Management">Gerenciamento de Fabricação</value>
+  <value column="Description" original="Manufacturing">Fabricação</value>
+ </row>
+ <row id="53016" trl="Y">
+  <value column="Name" original="Engineering Management">Gerência de Engenharia</value>
+  <value column="Description" original="Engineering management involves the overall management of organizations with an orientation to manufacturing, engineering, technology or production.">Gerência de Engenharia envolve todo o gerenciamento da organização com uma orientação à fabricação, engenharia, tecnologia ou produção</value>
+ </row>
+ <row id="53017" trl="Y">
+  <value column="Name" original="Resource Manufacturing">Recurso de Fabricação</value>
+  <value column="Description" original="Resource Manufacturing">Recurso de Fabricação</value>
+ </row>
+ <row id="53019" trl="Y">
+  <value column="Name" original="Manufacturing Workflow">Fluxo de Trabalho de Fabricação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="53022" trl="Y">
+  <value column="Name" original="Bill of Material &amp; Formulas" xml:space="preserve"><![CDATA[Lista de Material & Fórmulas]]></value>
+  <value column="Description" original="Bill of Material &amp; Formulas" xml:space="preserve"><![CDATA[Lista de Material & Fórmulas]]></value>
+ </row>
+ <row id="53029" trl="Y">
+  <value column="Name" original="Planning Management">Gerenciamento de Planejamento</value>
+  <value column="Description" original="Using Planning Management you answer the question: When and How Many products we must get?">Usando Gerenciamento de Planejamento você responde a questão: Quando e Como Muitos produtos nós devemos obter ?</value>
+ </row>
+ <row id="53031" trl="Y">
+  <value column="Name" original="Product Planning">Planejamento de Produto</value>
+  <value column="Description" original="Product Planning">Planejamento de Produto</value>
+ </row>
+ <row id="53034" trl="Y">
+  <value column="Name" original="MRP">PNM (MRP)</value>
+  <value column="Description" original="Materials Requirements Planning">Planejamento das Necessides de Materiais (PNM)</value>
+ </row>
+ <row id="53043" trl="Y">
+  <value column="Name" original="CRP">PNC</value>
+  <value column="Description" original="Capacity Requirements Planning">Planejamento das Necessidades de Capacidade (PNC)</value>
+ </row>
+ <row id="53048" trl="Y">
+  <value column="Name" original="DRP">PRD</value>
+  <value column="Description" original="Distribution Resource Planning">Planejamento dos Recursos de Distribuição</value>
+ </row>
+ <row id="53052" trl="Y">
+  <value column="Name" original="Production Management">Gerenciamento da Produção</value>
+  <value column="Description" original="Production Management">Gerenciamento da Produção</value>
+ </row>
+ <row id="53053" trl="Y">
+  <value column="Name" original="Discreet Manufacturing">Fabricação Discreta</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="53061" trl="Y">
+  <value column="Name" original="Management Maintenance">Gerenciamento da Manutenção</value>
+  <value column="Description" original="Management Maintenance">Gerenciamento da Manutenção</value>
+ </row>
+ <row id="53063" trl="Y">
+  <value column="Name" original="Activity Control">Controle de Atividade</value>
+  <value column="Description" original="Activity Control">Controle de Atividade</value>
+ </row>
+ <row id="53066" trl="Y">
+  <value column="Name" original="Distribution Management">Gerenciamento de Distribuição</value>
+  <value column="Description" original="Distribution Resource Planning (DRP) is a method used in business administration for planning orders within a supply chain. ">Planejamento dos Recursos de Distribuição (PRD) é um método usado em administração de negócios para planejamento de ordens dentro de uma cadeia de suprimentos. </value>
+ </row>
+ <row id="53071" trl="Y">
+  <value column="Name" original="Quality Management">Gerenciamento da Qualidade</value>
+  <value column="Description" original="Quality Management">Gerenciamento da Qualidade</value>
+ </row>
+ <row id="53074" trl="Y">
+  <value column="Name" original="Standard Costing Management">Gerenciamento de Custeio Padrão</value>
+  <value column="Description" original="Standard Costing Management">Gerenciamento de Custeio Padrão</value>
+ </row>
+ <row id="53091" trl="Y">
+  <value column="Name" original="Global Tax Management">Gerenciamento de Impostos Globais</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="53098" trl="Y">
+  <value column="Name" original="Replication Data">Replicação de Dados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="53108" trl="Y">
+  <value column="Name" original="Human Resource &amp; Payroll" xml:space="preserve"><![CDATA[Recursos Humanos & Folha de Pagamento]]></value>
+  <value column="Description" original="Human Resource &amp; Payroll" xml:space="preserve"><![CDATA[Recursos Humanos & Folha de Pagamento]]></value>
+ </row>
+ <row id="53109" trl="Y">
+  <value column="Name" original="Human Resource">Recursos Humanos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="53114" trl="Y">
+  <value column="Name" original="Payroll">Folha de Pagamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="53133" trl="Y">
+  <value column="Name" original="Customer Service">Atendimento ao Cliente</value>
+  <value column="Description" original="Customer Related Assets">Ativos Relacionados aos Clientes</value>
+ </row>
+ <row id="53136" trl="Y">
+  <value column="Name" original="Asset Revaluation">Reavaliação de Ativos</value>
+  <value column="Description" original="Process Asset Revaluations">Processo de Reavaliação de Ativos</value>
+ </row>
+ <row id="53139" trl="N">
+  <value column="Name" original="Asset Transactions ">Dividir Transferências e Alienações</value>
+  <value column="Description" original="Asset Transactions (Addition, Disposal, Split &amp; Transfer)">Processar Separação de Ativos Transferência e Alienações</value>
+ </row>
+ <row id="53149" trl="Y">
+  <value column="Name" original="Depreciation Processing">Processo de Depreciação</value>
+  <value column="Description" original="Applications to Process Fixed Assets to the GL">Aplicação para Processar Ativos Imobilizados para o RG</value>
+ </row>
+ <row id="53155" trl="Y">
+  <value column="Name" original="Reporting">Gerando o Relatório</value>
+  <value column="Description" original="Reporting for fixed assets">Relatório para ativos imobilizados</value>
+ </row>
+ <row id="53171" trl="Y">
+  <value column="Name" original="Depreciation Setup">Configuração de Depreciação</value>
+  <value column="Description" original="Applications to setup and maintain depreciation">Aplicação para configurar e gerenciar depreciação</value>
+ </row>
+ <row id="53180" trl="Y">
+  <value column="Name" original="Forecast Management">Gerenciamento de Previsão</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="53242" trl="Y">
+  <value column="Name" original="Returns">Devoluções</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="53247" trl="Y">
+  <value column="Name" original="EDI">EDI</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="53296" trl="N">
+  <value column="Name" original="Manufacturing">Manufacturing Light</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="53363" trl="N">
+  <value column="Name" original="Sales Management">Sales Management</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="200017" trl="Y">
+  <value column="Name" original="Reset Password">Redefinir Senha</value>
+  <value column="Description" original="Reset Password">Reset Password</value>
+ </row>
+ <row id="200095" trl="N">
+  <value column="Name" original="Import Template">Import Template</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="Y" uuid="bdc8435b-2334-4992-bc36-2b87fa55ccd5">
+  <value column="Name" original="Localization Brazil">Localização Brasil</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="Y" uuid="a7778af1-ea3f-4c6c-a667-a011621981a1">
+  <value column="Name" original="Bank">Banco</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="Y" uuid="1f3d4d39-cd10-472d-a62b-822a6a4fbd1b">
+  <value column="Name" original="Fiscal">Fiscal</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="Y" uuid="b765f6a9-7faa-4b21-bd0d-ff556f5fb907">
+  <value column="Name" original="CFOP">CFOP</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="Y" uuid="ee90fd51-cc37-4f3f-9246-b33045ddc28f">
+  <value column="Name" original="Taxes">Impostos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="Y" uuid="417f69c6-1ea3-4cfa-9e6c-c8a2306120ae">
+  <value column="Name" original="Nota Fiscal">Nota Fiscal</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="Y" uuid="9d65c6c2-061b-4593-8e24-44eb85bb7d26">
+  <value column="Name" original="Manufacture">Industrialização</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="N" uuid="0ca4d35a-1f38-4e8d-9bac-ced13d1a4cf4">
+  <value column="Name" original="SPED">SPED</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="N" uuid="49b0133d-b074-4d11-b46d-dda4117e7637">
+  <value column="Name" original="IBPT (Tabela de Impostos Aproximados)">IBPT</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="N" uuid="9834b7ae-7c07-4851-9532-211a928e9379">
+  <value column="Name" original="MDF-e">MDF-e</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="N" uuid="867bbebd-9992-47b1-abb1-10527becd07e">
+  <value column="Name" original="Others Operations">Others Operations</value>
+  <value column="Description" original=""/>
+ </row>
+ <row trl="N" uuid="4c6edbec-00c0-4396-a37e-128691075249">
+  <value column="Name" original="Fuel">Fuel</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000023" trl="N">
+  <value column="Name" original="Hípica">Hípica</value>
+  <value column="Description" original="Hípica">Hípica</value>
+ </row>
+ <row id="2000047" trl="N">
+  <value column="Name" original="DAF">DAF</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000054" trl="N">
+  <value column="Name" original="Relatórios Almox DT">Relatórios Almox DT</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000055" trl="N">
+  <value column="Name" original="Relatórios Hípica">Relatórios Hípica</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000056" trl="N">
+  <value column="Name" original="Relatórios DAF">Relatórios DAF</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000068" trl="N">
+  <value column="Name" original="MonteFlor">MonteFlor</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000069" trl="N">
+  <value column="Name" original="Relatórios MonteFlor">Relatórios MonteFlor</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000078" trl="N">
+  <value column="Name" original="Conserto">Conserto</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000079" trl="N">
+  <value column="Name" original="Garantia">Garantia</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000080" trl="N">
+  <value column="Name" original="Relatórios Patrimonio">Relatórios Patrimonio</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000114" trl="N">
+  <value column="Name" original="Lcr_ProjectAmt">Verbas DAS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000115" trl="N">
+  <value column="Name" original="Controle de DAS">Controle de DAS</value>
+  <value column="Description" original="Controle de DAS">Controle de DAS</value>
+ </row>
+ <row id="2000156" trl="N">
+  <value column="Name" original="Controle de DAS">Controle de DAS</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000398" trl="Y">
+  <value column="Name" original="rv_lcr_RequestMaintenanceAnalytical">Relatório de Controle de Manutenção - Analítico</value>
+  <value column="Description" original="rv_lcr_RequestMaintenanceAnalytical">Relatório de Controle de Manutenção - Analítico</value>
+ </row>
+ <row id="2000407" trl="Y">
+  <value column="Name" original="LessonsMonitoring">Acompanhamento de Aulas por Categoria</value>
+  <value column="Description" original="LessonsMonitoring">Acompanhamento de Aulas por Categoria</value>
+ </row>
+ <row id="2000408" trl="Y">
+  <value column="Name" original="LessonsMonitoringByClass">Acompanhamento de Aulas Escolas Básica e Intermediária</value>
+  <value column="Description" original="LessonsMonitoringByClass">Acompanhamento de Aulas Escolas Básica e Intermediária</value>
+ </row>
+ <row id="2000415" trl="Y">
+  <value column="Name" original="rv_lcr_RequestMaintenance">Relatório de Controle de Manutenção</value>
+  <value column="Description" original="rv_lcr_RequestMaintenance">Relatório de Controle de Manutenção</value>
+ </row>
+ <row id="2000436" trl="Y">
+  <value column="Name" original="lcr_HorseService">Controle de Serviços</value>
+  <value column="Description" original="lcr_HorseService">Controle de Serviços</value>
+ </row>
+ <row id="2000457" trl="Y">
+  <value column="Name" original="rv_lcr_HorseService">Serviços do Cavalo</value>
+  <value column="Description" original="rv_lcr_HorseService">Serviços do Cavalo</value>
+ </row>
+ <row id="2000459" trl="Y">
+  <value column="Name" original="rv_lcr_ProductAnalysis">Curva ABC - Produtos</value>
+  <value column="Description" original="rv_lcr_ProductAnalysis">Curva ABC - Produtos</value>
+ </row>
+ <row id="2000464" trl="N">
+  <value column="Name" original="lcr_Orcamento">Orçamento</value>
+  <value column="Description" original="lcr_Orcamento">Orçamento</value>
+ </row>
+ <row id="2000467" trl="Y">
+  <value column="Name" original="lcr_OpenOrdersChart">Gráfico Baseado nos Pedidos em Aberto</value>
+  <value column="Description" original="lcr_OpenOrdersChart">Gráfico Baseado nos Pedidos em Aberto</value>
+ </row>
+ <row id="2000625" trl="N">
+  <value column="Name" original="Receita">Receita</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000645" trl="N">
+  <value column="Name" original="lcr_OrcamentoBP">Orçamento Externo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000667" trl="N">
+  <value column="Name" original="Pacote de Serviço">Pacote de Serviço</value>
+  <value column="Description" original="Pacote de Serviço">Pacote de Serviço</value>
+ </row>
+ <row id="2000673" trl="N">
+  <value column="Name" original="lcr_System">Cadastro de Sistemas / Serviços</value>
+  <value column="Description" original="lcr_System">Cadastro de Sistemas / Serviços</value>
+ </row>
+ <row id="2000674" trl="N">
+  <value column="Name" original="rv_lcr_System_User">Relatório de Sistemas/Serviços Por Usuário</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000711" trl="N">
+  <value column="Name" original="Requisition (work)">Requisição (Obra)</value>
+  <value column="Description" original="Material Requisition">Material Requisition</value>
+ </row>
+ <row id="2000737" trl="N">
+  <value column="Name" original="Despesas Fixas">Despesas Fixas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000741" trl="N">
+  <value column="Name" original="lcr_OpenOrdersChartUser">Gráfico Baseado nos Pedidos em Aberto (Usuário)</value>
+  <value column="Description" original="lcr_OpenOrdersChartUser">Gráfico Baseado nos Pedidos em Aberto (Usuário)</value>
+ </row>
+ <row id="2000744" trl="N">
+  <value column="Name" original="Event Control">Controle de Eventos</value>
+  <value column="Description" original="Event Control">Controle de Eventos</value>
+ </row>
+ <row id="2000799" trl="N">
+  <value column="Name" original="Programação Pacote de Serviço">Programação Pacote de Serviço</value>
+  <value column="Description" original="Programação Pacote de Serviço">Programação Pacote de Serviço</value>
+ </row>
+ <row id="2000828" trl="N">
+  <value column="Name" original="PDV">PDV</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000829" trl="N">
+  <value column="Name" original="Processos PDV">Processos PDV</value>
+  <value column="Description" original="Processos PDV">Processos PDV</value>
+ </row>
+ <row id="2000830" trl="N">
+  <value column="Name" original="Relatórios PDV">Relatórios PDV</value>
+  <value column="Description" original="Relatórios PDV">Relatórios PDV</value>
+ </row>
+ <row id="2000831" trl="N">
+  <value column="Name" original="Janelas PDV">Janelas PDV</value>
+  <value column="Description" original="Janelas PDV">Janelas PDV</value>
+ </row>
+ <row id="2000849" trl="N">
+  <value column="Name" original="lcr_MeasurementPackage">Medição - Pacote de Serviço</value>
+  <value column="Description" original="lcr_MeasurementPackage">Medição - Pacote de Serviço</value>
+ </row>
+ <row id="2000850" trl="N">
+  <value column="Name" original="lcr_PaymentPackage">Pagamento - Pacote de Serviço</value>
+  <value column="Description" original="lcr_PaymentPackage">Pagamento - Pacote de Serviço</value>
+ </row>
+ <row id="2000941" trl="N">
+  <value column="Name" original="lcr_BudgetListingByItem">Relatório - Listagem de Orçamento Por Item</value>
+  <value column="Description" original="lcr_BudgetListingByItem">Relatório - Listagem de Orçamento Por Item</value>
+ </row>
+ <row id="2000942" trl="N">
+  <value column="Name" original="lcr_ListBPartnerOfCompany_Print">Impressão - Lista de Funcionário Por Empresa</value>
+  <value column="Description" original="lcr_ListBPartnerOfCompany_Print">Impressão - Lista de Funcionário Por Empresa</value>
+ </row>
+ <row id="2000943" trl="N">
+  <value column="Name" original="lcr_PackageLifeCycle_Print">Impressão - Ciclo de Execução da Tarefa</value>
+  <value column="Description" original="lcr_PackageLifeCycle_Print">Impressão - Ciclo de Execução da Tarefa</value>
+ </row>
+ <row id="2000946" trl="N">
+  <value column="Name" original="lcr_BPartner_BPGroup">Funcionário a Conta</value>
+  <value column="Description" original="lcr_BPartner_BPGroup">Funcionário a Conta</value>
+ </row>
+ <row id="2000953" trl="N">
+  <value column="Name" original="Employee Registration">Cadastro de Funcionário (Obra) OLD</value>
+  <value column="Description" original="Employee Registration">Cadastro de Funcionário (Obra)</value>
+ </row>
+ <row id="2000954" trl="N">
+  <value column="Name" original="Importing Payroll">Processo de Importação da Folha de Pagamento - SP</value>
+  <value column="Description" original="Importing Payroll">Processo de Importação da Folha de Pagamento - SP</value>
+ </row>
+ <row id="2000961" trl="N">
+  <value column="Name" original="lcr_GeneralPayroll">Relatório - Geral Folha de Pagamento (Empresa)</value>
+  <value column="Description" original="lcr_GeneralPayroll">Relatório - Geral Folha de Pagamento (Empresa)</value>
+ </row>
+ <row id="2000973" trl="N">
+  <value column="Name" original="lcr_GeneralPayrollByEmployee">Relatório - Geral Folha de Pagamento (Funcionário)</value>
+  <value column="Description" original="lcr_GeneralPayrollByEmployee">Relatório - Geral Folha de Pagamento (Funcionário)</value>
+ </row>
+ <row id="2000974" trl="N">
+  <value column="Name" original="lcr_DAFCalculationByCompetence">Relatório - Apuração DAF por Competência</value>
+  <value column="Description" original="lcr_DAFCalculationByCompetence">Relatório - Apuração DAF por Competência</value>
+ </row>
+ <row id="2000975" trl="N">
+  <value column="Name" original="lcr_PlannedActivityByTeam">Relatório - Planilha de Atividade</value>
+  <value column="Description" original="lcr_PlannedActivityByTeam">Relatório - Planilha de Atividade</value>
+ </row>
+ <row id="2000977" trl="Y">
+  <value column="Name" original="Product Composition">Cadastro - Produto Por Composição</value>
+  <value column="Description" original="Maintain Products Composition">Cadastro - Produto Por Composição</value>
+ </row>
+ <row id="2000982" trl="N">
+  <value column="Name" original="lcr_IncidenceProductInCompetence">Relatório - Incidência de Produto Por Competência</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2000985" trl="N">
+  <value column="Name" original="lcr_OverviewPayroll">Relatório - Resumo Geral Folha de Pagamento</value>
+  <value column="Description" original="lcr_OverviewPayroll">Relatório - Resumo Geral Folha de Pagamento</value>
+ </row>
+ <row id="2000988" trl="N">
+  <value column="Name" original="lcr_PaymentFortnightly">Relatório - Pagamento Quinzena - Por Competência</value>
+  <value column="Description" original="lcr_PaymentFortnightly">Relatório - Pagamento Quinzena - Por Competência</value>
+ </row>
+ <row id="2001011" trl="N">
+  <value column="Name" original="PCP Técnico">PCP Técnico</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001012" trl="N">
+  <value column="Name" original="Controle Materiais / Estoque">Controle Materiais / Estoque</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001013" trl="N">
+  <value column="Name" original="Produção">Produção</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001014" trl="N">
+  <value column="Name" original="Diversos">Diversos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001015" trl="N">
+  <value column="Name" original="Folha de Pagamento">Folha de Pagamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001016" trl="N">
+  <value column="Name" original="Importações">Importações</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001019" trl="N">
+  <value column="Name" original="lcr_GeneralPayrollByEmployee_v2">Relatório - Geral Folha de Pagamento</value>
+  <value column="Description" original="lcr_GeneralPayrollByEmployee_v2">Relatório - Geral Folha de Pagamento</value>
+ </row>
+ <row id="2001020" trl="N">
+  <value column="Name" original="Processo de Importar TCPO">Processo de Importar TCPO</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001105" trl="N">
+  <value column="Name" original="rv_lcr_ScheduledActivity">Relatório - Atividade Programada</value>
+  <value column="Description" original="rv_lcr_ScheduledActivity">Relatório - Atividade Programada</value>
+ </row>
+ <row id="2001116" trl="N">
+  <value column="Name" original="Controle de DAS (Contrutora)">Controle de DAS (Contrutora)</value>
+  <value column="Description" original="Controle de DAS (Contrutora)">Controle de DAS (Contrutora)</value>
+ </row>
+ <row id="2001177" trl="N">
+  <value column="Name" original="Alteração de Despesas Fixas">Alteração de Despesas Fixas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001258" trl="N">
+  <value column="Name" original="Alteração do Nome do Produto">Alteração do Nome do Produto</value>
+  <value column="Description" original="Altera o Nome do Produto">Altera o Nome do Produto</value>
+ </row>
+ <row id="2001267" trl="Y">
+  <value column="Name" original="lcr_ReportIndicate">Relatório Almoço</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001270" trl="Y">
+  <value column="Name" original="lcr_pctsurplus">Relatório Pacotes Excedentes</value>
+  <value column="Description" original="lcr_pctsurplus">lcr_pctsurplus</value>
+ </row>
+ <row id="2001283" trl="Y">
+  <value column="Name" original="lcr_BPartner_Indicate">Funcionário - Apontamento</value>
+  <value column="Description" original="lcr_BPartner_Indicate">Funcionário - Apontamento</value>
+ </row>
+ <row id="2001336" trl="N">
+  <value column="Name" original="Parceiro de Negócios (Limite de Crédito)">Parceiro de Negócios (Limite de Crédito)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001349" trl="Y">
+  <value column="Name" original="lcr_ProcHRPayrollInfoExport">Exportação de Informações HR e Folha de Pagamento ( Folha )</value>
+  <value column="Description" original="Process Export HR Payroll Info"/>
+ </row>
+ <row id="2001395" trl="N">
+  <value column="Name" original="Apontamentos">Apontamentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001405" trl="Y">
+  <value column="Name" original="Credit Limit">Limite de Crédito</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001440" trl="N">
+  <value column="Name" original="Turma de Frequência Inf.">Turma de Frequência Inf.</value>
+  <value column="Description" original="Turma de Frequência Inf."/>
+ </row>
+ <row id="2001444" trl="N">
+  <value column="Name" original="Turma de Frequência Cont.">Turma de Frequência Cont.</value>
+  <value column="Description" original="Turma de Frequência Cont.">Turma de Frequência Cont.</value>
+ </row>
+ <row id="2001481" trl="N">
+  <value column="Name" original="Extras">Extra</value>
+  <value column="Description" original="Extras">Extra</value>
+ </row>
+ <row id="2001482" trl="N">
+  <value column="Name" original="Faltas">Faltas</value>
+  <value column="Description" original="Faltas">Faltas</value>
+ </row>
+ <row id="2001498" trl="N">
+  <value column="Name" original="Banco de Horas">Banco de Horas</value>
+  <value column="Description" original="Banco de Horas">Banco de Horas</value>
+ </row>
+ <row id="2001509" trl="N">
+  <value column="Name" original="Payroll Employee Organization">Funcionários (Organização)</value>
+  <value column="Description" original="Maintain Payroll Employee Organization">Maintain Payroll Employee Organization</value>
+ </row>
+ <row id="2001513" trl="N">
+  <value column="Name" original="Proc HR Payroll Info Export Organization">Exportação de Informações - Organização</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001516" trl="N">
+  <value column="Name" original="SST - Saúde e Segurança do Trabalho">SST - Saúde e Segurança do Trabalho</value>
+  <value column="Description" original="SST - Saúde e Segurança do Trabalho">SST - Saúde e Segurança do Trabalho</value>
+ </row>
+ <row id="2001517" trl="N">
+  <value column="Name" original="lcr_Training">Treinamento e Capacitação</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001518" trl="N">
+  <value column="Name" original="Workplace">Ambiente de Trabalho</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001562" trl="N">
+  <value column="Name" original="lcr_CostCenter">Centro de Custo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001572" trl="N">
+  <value column="Name" original="HourlyWage">Horas Aulas</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001574" trl="N">
+  <value column="Name" original="lcr_TableSchedule">Tabela de Horário</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001577" trl="N">
+  <value column="Name" original="Processo Importar Resposta de SdC">Processo Importar Resposta de SdC</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001613" trl="N">
+  <value column="Name" original="Proc HR Payroll Info Export Job">Exportação de Informações - Cargo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001615" trl="N">
+  <value column="Name" original="Proc HR Payroll Info Export CostCenter">Exportação de Informações - Centro Custo</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001617" trl="N">
+  <value column="Name" original="Proc HR Payroll Info Export Schedule">Exportação de Informações - Jornada Trabalho</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001618" trl="Y">
+  <value column="Name" original="Proc HR Payroll Info Export Hourly Wage">Exportação de Informações - Hora-Aula</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001623" trl="N">
+  <value column="Name" original="Requisition">Requisição de Compra</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001624" trl="N">
+  <value column="Name" original="Proc HR Payroll Info Export Department">Exportação de Informações - Departamento</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001627" trl="N">
+  <value column="Name" original="Requisição - Geral">Requisição - Geral</value>
+  <value column="Description" original="Espelho da Janela Requisição de Compra mas sem validações."/>
+ </row>
+ <row id="2001651" trl="N">
+  <value column="Name" original="Proc HR Payroll Info Export Employee">Exportação de Informações - Funcionário</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001652" trl="N">
+  <value column="Name" original="lcr_tpLograd">Tipo de Logradouro</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001661" trl="Y">
+  <value column="Name" original="ProcHRPayrollInfoExportAll">Exportação de Informações HR e Folha de Pagamento (Domínio)</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001663" trl="Y">
+  <value column="Name" original="lcr_voucher">Vales</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001664" trl="Y">
+  <value column="Name" original="lcr_voucherType">Tipo de vale</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001665" trl="Y">
+  <value column="Name" original="lcr_customValuesType">Tipo de Valor Customizado</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001666" trl="Y">
+  <value column="Name" original="lcr_customValues">Valores Customizados</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001667" trl="N">
+  <value column="Name" original="Proc HR Payroll Info Export Launch">Exportação de Informações - Lançamentos</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001677" trl="Y">
+  <value column="Name" original="lcr_GeneralPayrollByEmployee_v3">Relatório - Geral Folha de Pagamento Fev_21-Atual</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001678" trl="Y">
+  <value column="Name" original="lcr_DAFCalculationByCompetencev2"> Relatório_Apuração DAF por Competência Fev_21-Atual</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001688" trl="Y">
+  <value column="Name" original="ProcOpenPeriodProduction">Abrir Competência Produção</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001690" trl="N">
+  <value column="Name" original="Recibo de Pagamento">Recibo de Pagamento</value>
+  <value column="Description" original="Recibo de Pagamento">Recibo de Pagamento</value>
+ </row>
+ <row id="2001695" trl="N">
+  <value column="Name" original="Prévia De Cadastro de Funcionário Hora Aula">Prévia De Cadastro de Funcionário Hora-Aula</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001696" trl="N">
+  <value column="Name" original="Ajuste Hora Aula">Ajuste Hora Aula</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001697" trl="N">
+  <value column="Name" original="Atualizar Mudanças Funcionário Hora Aula">Atualizar Mudanças Funcionário Hora Aula</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001705" trl="N">
+  <value column="Name" original="Gerar Planilha Hora Aula Semanal">Gerar Planilha Hora Aula Semanal</value>
+  <value column="Description" original="">Gerar Planilha Hora Aula Semanal</value>
+ </row>
+ <row id="2001706" trl="Y">
+  <value column="Name" original="ProcBPHourlyWageMonthlyGenerateXLS">Gerar Planilha Hora Aula Mensal</value>
+  <value column="Description" original="ProcBPHourlyWageMonthlyGenerateXLS">Gerar Planilha Hora Aula Mensal</value>
+ </row>
+ <row id="2001727" trl="N">
+  <value column="Name" original="Hora Aula">Hora Aula</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001760" trl="N">
+  <value column="Name" original="Proc HR Payrol Export Launch Health Plan">Exportação de Informações - Lançamentos Plano Saúde</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001774" trl="N">
+  <value column="Name" original="Dirf">Dirf</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001776" trl="Y">
+  <value column="Name" original="Visualização Dirf">Visualização Dirf</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="2001786" trl="N">
+  <value column="Name" original="Proc HR Payroll Info Export Movement">Exportação de Informações - Processadas</value>
+  <value column="Description" original=""/>
+ </row>
+</idempiereTrl>
