@@ -1,12 +1,29 @@
-IDEMPIERE IS A COMMUNITY PROJECT THAT RESPECTS AND PROTECTS CONTRIBUTIONS AND MAINTAINS ALL CREDITS IN PLACE HERE IN ITS OFFICIAL REPOSITORY. ALSO WE OBEY THE GPL LAW THAT BASICALLY SAYS 'YOU ARE FREE TO MODIFY THE SOURCE BUT SHARE BACK THE CHANGES'. IF NOT KINDLY INFORM US. (Please write to red1@red1.org).
-HOWEVER ALL SOURCE GOES THROUGH STRICT PEER REVIEW BEFORE MAKING IT TO THE CORE. (Please check http://ci.idempiere.org/)
+# iDempiere - Clone do Repositório Original
 
-AS WE ARE USING THE OSGI PLUGIN APPROACH, A MARKETPLACE OF INDEPENDENT PLUGINS THAT ARE LOOSELY COUPLED TO THE CORE IS NOW POSSIBLE WITHOUT IMPACTING THE CORE THUS REDUCING ITS BLOAT (Please do so at http://wiki.idempiere.org/en/Category:Available_Plugins)
+Este repositório é um clone do projeto iDempiere original localizado no Bitbucket.
 
-WE WORK WELL DOCUMENTING ISSUES (Please do so at https://idempiere.atlassian.net/secure/Dashboard.jspa)
+## Repositório Original
+- **Bitbucket**: https://bitbucket.org/kenos/idempiere/src/kenos-6.2t/
 
-ALL COMMUNICATION REGARDING CODE IS APPRECIATED AT https://groups.google.com/forum/#!forum/idempiere.
+## Sobre o Projeto
+Este é um projeto baseado no iDempiere ERP, customizado para uso específico. O iDempiere é um sistema ERP open source baseado em Java que oferece funcionalidades completas para gestão empresarial.
 
-COMMUNITY LEADER
+## Estrutura do Projeto
+- **Branch principal**: `kenos-6.2t`
+- **Baseado na versão**: iDempiere 6.2
+- **Customizações**: Adaptações específicas para o mercado brasileiro
 
-Redhuan D. Oon
+## Como usar
+1. Clone este repositório
+2. Configure o ambiente de desenvolvimento Eclipse/IntelliJ
+3. Execute o setup do banco de dados PostgreSQL
+4. Use o Docker para desenvolvimento rápido (veja docker-compose files)
+
+## Desenvolvimento com Docker
+Este projeto inclui configurações Docker para facilitar o desenvolvimento:
+- `docker-compose.simple.yml` - Setup básico
+- `docker-compose.full-seed.yml` - Com banco completo
+- Database seed disponível em `database/seed/`
+
+---
+*Este repositório foi criado para facilitar o desenvolvimento e deployment do sistema iDempiere customizado.*
